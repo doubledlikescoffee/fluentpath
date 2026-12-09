@@ -1,0 +1,707 @@
+[
+  {
+    "id": "news1",
+    "category": "Environment",
+    "date": "December 9, 2026",
+    "readTime": "5 min read",
+    "headline": "Cities Turn Abandoned Rooftops into Urban Bee Sanctuaries",
+    "summary": "Major European and Asian cities are transforming unused concrete roofs into wildflower gardens to protect declining pollinator populations and cool urban neighborhoods.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Many big cities around the world are starting a new green project. Workers are planting colorful wildflowers on the flat roofs of tall office buildings and shopping centers. These rooftop gardens give honeybees and butterflies a safe home in the middle of busy cities.",
+          "In recent years, the number of bees has dropped because cities have fewer parks and gardens. Without bees, farmers cannot grow many fruits and vegetables, such as apples, strawberries, and tomatoes. By building small gardens high above the streets, city leaders hope to protect these helpful insects.",
+          "Specialists carefully choose native flowers that bloom in spring, summer, and autumn so bees always have food to eat. They also place shallow bowls of fresh water with small stones so insects can drink safely without falling in.",
+          "These green roofs also help people in many practical ways. During hot summer days, thick layers of soil and plants keep buildings much cooler and clean the dirty city air. In some neighborhoods, local community groups even harvest fresh honey right on top of their office buildings."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Across major cities in Europe and Asia, urban planners are converting empty concrete rooftops into thriving wildflower sanctuaries. The initiative aims to reverse the sharp decline in urban pollinator populations caused by habitat loss, pesticide use, and rising temperatures.",
+          "Honeybees and native butterflies play an essential role in global food production, pollinating nearly three-quarters of the crops humans rely on. By creating connected \"pollinator corridors\" across high-rise roofs, ecologists say insects can travel safely through dense metropolitan areas from one park to another.",
+          "To ensure the gardens survive harsh winds and summer heat, botanists plant drought-resistant native species that blossom at different times of the year. Small wooden shelters and shallow water stations are also installed to support solitary wild bees alongside managed honeybee hives.",
+          "Beyond supporting biodiversity, vegetated rooftops absorb heavy rainwater, reduce summer heat inside buildings, and lower air-conditioning costs by up to twenty percent. Several community groups now harvest urban honey from rooftop hives and host weekend workshops to educate residents about sustainable city living."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "In a concerted effort to mitigate biodiversity loss within densely populated metropolitan centers, municipal authorities across Europe and Asia are retrofitting underutilized commercial rooftops into biodiverse pollinator sanctuaries. Ecologists emphasize that fragmented urban landscapes have severely disrupted foraging routes for wild bees, hoverflies, and butterflies.",
+          "By establishing elevated \"ecological corridors\" seeded with indigenous flora, cities can sustain vital pollination networks while simultaneously combatting the urban heat island effect. Because insects can navigate across neighboring rooftops rather than crossing hazardous traffic arteries, genetic exchange among isolated urban populations increases markedly.",
+          "Horticultural teams engineer lightweight substrate beds populated with hardy, nectar-rich perennials calibrated to bloom sequentially from early spring through late autumn. Empirical studies indicate that these vegetated roofs can reduce ambient surface temperatures by up to five degrees Celsius during peak summer months.",
+          "Furthermore, these elevated ecosystems enhance stormwater retention, filter airborne particulate matter, and insulate commercial buildings against thermal fluctuations. Urban apiaries managed by local cooperatives have begun yielding artisanal honey, demonstrating how ecological stewardship can seamlessly integrate into modern urban infrastructure."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "sanctuaries",
+        "base": "Sanctuary",
+        "phonetic": "/ˈsæŋk.tʃu.er.i/",
+        "pos": "Noun",
+        "definition": "A safe, protected place where wildlife or people are sheltered from danger.",
+        "definitions": [
+          {
+            "sense": "Wildlife / Nature Refuge",
+            "pos": "Noun",
+            "definition": "A safe, protected place where wildlife or people are sheltered from danger.",
+            "example": "The rooftop garden serves as a peaceful sanctuary for local bees."
+          },
+          {
+            "sense": "Sacred Place",
+            "pos": "Noun",
+            "definition": "A place of worship or the most sacred inner part of a temple or church.",
+            "example": "Visitors spoke softly inside the quiet sanctuary of the old stone chapel."
+          }
+        ],
+        "contextQuote": "Workers are planting colorful wildflowers on the flat roofs... These rooftop gardens give honeybees and butterflies a safe home in the middle of busy cities.",
+        "example": "The rooftop garden serves as a peaceful sanctuary for local bees."
+      },
+      {
+        "word": "pollinator",
+        "base": "Pollinator",
+        "phonetic": "/ˈpɑː.lə.neɪ.t̬ɚ/",
+        "pos": "Noun",
+        "definition": "An insect or animal (such as a bee) that carries pollen between flowers so plants can produce seeds or fruit.",
+        "contextQuote": "The initiative aims to reverse the sharp decline in urban pollinator populations caused by habitat loss, pesticide use, and rising temperatures.",
+        "example": "Bees are the most important pollinators for fruit trees."
+      },
+      {
+        "word": "biodiversity",
+        "base": "Biodiversity",
+        "phonetic": "/ˌbaɪ.oʊ.daɪˈvɝː.sə.t̬i/",
+        "pos": "Noun",
+        "definition": "The variety of different plant and animal life in a particular habitat or the world.",
+        "contextQuote": "Beyond supporting biodiversity, vegetated rooftops absorb heavy rainwater, reduce summer heat inside buildings...",
+        "example": "Planting native flowers increases biodiversity in urban parks."
+      },
+      {
+        "word": "mitigate",
+        "base": "Mitigate",
+        "phonetic": "/ˈmɪt̬.ə.ɡeɪt/",
+        "pos": "Verb",
+        "definition": "To make something harmful, severe, or unpleasant less intense.",
+        "definitions": [
+          {
+            "sense": "Reduce Severity",
+            "pos": "Verb",
+            "definition": "To make something harmful, severe, or unpleasant less intense.",
+            "example": "Green spaces help mitigate the effects of extreme summer heat."
+          },
+          {
+            "sense": "Soften Blame / Excuse",
+            "pos": "Verb",
+            "definition": "To make an offense, mistake, or criticism seem less serious or blameworthy.",
+            "example": "Her early warning helped mitigate the impact of the scheduling slip."
+          }
+        ],
+        "contextQuote": "In a concerted effort to mitigate biodiversity loss within densely populated metropolitan centers...",
+        "example": "Green spaces help mitigate the effects of extreme summer heat."
+      },
+      {
+        "word": "corridors",
+        "base": "Corridor",
+        "phonetic": "/ˈkɔːr.ɪ.dɔːr/",
+        "pos": "Noun",
+        "definition": "A connected strip of habitat or land that allows wildlife to move safely between areas.",
+        "contextQuote": "By creating connected \"pollinator corridors\" across high-rise roofs, ecologists say insects can travel safely through dense metropolitan areas...",
+        "example": "Green corridors help birds and insects travel across busy cities."
+      },
+      {
+        "word": "botanists",
+        "base": "Botanist",
+        "phonetic": "/ˈbɑː.tən.ɪst/",
+        "pos": "Noun",
+        "definition": "A scientist who studies plants, flowers, and vegetation.",
+        "contextQuote": "To ensure the gardens survive harsh winds and summer heat, botanists plant drought-resistant native species...",
+        "example": "Botanists recommended native wildflowers that handle dry summer heat."
+      },
+      {
+        "word": "indigenous",
+        "base": "Indigenous",
+        "phonetic": "/ɪnˈdɪdʒ.ə.nəs/",
+        "pos": "Adjective",
+        "definition": "Naturally originating and native to a particular region or environment rather than introduced from elsewhere.",
+        "contextQuote": "By establishing elevated \"ecological corridors\" seeded with indigenous flora, cities can sustain vital pollination networks...",
+        "example": "Indigenous plants are naturally adapted to local soil and rainfall."
+      },
+      {
+        "word": "perennials",
+        "base": "Perennial",
+        "phonetic": "/pəˈren.i.əl/",
+        "pos": "Noun",
+        "definition": "A plant that lives for more than two years and blooms again each season.",
+        "contextQuote": "Horticultural teams engineer lightweight substrate beds populated with hardy, nectar-rich perennials calibrated to bloom sequentially...",
+        "example": "Perennials return every spring without needing to be replanted."
+      },
+      {
+        "word": "retention",
+        "base": "Retention",
+        "phonetic": "/rɪˈten.ʃən/",
+        "pos": "Noun",
+        "definition": "The continued holding or keeping of water in soil or plant beds rather than letting it run off.",
+        "definitions": [
+          {
+            "sense": "Holding Water / Substance",
+            "pos": "Noun",
+            "definition": "The continued holding or keeping of water in soil or plant beds rather than letting it run off.",
+            "example": "Deep soil beds improve stormwater retention during heavy rain."
+          },
+          {
+            "sense": "Keeping Knowledge or Staff",
+            "pos": "Noun",
+            "definition": "The ability to remember information over time, or a company’s ability to keep employees.",
+            "example": "Spaced repetition boosts vocabulary retention; clear career paths improve staff retention."
+          }
+        ],
+        "contextQuote": "Furthermore, these elevated ecosystems enhance stormwater retention, filter airborne particulate matter...",
+        "example": "Deep soil beds improve stormwater retention during heavy rain."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why are cities planting wildflowers on top of office buildings?",
+        "options": [
+          "To replace all public parks on the ground",
+          "To provide safe habitats for bees and cool down buildings",
+          "To grow large amounts of wheat and rice"
+        ],
+        "answer": 1,
+        "explanation": "The article explains that rooftop gardens protect pollinators like bees while also keeping buildings cooler."
+      },
+      {
+        "question": "How do botanists ensure bees have food throughout the year?",
+        "options": [
+          "By planting native flowers that bloom across different seasons",
+          "By leaving bowls of white sugar on every roof",
+          "By covering the roofs with plastic greenhouses"
+        ],
+        "answer": 0,
+        "explanation": "Specialists select native plants that bloom from early spring through autumn so nectar is always available."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Are there many parks, rooftop gardens, or green spaces in your city?",
+        "Why are bees and butterflies important for growing everyday fruits and vegetables?",
+        "Have you ever seen a garden on top of a building or shopping center?",
+        "What flowers or plants do you like having around your home or neighborhood?",
+        "Would you enjoy helping plant flowers or care for a small garden?"
+      ],
+      "advanced": [
+        "How might municipal zoning laws and building structural codes encourage or hinder widespread rooftop greening?",
+        "In what ways can fragmented \"pollinator corridors\" compensate for broader agricultural habitat loss?",
+        "Should cities prioritize native wildflower habitats over ornamental landscaping in public and commercial spaces?",
+        "How do urban heat island effects intersect with energy consumption and public health in densely populated cities?",
+        "What role should private corporations play in funding urban biodiversity initiatives compared to local governments?"
+      ]
+    }
+  },
+  {
+    "id": "news2",
+    "category": "Technology",
+    "date": "December 8, 2026",
+    "readTime": "5 min read",
+    "headline": "Silent Libraries Introduce AI Translation Glasses for Visitors",
+    "summary": "Public libraries are testing lightweight smart glasses that display real-time subtitles during multilingual community talks and author events.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Several public libraries are testing special smart glasses to help visitors understand different languages. The glasses look like normal eyeglasses, but they show live text subtitles right in front of the wearer’s eyes.",
+          "When a speaker talks in English, Spanish, or Japanese, the glasses listen and translate the words in less than one second. This allows people from different countries to enjoy book readings, history lectures, and workshops together without feeling left out.",
+          "Borrowing the glasses is completely free with a regular library card. Library staff help new visitors choose their preferred language and adjust the text size so the words are easy to read on the clear glass.",
+          "Visitors say the glasses are lightweight and comfortable to wear for a full hour. Librarians hope this simple technology will bring more neighbors together for learning and cultural events."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Public libraries in several multicultural cities have begun offering lightweight smart glasses capable of projecting real-time translated subtitles directly onto the lenses. Designed for community lectures, civic meetings, and author talks, the technology aims to eliminate language barriers in public spaces.",
+          "Connected to a compact auditorium microphone system, the software transcribes spoken words and translates them into over twenty languages within milliseconds. Unlike smartphone apps that force users to look down at a screen, the glasses allow listeners to maintain natural eye contact with speakers.",
+          "Patrons can borrow a pair free of charge at the front desk and customize the font size, brightness, and target language through a simple touch strip on the frame. Because the audio is captured directly from the speaker’s microphone, background noise in crowded rooms rarely affects accuracy.",
+          "Early feedback from deaf and hard-of-hearing patrons has also been overwhelmingly positive, as the glasses double as an instant captioning tool during live discussions and film screenings."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "Seeking to foster greater civic inclusivity within linguistically diverse neighborhoods, municipal libraries have piloted augmented-reality eyewear capable of rendering real-time multilingual subtitles directly within the wearer’s field of vision. The initiative addresses a persistent obstacle in public programming: ensuring equitable access for non-native speakers and deaf patrons alike.",
+          "Synchronized with auditorium acoustics, the system processes speech with negligible latency, projecting crisp transcriptions across more than twenty languages. Crucially, the hands-free interface preserves interpersonal engagement, sparing attendees the distraction of constantly glancing at handheld translation devices.",
+          "Engineered to resemble conventional spectacles, the frames weigh under forty grams and allow users to calibrate text contrast and positioning via subtle temple controls. Direct audio feeds from stage microphones further ensure high transcription fidelity even during lively panel debates.",
+          "Librarians report a marked surge in attendance at evening lectures since introducing the eyewear, underscoring how thoughtful assistive technology can transform community institutions into genuinely accessible hubs."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "subtitles",
+        "base": "Subtitle",
+        "phonetic": "/ˈsʌbˌtaɪ.t̬əl/",
+        "pos": "Noun",
+        "definition": "Translated or transcribed text lines shown on a screen or lens while someone speaks.",
+        "contextQuote": "...they show live text subtitles right in front of the wearer’s eyes.",
+        "example": "Watching movies with English subtitles is a great way to learn new words."
+      },
+      {
+        "word": "barriers",
+        "base": "Barrier",
+        "phonetic": "/ˈber.i.ɚ/",
+        "pos": "Noun",
+        "definition": "Obstacles that prevent people from communicating or participating easily.",
+        "contextQuote": "...the technology aims to eliminate language barriers in public spaces.",
+        "example": "Translation tools help break down language barriers between travelers."
+      },
+      {
+        "word": "transcribes",
+        "base": "Transcribe",
+        "phonetic": "/trænˈskraɪb/",
+        "pos": "Verb",
+        "definition": "Converts spoken words into written text in real time.",
+        "contextQuote": "Connected to a compact auditorium microphone system, the software transcribes spoken words and translates them...",
+        "example": "The software automatically transcribes voice notes into clean paragraphs."
+      },
+      {
+        "word": "latency",
+        "base": "Latency",
+        "phonetic": "/ˈleɪ.tən.si/",
+        "pos": "Noun",
+        "definition": "A brief time delay between speech being captured and translated text appearing.",
+        "contextQuote": "Synchronized with auditorium acoustics, the system processes speech with negligible latency...",
+        "example": "Low latency is essential for smooth live video calls."
+      },
+      {
+        "word": "multicultural",
+        "base": "Multicultural",
+        "phonetic": "/ˌmʌl.tiˈkʌl.tʃər.əl/",
+        "pos": "Adjective",
+        "definition": "Including people from many different cultural or language backgrounds.",
+        "contextQuote": "Public libraries in several multicultural cities have begun offering lightweight smart glasses...",
+        "example": "The library serves a vibrant, multicultural neighborhood."
+      },
+      {
+        "word": "patrons",
+        "base": "Patron",
+        "phonetic": "/ˈpeɪ.trən/",
+        "pos": "Noun",
+        "definition": "Regular visitors or users of a library or public venue.",
+        "contextQuote": "Patrons can borrow a pair free of charge at the front desk...",
+        "example": "Library patrons can borrow the smart glasses free of charge."
+      },
+      {
+        "word": "customize",
+        "base": "Customize",
+        "phonetic": "/ˈkʌs.tə.maɪz/",
+        "pos": "Verb",
+        "definition": "To adjust settings or features to match an individual visitor’s preference.",
+        "contextQuote": "...customize the font size, brightness, and target language through a simple touch strip on the frame.",
+        "example": "Users can customize the subtitle font size to make it easier to read."
+      },
+      {
+        "word": "inclusivity",
+        "base": "Inclusivity",
+        "phonetic": "/ˌɪn.kluːˈsɪv.ə.t̬i/",
+        "pos": "Noun",
+        "definition": "Ensuring people of all backgrounds and hearing abilities can take part equally.",
+        "contextQuote": "Seeking to foster greater civic inclusivity within linguistically diverse neighborhoods...",
+        "example": "Live captions improve inclusivity for deaf and non-native attendees."
+      },
+      {
+        "word": "spectacles",
+        "base": "Spectacles",
+        "phonetic": "/ˈspek.tə.kəlz/",
+        "pos": "Noun",
+        "definition": "Eyeglasses worn over the eyes (here, referring to lightweight smart glasses frames).",
+        "contextQuote": "Engineered to resemble conventional spectacles, the frames weigh under forty grams...",
+        "example": "The frames look like ordinary spectacles weighing under forty grams."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How do the smart glasses help library visitors during talks?",
+        "options": [
+          "They display real-time translated subtitles on the lenses",
+          "They automatically read books aloud at double speed",
+          "They block out all sound inside the building"
+        ],
+        "answer": 0,
+        "explanation": "The smart glasses project live translated text onto the lenses so visitors can follow talks in their preferred language."
+      },
+      {
+        "question": "Why are the glasses preferred over smartphone translation apps?",
+        "options": [
+          "They are much heavier than a phone",
+          "Users can keep natural eye contact with the speaker",
+          "They only work without an internet connection"
+        ],
+        "answer": 1,
+        "explanation": "Unlike looking down at a phone screen, the glasses let listeners keep natural eye contact with the speaker."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Would you like to use real-time translation glasses when traveling abroad? Why or why not?",
+        "How has technology changed the way you learn English compared to a few years ago?",
+        "Do you enjoy going to public libraries or community talks in your area?",
+        "What is the hardest part about understanding people speaking another language?",
+        "Do you prefer reading subtitles or listening without text when watching a talk or movie?"
+      ],
+      "advanced": [
+        "How might instant AR translation reshape language acquisition motivation among learners and international travelers?",
+        "What privacy and data-security concerns arise when smart eyewear captures speech in public or educational spaces?",
+        "Could real-time captioning eyewear inadvertently widen or narrow equity gaps if access remains uneven across institutions?",
+        "How does relying on real-time translation affect tone, humor, and cultural nuance during live discussions?",
+        "Should public libraries invest in assistive technologies like smart glasses even when budgets for physical collections are tight?"
+      ]
+    }
+  },
+  {
+    "id": "news3",
+    "category": "Culture & Food",
+    "date": "December 7, 2026",
+    "readTime": "5 min read",
+    "headline": "Why Slow-Fermented Sourdough Is Making a Global Comeback",
+    "summary": "From Tokyo to Stockholm, neighborhood bakeries are returning to traditional 24-hour fermentation methods prized for flavor and digestibility.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Walk down a busy street in Tokyo, London, or New York today, and you will likely smell fresh sourdough bread. Young bakers around the world are returning to old-fashioned bread making instead of using fast factory machines.",
+          "Traditional sourdough uses only three simple ingredients: flour, water, and salt. Instead of commercial yeast from a store, bakers feed a natural starter mixture and let the dough rest in a cool room for up to twenty-four hours before baking.",
+          "Because the dough rises slowly, bakers often wake up before sunrise to shape and bake each loaf by hand in hot stone ovens. Many small bakeries also buy stone-ground flour directly from local farmers.",
+          "Customers say this slow process creates a deeper, slightly tangy flavor and a crispy golden crust. Many people also find that slow-fermented bread is much easier on their stomach."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "From artisan cafés in Tokyo to neighborhood bakeries in Stockholm, traditional sourdough bread is experiencing a remarkable global resurgence. A new generation of bakers is rejecting mass-produced loaves in favor of time-honored fermentation techniques.",
+          "Unlike industrial bread made in just two hours with commercial yeast, authentic sourdough relies on wild lactobacilli and natural yeasts. Resting the dough for twenty-four to thirty-six hours allows complex aromas to develop while breaking down difficult-to-digest starches.",
+          "Many independent bakeries are also partnering with regional grain growers to revive heritage wheat varieties that offer richer nutrients and deeper nutty flavors than refined white flour.",
+          "Nutritionists note that long fermentation lowers the bread’s glycemic impact and improves mineral absorption, proving that patience in the kitchen delivers both superior taste and tangible health benefits."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "From boutique boulangeries in Tokyo to minimalist bakeries in Stockholm, slow-fermented sourdough is enjoying an extraordinary culinary renaissance. Increasingly discerning consumers are turning away from ultra-processed supermarket loaves in favor of artisanal bread crafted through patient, traditional methods.",
+          "Eschewing commercial baker’s yeast, artisans cultivate wild microbial starters and subject the dough to cold fermentation lasting up to thirty-six hours. This unhurried biochemical process cultivates nuanced organic acids, yielding a caramelized crust and an airy, complex crumb.",
+          "Simultaneously, the movement has revitalized regional grain economies, with bakers sourcing stone-milled heritage grains such as spelt, rye, and einkorn that preserve natural oils and micronutrients lost in industrial roller milling.",
+          "Food scientists corroborate what bakers have long claimed: extended fermentation partially degrades gluten proteins and phytic acid, enhancing mineral bioavailability and rendering the bread substantially gentler on digestion."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "resurgence",
+        "base": "Resurgence",
+        "phonetic": "/rɪˈsɝː.dʒəns/",
+        "pos": "Noun",
+        "definition": "A renewed rise in popularity or practice after a period of decline.",
+        "contextQuote": "...traditional sourdough bread is experiencing a remarkable global resurgence.",
+        "example": "Vinyl records have seen a major resurgence among young music fans."
+      },
+      {
+        "word": "artisan",
+        "base": "Artisan",
+        "phonetic": "/ˈɑːr.t̬ə.zən/",
+        "pos": "Adjective",
+        "definition": "Crafted by hand using traditional skills and careful methods rather than factory machines.",
+        "contextQuote": "From artisan cafés in Tokyo to neighborhood bakeries in Stockholm...",
+        "example": "We stopped at an artisan bakery for warm croissants."
+      },
+      {
+        "word": "fermentation",
+        "base": "Fermentation",
+        "phonetic": "/ˌfɝː.menˈteɪ.ʃən/",
+        "pos": "Noun",
+        "definition": "A slow natural process where wild yeast and bacteria act on dough to build flavor and texture.",
+        "contextQuote": "...returning to traditional 24-hour fermentation methods prized for flavor and digestibility.",
+        "example": "Slow fermentation gives sourdough its signature tangy flavor."
+      },
+      {
+        "word": "discerning",
+        "base": "Discerning",
+        "phonetic": "/dɪˈsɝː.nɪŋ/",
+        "pos": "Adjective",
+        "definition": "Able to judge quality carefully and tell subtle differences apart.",
+        "contextQuote": "Increasingly discerning consumers are turning away from ultra-processed supermarket loaves...",
+        "example": "Discerning coffee drinkers often prefer freshly roasted single-origin beans."
+      },
+      {
+        "word": "starter",
+        "base": "Starter",
+        "phonetic": "/ˈstɑːr.t̬ɚ/",
+        "pos": "Noun",
+        "definition": "A fermented flour-and-water mixture containing wild yeast and bacteria used to raise bread dough.",
+        "definitions": [
+          {
+            "sense": "Baking Culture",
+            "pos": "Noun",
+            "definition": "A fermented flour-and-water mixture containing wild yeast and bacteria used to raise bread dough.",
+            "example": "Bakers feed their sourdough starter daily to keep it active."
+          },
+          {
+            "sense": "First Course",
+            "pos": "Noun",
+            "definition": "A small dish served at the beginning of a meal before the main course.",
+            "example": "We shared a bowl of roasted tomato soup as a starter."
+          },
+          {
+            "sense": "Beginning / Ignition",
+            "pos": "Noun",
+            "definition": "Someone or something that starts an activity, race, or vehicle engine.",
+            "example": "She was a strong starter in the ten-kilometer city run."
+          }
+        ],
+        "contextQuote": "Instead of commercial yeast from a store, bakers feed a natural starter mixture...",
+        "example": "Bakers feed their sourdough starter daily to keep it active."
+      },
+      {
+        "word": "heritage",
+        "base": "Heritage",
+        "phonetic": "/ˈher.ɪ.t̬ɪdʒ/",
+        "pos": "Adjective",
+        "definition": "Traditional or historic rather than modern industrially bred.",
+        "contextQuote": "...revive heritage wheat varieties that offer richer nutrients and deeper nutty flavors...",
+        "example": "Several bakeries now bake with heritage wheat varieties."
+      },
+      {
+        "word": "nutrients",
+        "base": "Nutrient",
+        "phonetic": "/ˈnuː.tri.ənt/",
+        "pos": "Noun",
+        "definition": "Nourishing components in food (such as minerals and vitamins) that support health.",
+        "contextQuote": "...revive heritage wheat varieties that offer richer nutrients and deeper nutty flavors...",
+        "example": "Whole grains retain more natural nutrients than refined white flour."
+      },
+      {
+        "word": "digestibility",
+        "base": "Digestibility",
+        "phonetic": "/daɪˌdʒes.təˈbɪl.ə.t̬i/",
+        "pos": "Noun",
+        "definition": "How comfortably and easily the stomach and digestive system break down the bread.",
+        "contextQuote": "...traditional 24-hour fermentation methods prized for flavor and digestibility.",
+        "example": "Long fermentation is often praised for improving bread digestibility."
+      },
+      {
+        "word": "revitalized",
+        "base": "Revitalize",
+        "phonetic": "/ˌriːˈvaɪ.t̬əl.aɪz/",
+        "pos": "Verb",
+        "definition": "Breathed new life and economic activity back into.",
+        "contextQuote": "Simultaneously, the movement has revitalized regional grain economies...",
+        "example": "Demand for local grains has revitalized small regional mills."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What are the three basic ingredients used in traditional sourdough?",
+        "options": [
+          "Flour, water, and salt",
+          "Flour, sugar, and butter",
+          "Milk, eggs, and commercial yeast"
+        ],
+        "answer": 0,
+        "explanation": "Traditional sourdough uses just flour, water, and salt, relying on natural fermentation rather than commercial yeast."
+      },
+      {
+        "question": "How long is traditional sourdough dough typically rested before baking?",
+        "options": [
+          "15 minutes",
+          "2 hours",
+          "24 to 36 hours"
+        ],
+        "answer": 2,
+        "explanation": "Long fermentation of 24 to 36 hours develops rich flavor and makes the bread easier to digest."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "What is a traditional food or drink from your country that takes a long time to prepare?",
+        "Do you enjoy baking or cooking from scratch? What is your favorite dish to make?",
+        "Do you notice a difference in taste between fresh bakery bread and store-bought bread?",
+        "Why do you think many people are paying more attention to how their food is made?",
+        "Would you be patient enough to care for a sourdough starter over several days?"
+      ],
+      "advanced": [
+        "What cultural and economic factors drive consumers back toward slow, artisanal food production in fast-paced societies?",
+        "How does reviving heritage grain varieties affect agricultural biodiversity and smallholder farmers?",
+        "To what extent do health claims around slow fermentation align with current nutritional science and individual digestion?",
+        "How can small independent bakeries stay financially viable when artisanal methods require longer labor hours?",
+        "In what ways does food preservation or fermentation reflect broader historical adaptations in different regions?"
+      ]
+    }
+  },
+  {
+    "id": "news4",
+    "category": "Global Business",
+    "date": "December 6, 2026",
+    "readTime": "5 min read",
+    "headline": "Four-Day Workweek Trials Show Higher Productivity and Lower Burnout",
+    "summary": "A multi-country workplace study reveals that companies keeping 100% pay for 80% hours maintained revenue while dramatically improving staff retention.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "More than one hundred companies recently tested a four-day workweek. Employees worked four days instead of five, usually taking Friday or Wednesday off, while still receiving the exact same monthly salary.",
+          "To save time, teams held shorter meetings and spent fewer hours checking emails. Many offices also created quiet hours in the morning when workers turned off chat messages to concentrate on their hardest projects.",
+          "As a result, workers stayed focused and finished all their important tasks before the weekend. Parents also had more time to care for their children and run personal errands without taking sick leave.",
+          "At the end of the six-month test, 90% of the companies decided to keep the four-day schedule. Managers reported happier staff, fewer sick days, and strong business profits."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "A large international study involving over 150 companies has confirmed that a four-day workweek can boost employee well-being without hurting business performance. Under the \"100-80-100\" model, staff receive 100% of their pay for working 80% of their usual hours, provided they maintain 100% productivity.",
+          "Participating organizations achieved this by eliminating unnecessary status meetings, setting dedicated \"deep-focus\" blocks, and automating routine administrative tasks. Instead of defaulting to thirty-minute video calls, teams switched to brief written updates.",
+          "Employees reported a 65% drop in burnout, better sleep quality, and higher overall life satisfaction. With an extra weekday free for medical appointments, hobbies, or family care, workers returned to the office noticeably more energized.",
+          "Following the six-month trial, nearly nine out of ten firms chose to make the shorter week permanent, citing lower staff turnover and easier recruitment of top talent."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "Comprehensive findings from a cross-continental workplace pilot spanning 150 enterprises suggest that the compressed four-day workweek is commercially viable across diverse sectors. Anchored in the \"100-80-100\" framework—full remuneration for eighty percent of standard hours contingent upon sustained output—the trial challenged long-standing assumptions linking hours logged to value created.",
+          "To preserve operational velocity, participating firms streamlined internal governance, curtailed recurring meetings, and instituted uninterrupted asynchronous work blocks. Managers replaced habitual check-ins with outcome-oriented milestones, empowering teams to eliminate low-value busywork.",
+          "Quantitative metrics revealed a 65% reduction in occupational burnout, fewer stress-related absences, and stable or modestly increased quarterly revenue across participating businesses.",
+          "Consequently, nearly ninety percent of participating executives elected to institutionalize the policy permanently, noting substantial savings in recruitment and attrition costs."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "productivity",
+        "base": "Productivity",
+        "phonetic": "/ˌproʊ.dʌkˈtɪv.ə.t̬i/",
+        "pos": "Noun",
+        "definition": "How much useful work and output is achieved relative to time spent.",
+        "contextQuote": "...provided they maintain 100% productivity.",
+        "example": "Turning off phone notifications can significantly improve your daily productivity."
+      },
+      {
+        "word": "burnout",
+        "base": "Burnout",
+        "phonetic": "/ˈbɝːn.aʊt/",
+        "pos": "Noun",
+        "definition": "Severe mental and physical exhaustion caused by prolonged work stress.",
+        "contextQuote": "Employees reported a 65% drop in burnout, better sleep quality...",
+        "example": "Taking regular breaks helps prevent burnout during busy projects."
+      },
+      {
+        "word": "turnover",
+        "base": "Turnover",
+        "phonetic": "/ˈtɝːnˌoʊ.vɚ/",
+        "pos": "Noun",
+        "definition": "The rate at which employees leave a company and need to be replaced.",
+        "definitions": [
+          {
+            "sense": "Staff Replacement Rate",
+            "pos": "Noun",
+            "definition": "The rate at which employees leave a company and need to be replaced.",
+            "example": "Companies with supportive managers tend to have much lower staff turnover."
+          },
+          {
+            "sense": "Business Revenue",
+            "pos": "Noun",
+            "definition": "The total amount of money generated by a business over a given period (UK/Commonwealth).",
+            "example": "The bakery’s annual turnover rose steadily after opening a second shop."
+          },
+          {
+            "sense": "Baked Pastry",
+            "pos": "Noun",
+            "definition": "A small baked pastry made by folding dough over a sweet or savory filling.",
+            "example": "We picked up two warm apple turnovers for the train ride."
+          }
+        ],
+        "contextQuote": "...citing lower staff turnover and easier recruitment of top talent.",
+        "example": "Companies with supportive managers tend to have much lower staff turnover."
+      },
+      {
+        "word": "errands",
+        "base": "Errand",
+        "phonetic": "/ˈer.ənd/",
+        "pos": "Noun",
+        "definition": "Short everyday tasks or trips outside work, such as shopping or appointments.",
+        "contextQuote": "Parents also had more time to care for their children and run personal errands...",
+        "example": "A free weekday makes it easier to run errands without rush."
+      },
+      {
+        "word": "automating",
+        "base": "Automate",
+        "phonetic": "/ˈɑː.t̬ə.meɪt/",
+        "pos": "Verb",
+        "definition": "Using software or tools to handle repetitive tasks automatically instead of by hand.",
+        "contextQuote": "...setting dedicated \"deep-focus\" blocks, and automating routine administrative tasks.",
+        "example": "Automating routine reports saved the team several hours each week."
+      },
+      {
+        "word": "viable",
+        "base": "Viable",
+        "phonetic": "/ˈvaɪ.ə.bəl/",
+        "pos": "Adjective",
+        "definition": "Workable and sustainable in real business practice.",
+        "contextQuote": "...suggest that the compressed four-day workweek is commercially viable across diverse sectors.",
+        "example": "The pilot proved that a four-day schedule is viable in many offices."
+      },
+      {
+        "word": "streamlined",
+        "base": "Streamline",
+        "phonetic": "/ˈstriːm.laɪn/",
+        "pos": "Verb",
+        "definition": "Made internal processes simpler and faster by cutting unnecessary steps.",
+        "contextQuote": "To preserve operational velocity, participating firms streamlined internal governance...",
+        "example": "They streamlined weekly check-ins into a ten-minute written update."
+      },
+      {
+        "word": "attrition",
+        "base": "Attrition",
+        "phonetic": "/əˈtrɪʃ.ən/",
+        "pos": "Noun",
+        "definition": "Gradual loss of staff as employees leave or retire.",
+        "contextQuote": "...noting substantial savings in recruitment and attrition costs.",
+        "example": "Higher job satisfaction helped lower employee attrition."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What does the \"100-80-100\" workweek model mean?",
+        "options": [
+          "100% pay for 80% working hours while keeping 100% productivity",
+          "Working 100 hours a month with 80 days of vacation",
+          "Cutting salaries by 20% to get Fridays off"
+        ],
+        "answer": 0,
+        "explanation": "Employees keep 100% of their salary while working 80% of the time, as long as 100% of their output is maintained."
+      },
+      {
+        "question": "How did companies manage to finish all their work in four days?",
+        "options": [
+          "By hiring twice as many workers",
+          "By shortening meetings and creating focused work blocks",
+          "By asking staff to work late every night"
+        ],
+        "answer": 1,
+        "explanation": "Teams cut unnecessary meetings and reduced distractions so employees could focus deeply on key tasks."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Do you think a four-day workweek would work well in your job or school? Why?",
+        "If you had an extra free day every week, how would you spend your time?",
+        "What kinds of meetings or tasks at work or school take up too much time?",
+        "How does stress or tiredness affect your ability to focus on important tasks?",
+        "Would you prefer a three-day weekend or shorter workdays during the week?"
+      ],
+      "advanced": [
+        "Which industries are best positioned to adopt a four-day workweek, and which face structural barriers to doing so?",
+        "How can organizations measure true productivity rather than conflating hours logged with meaningful output?",
+        "What unintended pressures—such as work intensification or squeezed schedules—might emerge under a compressed workweek?",
+        "How might widespread four-day schedules reshape consumer habits, childcare systems, and commuting patterns?",
+        "Should governments incentivize or regulate shorter workweeks, or leave experimentation entirely to individual employers?"
+      ]
+    }
+  }
+]
