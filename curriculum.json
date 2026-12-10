@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>FluentPath — Clean & Interactive English Learning</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#4f46e5',
+              600: '#4338ca',
+              700: '#3730a3',
+              900: '#1e1b4b',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body {
+      max-width: 100vw;
+      overflow-x: hidden;
+      touch-action: manipulation;
+    }
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+    html.dark body {
+      background-color: #090d16;
+      color: #f1f5f9;
+    }
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .preserve-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+    .fade-in {
+      animation: fadeIn 0.28s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    html.dark ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    html.dark ::-webkit-scrollbar-thumb {
+      background: #334155;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-900 dark:selection:bg-indigo-900 dark:selection:text-indigo-100 transition-colors">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+    <div class="w-full max-w-6xl mx-auto px-3 sm:px-6">
+      <div class="flex items-center justify-between gap-2 h-14 sm:h-16 min-w-0">
+        <!-- Brand Logo -->
+        <button onclick="navigateTo('home')" class="flex items-center gap-2 sm:gap-2.5 text-left group focus:outline-none min-w-0 py-1">
+          <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-display font-extrabold text-base shadow-sm shrink-0">
+            FP
+          </div>
+          <span class="font-display font-extrabold text-base sm:text-lg text-slate-900 dark:text-white tracking-tight truncate">
+            FluentPath
+          </span>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <nav id="desktop-nav" class="hidden md:flex items-center gap-1 flex-wrap">
+          <!-- Populated dynamically by JS -->
+        </nav>
+
+        <!-- Right Theme Toggle & Mobile Menu Trigger -->
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button
+            id="theme-toggle-btn"
+            onclick="toggleDarkMode()"
+            class="p-2.5 sm:p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200/80 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition focus:outline-none min-w-[40px] min-h-[40px] flex items-center justify-center"
+            aria-label="Toggle Dark Mode"
+            title="Toggle Dark Mode"
+          >
+            <i id="theme-toggle-icon" data-lucide="moon" class="w-4 h-4"></i>
+          </button>
+
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none min-w-[40px] min-h-[40px] flex items-center justify-center" aria-label="Toggle Menu">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="hidden md:hidden border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 sm:px-4 py-3 space-y-1.5 shadow-lg max-h-[80vh] overflow-y-auto">
+      <!-- Populated dynamically by JS -->
+    </div>
+  </header>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast" class="fixed bottom-4 left-3 right-3 sm:left-auto sm:right-5 sm:bottom-5 sm:max-w-sm z-50 hidden items-center gap-2.5 bg-slate-900 dark:bg-slate-800 text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-2xl shadow-xl border border-transparent dark:border-slate-700 transition-all">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+    <span id="toast-message" class="break-words">Progress saved!</span>
+  </div>
+
+  <!-- Main Content Container -->
+  <main id="app-content" class="flex-1 w-full max-w-6xl mx-auto px-3 sm:px-6 py-6 sm:py-10 min-w-0">
+    <!-- Views are rendered here dynamically -->
+  </main>
+
+  <!-- Clean Minimal Footer -->
+  <footer class="border-t border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 mt-10 sm:mt-12 transition-colors">
+    <div class="w-full max-w-6xl mx-auto px-3 sm:px-6 py-5 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-1.5 sm:gap-2">
+        <span class="font-display font-bold text-slate-800 dark:text-slate-100">FluentPath</span>
+        <span>• Practical English for Everyday Life & Exams</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <button onclick="resetProgress()" class="py-1.5 px-2 text-xs text-slate-400 dark:text-slate-500 hover:text-rose-600 dark:hover:text-rose-400 transition underline underline-offset-2">Reset Saved Progress</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION DATA & LOGIC                                              -->
+  <!-- ===================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // 1. CURRICULUM DATA (Loaded from ./articles.json & ./curriculum.json)
+    // -----------------------------------------------------------------------
+    const SECTIONS = [
+      {
+        id: 'home',
+        label: 'Home',
+        icon: 'home',
+        color: 'indigo',
+        desc: 'Overview & daily highlights'
+      },
+      {
+        id: 'daily',
+        label: 'Daily News',
+        icon: 'newspaper',
+        color: 'amber',
+        desc: 'Read longer real-world news across 6 categories adapted into Beginner, Intermediate, and Advanced English levels.'
+      },
+      {
+        id: 'conversation',
+        label: 'Conversation',
+        icon: 'message-circle',
+        color: 'emerald',
+        desc: 'Interactive real-world dialogues with audio playback and roleplay practice mode.'
+      },
+      {
+        id: 'grammar',
+        label: 'Grammar',
+        icon: 'layers',
+        color: 'indigo',
+        desc: 'Bite-sized rules with clear examples and instant interactive mini-quizzes.'
+      },
+      {
+        id: 'vocabulary',
+        label: 'Vocabulary',
+        icon: 'sparkles',
+        color: 'violet',
+        desc: 'Interactive flip flashcards categorized by level with pronunciation audio.'
+      },
+      {
+        id: 'ielts',
+        label: 'IELTS',
+        icon: 'award',
+        color: 'rose',
+        desc: 'Band 8+ Speaking cue cards, Task 2 essay structures, and timed practice.'
+      },
+      {
+        id: 'business',
+        label: 'Business English',
+        icon: 'briefcase',
+        color: 'cyan',
+        desc: 'Workplace scenarios, professional emails & meetings, and business vocabulary with audio.'
+      }
+    ];
+
+    // Minimal bundled fallbacks (overridden automatically by ./articles.json & ./curriculum.json)
+    let DAILY_NEWS_ARTICLES = [
+      {
+        id: 'news1',
+        category: 'Environment',
+        date: 'December 9, 2026',
+        readTime: '5 min read',
+        headline: 'Cities Turn Abandoned Rooftops into Urban Bee Sanctuaries',
+        summary: 'Major European and Asian cities are transforming unused concrete roofs into wildflower gardens to protect declining pollinator populations.',
+        levels: {
+          1: {
+            label: 'Level 1 • Beginner (A2)',
+            paragraphs: [
+              'Many big cities around the world are starting a new green project. Workers are planting colorful wildflowers on the flat roofs of tall office buildings.'
+            ]
+          },
+          2: {
+            label: 'Level 2 • Intermediate (B1–B2)',
+            paragraphs: [
+              'Across major cities in Europe and Asia, urban planners are converting empty concrete rooftops into thriving wildflower sanctuaries.'
+            ]
+          },
+          3: {
+            label: 'Level 3 • Advanced (C1)',
+            paragraphs: [
+              'In a concerted effort to mitigate biodiversity loss, municipal authorities are retrofitting underutilized commercial rooftops into biodiverse pollinator sanctuaries.'
+            ]
+          }
+        },
+        vocabulary: [],
+        quiz: [],
+        discussion: { normal: [], advanced: [] }
+      }
+    ];
+
+    let CONVERSATIONS = [
+      {
+        id: 'conv1',
+        title: 'Ordering at a Specialty Café',
+        level: 'Beginner – Intermediate',
+        setting: 'A busy neighborhood coffee shop on a weekday morning.',
+        keyPhrases: ['Can I get...', 'for here or to go'],
+        lines: [
+          { speaker: 'A', role: 'Barista', text: 'Good morning! What can I get started for you today?' },
+          { speaker: 'B', role: 'You', text: 'Hi! Could I get a medium iced latte with oat milk, please?' }
+        ]
+      }
+    ];
+
+    let GRAMMAR_LESSONS = [
+      {
+        id: 'gram18',
+        level: 'Beginner',
+        title: 'Prepositions of Time: At, On, In',
+        badge: 'Prepositions',
+        summary: 'Use "at" for exact times, "on" for days and dates, and "in" for longer periods.',
+        rules: [
+          { label: 'Scale of Time', formula: 'at (clock time) • on (days/dates) • in (months/years)', example: 'We meet at 9:00 AM on Monday in October.' }
+        ],
+        quiz: [
+          {
+            question: 'Our flight departs ________ 7:15 AM sharp.',
+            options: ['at', 'on', 'in'],
+            answer: 0,
+            explanation: 'Specific clock times take "at".'
+          }
+        ]
+      }
+    ];
+
+    let VOCABULARY_CARDS = [
+      {
+        id: 'v_beg_1',
+        word: 'Curious',
+        phonetic: '/ˈkjʊr.i.əs/',
+        pos: 'Adjective',
+        level: 'Beginner',
+        definition: 'Eager to know or learn something new.',
+        synonyms: ['inquisitive', 'interested', 'eager'],
+        example: 'Children are naturally curious about how things work.'
+      }
+    ];
+
+    let DAILY_IDIOMS = [
+      {
+        id: 'idiom_1',
+        phrase: 'Bite the bullet',
+        phonetic: '/ˌbaɪt ðə ˈbʊl.ɪt/',
+        level: 'Intermediate',
+        meaning: 'To force yourself to do something difficult or overdue without putting it off any longer.',
+        example: 'I kept delaying the exam registration, so I finally bit the bullet and signed up today.'
+      }
+    ];
+
+    let BUSINESS_ENGLISH_DATA = {
+      scenarios: [
+        {
+          id: 'biz_s1',
+          title: 'Aligning on Scope & Deadlines in a Kickoff Call',
+          category: 'Meetings',
+          level: 'Intermediate',
+          context: 'A project lead and client align on deliverables, milestones, and timelines.',
+          phrases: [],
+          dialogue: []
+        }
+      ],
+      vocabulary: []
+    };
+
+    let IELTS_DATA = {
+      examFormat: {
+        totalDuration: 'Approx. 2 hours 45 minutes',
+        note: 'Listening, Reading, and Writing are taken in one sitting without breaks.',
+        sections: [
+          { name: 'Listening', duration: '30 mins', questions: '40 questions', details: 'Four recorded monologues and conversations.' },
+          { name: 'Reading', duration: '60 mins', questions: '40 questions', details: 'Three long passages.' },
+          { name: 'Writing', duration: '60 mins', questions: '2 tasks', details: 'Task 1 (150 words) + Task 2 essay (250 words).' },
+          { name: 'Speaking', duration: '11–14 mins', questions: '3 parts', details: 'Face-to-face interview.' }
+        ]
+      },
+      speakingPart1: [],
+      speakingPart2: [],
+      speakingPart3: [],
+      skills: [],
+      task2Structure: { prompt: '', paragraphs: [] },
+      miniQuestion: null
+    };
+
+    // -----------------------------------------------------------------------
+    // 1B. EXTERNAL JSON LOADERS (articles.json + curriculum.json)
+    // -----------------------------------------------------------------------
+    async function loadExternalContent() {
+      const cacheBust = `?t=${Date.now()}`;
+      const [articlesRes, curriculumRes] = await Promise.allSettled([
+        fetch(`./articles.json${cacheBust}`),
+        fetch(`./curriculum.json${cacheBust}`)
+      ]);
+
+      if (articlesRes.status === 'fulfilled' && articlesRes.value.ok) {
+        try {
+          const articlesData = await articlesRes.value.json();
+          if (Array.isArray(articlesData) && articlesData.length > 0) {
+            DAILY_NEWS_ARTICLES = articlesData;
+          }
+        } catch (err) {
+          console.info('Using bundled Daily News fallback.');
+        }
+      }
+
+      if (curriculumRes.status === 'fulfilled' && curriculumRes.value.ok) {
+        try {
+          const curr = await curriculumRes.value.json();
+          if (curr && typeof curr === 'object') {
+            if (Array.isArray(curr.conversations) && curr.conversations.length > 0) {
+              CONVERSATIONS = curr.conversations;
+            }
+            if (Array.isArray(curr.grammarLessons) && curr.grammarLessons.length > 0) {
+              GRAMMAR_LESSONS = curr.grammarLessons;
+              selectedGrammarId = GRAMMAR_LESSONS[0].id;
+            }
+            if (Array.isArray(curr.vocabularyCards) && curr.vocabularyCards.length > 0) {
+              VOCABULARY_CARDS = curr.vocabularyCards;
+            }
+            if (Array.isArray(curr.dailyIdioms) && curr.dailyIdioms.length > 0) {
+              DAILY_IDIOMS = curr.dailyIdioms;
+            }
+            if (curr.businessEnglish && typeof curr.businessEnglish === 'object') {
+              BUSINESS_ENGLISH_DATA = {
+                scenarios: Array.isArray(curr.businessEnglish.scenarios) ? curr.businessEnglish.scenarios : BUSINESS_ENGLISH_DATA.scenarios,
+                vocabulary: Array.isArray(curr.businessEnglish.vocabulary) ? curr.businessEnglish.vocabulary : BUSINESS_ENGLISH_DATA.vocabulary
+              };
+            }
+            if (curr.ielts && typeof curr.ielts === 'object') {
+              IELTS_DATA = { ...IELTS_DATA, ...curr.ielts };
+            }
+          }
+        } catch (err) {
+          console.info('Using bundled Curriculum fallback.');
+        }
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 2. STATE MANAGEMENT
+    // -----------------------------------------------------------------------
+    const DEFAULT_STATE = {
+      activeTab: 'home',
+      darkMode: false,
+      dailyCompleted: [],
+      convCompleted: [],
+      grammarScores: {},
+      vocabLearned: [],
+      businessCompleted: [],
+      ieltsCompleted: []
+    };
+
+    let state = loadState();
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem('fluentpath_state_v1');
+        if (!raw) return { ...DEFAULT_STATE };
+        const parsed = JSON.parse(raw);
+        return {
+          ...DEFAULT_STATE,
+          ...parsed,
+          darkMode: Boolean(parsed.darkMode),
+          dailyCompleted: Array.isArray(parsed.dailyCompleted) ? parsed.dailyCompleted : [],
+          convCompleted: Array.isArray(parsed.convCompleted) ? parsed.convCompleted : [],
+          grammarScores: parsed.grammarScores && typeof parsed.grammarScores === 'object' ? parsed.grammarScores : {},
+          vocabLearned: Array.isArray(parsed.vocabLearned) ? parsed.vocabLearned : [],
+          businessCompleted: Array.isArray(parsed.businessCompleted) ? parsed.businessCompleted : [],
+          ieltsCompleted: Array.isArray(parsed.ieltsCompleted) ? parsed.ieltsCompleted : []
+        };
+      } catch (e) {
+        return { ...DEFAULT_STATE };
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem('fluentpath_state_v1', JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function resetProgress() {
+      state = { ...DEFAULT_STATE };
+      saveState();
+      renderView();
+      showToast('All learning progress has been reset.');
+    }
+
+    // -----------------------------------------------------------------------
+    // 3. AUDIO & UI UTILITIES
+    // -----------------------------------------------------------------------
+    function speakText(text, btnEl = null, rate = 0.94) {
+      if (!('speechSynthesis' in window)) {
+        showToast('Audio playback is not supported in this browser.');
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'en-US';
+      utterance.rate = rate;
+      if (btnEl) {
+        btnEl.classList.add('ring-2', 'ring-indigo-400');
+        utterance.onend = () => btnEl.classList.remove('ring-2', 'ring-indigo-400');
+      }
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function stopSpeech() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    }
+
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2600);
+    }
+
+    function applyDarkModeUI() {
+      document.documentElement.classList.toggle('dark', state.darkMode);
+      const iconEl = document.getElementById('theme-toggle-icon');
+      if (iconEl) iconEl.setAttribute('data-lucide', state.darkMode ? 'sun' : 'moon');
+    }
+
+    function toggleDarkMode() {
+      state.darkMode = !state.darkMode;
+      saveState();
+      applyDarkModeUI();
+      renderView();
+      showToast(state.darkMode ? 'Dark mode enabled.' : 'Light mode enabled.');
+    }
+
+    function getSectionProgress(sectionId) {
+      switch (sectionId) {
+        case 'daily':
+          return { done: state.dailyCompleted.length, total: DAILY_NEWS_ARTICLES.length || 1 };
+        case 'conversation':
+          return { done: state.convCompleted.length, total: CONVERSATIONS.length || 1 };
+        case 'grammar':
+          return { done: Object.keys(state.grammarScores).length, total: GRAMMAR_LESSONS.length || 1 };
+        case 'vocabulary':
+          return { done: state.vocabLearned.length, total: VOCABULARY_CARDS.length || 1 };
+        case 'business':
+          return {
+            done: state.businessCompleted.length,
+            total: Math.max(1, BUSINESS_ENGLISH_DATA.scenarios.length + BUSINESS_ENGLISH_DATA.vocabulary.length)
+          };
+        case 'ielts':
+          return {
+            done: state.ieltsCompleted.length,
+            total: Math.max(1, IELTS_DATA.speakingPart1.length + IELTS_DATA.speakingPart2.length + IELTS_DATA.speakingPart3.length + 2)
+          };
+        default:
+          return { done: 0, total: 0 };
+      }
+    }
+
+    function renderNavigation() {
+      const desktopNav = document.getElementById('desktop-nav');
+      const mobileNav = document.getElementById('mobile-nav');
+
+      desktopNav.innerHTML = SECTIONS.map(sec => {
+        const active = state.activeTab === sec.id;
+        return `
+          <button
+            onclick="navigateTo('${sec.id}')"
+            class="px-3.5 py-2 rounded-xl text-sm font-medium transition flex items-center gap-1.5 ${
+              active
+                ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300 font-semibold'
+                : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100/70 dark:hover:bg-slate-800/70'
+            }"
+          >
+            <i data-lucide="${sec.icon}" class="w-4 h-4 ${active ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-400 dark:text-slate-500'}"></i>
+            <span>${sec.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      mobileNav.innerHTML = SECTIONS.map(sec => {
+        const active = state.activeTab === sec.id;
+        return `
+          <button
+            onclick="navigateTo('${sec.id}'); toggleMobileMenu(false);"
+            class="w-full px-4 py-3 rounded-xl text-sm font-medium transition flex items-center justify-between min-h-[44px] ${
+              active
+                ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300 font-semibold'
+                : 'text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
+            }"
+          >
+            <span class="flex items-center gap-2.5">
+              <i data-lucide="${sec.icon}" class="w-4 h-4 ${active ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-400 dark:text-slate-500'}"></i>
+              ${sec.label}
+            </span>
+            ${sec.id !== 'home' ? `<span class="text-xs text-slate-400 dark:text-slate-500">${getSectionProgress(sec.id).done}/${getSectionProgress(sec.id).total}</span>` : ''}
+          </button>
+        `;
+      }).join('');
+
+      applyDarkModeUI();
+      lucide.createIcons();
+    }
+
+    function toggleMobileMenu(forceState) {
+      const mobileNav = document.getElementById('mobile-nav');
+      if (typeof forceState === 'boolean') mobileNav.classList.toggle('hidden', !forceState);
+      else mobileNav.classList.toggle('hidden');
+    }
+
+    function navigateTo(tabId) {
+      state.activeTab = tabId;
+      saveState();
+      renderNavigation();
+      renderView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // -----------------------------------------------------------------------
+    // 4. VIEW RENDERERS
+    // -----------------------------------------------------------------------
+    function renderView() {
+      const container = document.getElementById('app-content');
+      switch (state.activeTab) {
+        case 'home': container.innerHTML = renderHomeView(); break;
+        case 'daily': container.innerHTML = renderDailyView(); break;
+        case 'conversation': container.innerHTML = renderConversationView(); break;
+        case 'grammar': container.innerHTML = renderGrammarView(); break;
+        case 'vocabulary': container.innerHTML = renderVocabularyView(); break;
+        case 'business': container.innerHTML = renderBusinessView(); break;
+        case 'ielts': container.innerHTML = renderIeltsView(); break;
+      }
+      lucide.createIcons();
+    }
+
+    // --- HOME VIEW ---
+    let dailyIdiomOffset = 0;
+    function getCurrentDailyIdiom() {
+      const now = new Date();
+      const startOfYear = new Date(now.getFullYear(), 0, 0);
+      const dayOfYear = Math.floor((now - startOfYear) / 86400000);
+      return DAILY_IDIOMS[(dayOfYear + dailyIdiomOffset) % DAILY_IDIOMS.length];
+    }
+    function cycleDailyIdiom() {
+      dailyIdiomOffset = (dailyIdiomOffset + 1) % DAILY_IDIOMS.length;
+      renderView();
+    }
+
+    function renderHomeView() {
+      const modules = SECTIONS.filter(s => s.id !== 'home');
+      let totalDone = 0, totalAll = 0;
+      modules.forEach(m => {
+        const p = getSectionProgress(m.id);
+        totalDone += p.done;
+        totalAll += p.total;
+      });
+      const overallPct = totalAll > 0 ? Math.round((totalDone / totalAll) * 100) : 0;
+      const idiom = getCurrentDailyIdiom();
+
+      return `
+        <div class="fade-in space-y-8">
+          <section class="bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 lg:p-10 shadow-sm">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+              <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 text-xs font-semibold mb-4">
+                  <span class="w-2 h-2 rounded-full bg-indigo-600"></span>
+                  Your Personal English Studio
+                </div>
+                <h1 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 dark:text-white tracking-tight leading-tight mb-4">
+                  Speak naturally, write clearly, and master English step by step.
+                </h1>
+                <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                  Articles load from <code class="text-xs px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800">articles.json</code> and all lessons load from <code class="text-xs px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800">curriculum.json</code> for clean, scalable updates.
+                </p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <button onclick="navigateTo('daily')" class="px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-sm transition flex items-center gap-2">
+                    <i data-lucide="newspaper" class="w-4 h-4"></i>
+                    <span>Read Today's News (${DAILY_NEWS_ARTICLES.length})</span>
+                  </button>
+                  <button onclick="navigateTo('conversation')" class="px-5 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200/80 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 font-semibold text-sm transition flex items-center gap-2">
+                    <i data-lucide="mic" class="w-4 h-4 text-emerald-600"></i>
+                    <span>Practice Speaking</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="w-full lg:w-64 shrink-0 bg-slate-50 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700/80 rounded-2xl p-5">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Overall Progress</span>
+                  <span class="text-sm font-bold text-indigo-600 dark:text-indigo-400">${overallPct}%</span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden mb-3">
+                  <div class="h-full bg-indigo-600 rounded-full transition-all duration-500" style="width: ${overallPct}%"></div>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400">
+                  <strong class="text-slate-700 dark:text-slate-200">${totalDone} of ${totalAll}</strong> activities completed.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Daily Idiom -->
+          <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/90 dark:border-slate-800 p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1.5">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">Daily Idiom • ${idiom.level}</span>
+              <div class="flex items-center gap-2">
+                <h2 class="font-display font-bold text-xl text-slate-900 dark:text-white">“${idiom.phrase}”</h2>
+                <span class="text-xs font-mono text-slate-400">${idiom.phonetic}</span>
+                <button onclick="speakText('${idiom.phrase.replace(/'/g, "\\'")}. ${idiom.example.replace(/'/g, "\\'")}', this)" class="p-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-indigo-600 dark:text-indigo-400">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300">${idiom.meaning}</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400 italic">“${idiom.example}”</p>
+            </div>
+            <button onclick="cycleDailyIdiom()" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 shrink-0 self-start sm:self-center">
+              Next Idiom
+            </button>
+          </section>
+
+          <!-- Module Cards -->
+          <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${modules.map(sec => {
+              const prog = getSectionProgress(sec.id);
+              const pct = Math.round((prog.done / prog.total) * 100);
+              return `
+                <div onclick="navigateTo('${sec.id}')" class="group cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/90 dark:border-slate-800 p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between mb-4">
+                      <div class="w-11 h-11 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+                        <i data-lucide="${sec.icon}" class="w-5 h-5"></i>
+                      </div>
+                      <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                        ${prog.done} / ${prog.total} done
+                      </span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-1.5">${sec.label}</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed mb-5">${sec.desc}</p>
+                  </div>
+                  <div>
+                    <div class="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mb-3">
+                      <div class="h-full bg-indigo-600 rounded-full" style="width: ${pct}%"></div>
+                    </div>
+                    <div class="flex items-center justify-between text-xs font-semibold text-indigo-600 dark:text-indigo-400">
+                      <span>Explore ${sec.label}</span>
+                      <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </section>
+        </div>
+      `;
+    }
+
+    // --- DAILY NEWS VIEW ---
+    let newsCategoryFilter = 'All';
+    let selectedNewsId = null;
+    let activeReadingLevel = 2;
+    let audioSpeed = 1.0;
+    let activeTooltipWord = null;
+
+    function setNewsCategory(cat) { newsCategoryFilter = cat; renderView(); }
+    function openNewsArticle(id, level = activeReadingLevel) {
+      stopSpeech();
+      selectedNewsId = id;
+      activeReadingLevel = level;
+      activeTooltipWord = null;
+      renderView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function closeNewsArticle() {
+      stopSpeech();
+      selectedNewsId = null;
+      activeTooltipWord = null;
+      renderView();
+    }
+    function setArticleReadingLevel(lvl) {
+      stopSpeech();
+      activeReadingLevel = lvl;
+      activeTooltipWord = null;
+      renderView();
+    }
+    function toggleAudioSpeed() {
+      audioSpeed = audioSpeed === 1.0 ? 0.8 : 1.0;
+      renderView();
+    }
+    function playArticleAudio(articleId) {
+      const article = DAILY_NEWS_ARTICLES.find(a => a.id === articleId);
+      if (!article) return;
+      speakText(`${article.headline}. ${article.levels[activeReadingLevel].paragraphs.join(' ')}`, null, audioSpeed);
+      showToast(`Reading article aloud at ${audioSpeed}x speed...`);
+    }
+    function inspectArticleWord(rawWord) {
+      const cleaned = rawWord.replace(/^[^a-zA-Z0-9'-]+|[^a-zA-Z0-9'-]+$/g, '');
+      if (!cleaned) return;
+      const key = cleaned.toLowerCase();
+      const article = DAILY_NEWS_ARTICLES.find(a => a.id === selectedNewsId);
+      const curated = article?.vocabulary?.find(v => v.word.toLowerCase() === key || v.base.toLowerCase() === key);
+      activeTooltipWord = curated
+        ? { ...curated, lookupKey: key, isCurated: true }
+        : { lookupKey: key, base: cleaned, phonetic: '', pos: 'Word', definition: `Selected word: "${cleaned}". Tap speaker to hear pronunciation.`, example: '' };
+      renderView();
+    }
+    function toggleNewsRead(id) {
+      if (state.dailyCompleted.includes(id)) {
+        state.dailyCompleted = state.dailyCompleted.filter(item => item !== id);
+      } else {
+        state.dailyCompleted.push(id);
+        showToast('Article marked as read!');
+      }
+      saveState();
+      renderView();
+    }
+
+    function renderInteractiveParagraph(text, vocabList = []) {
+      const vocabSet = new Set(vocabList.flatMap(v => [v.word.toLowerCase(), v.base.toLowerCase()]));
+      return text.split(/([A-Za-z]+(?:['’-][A-Za-z]+)*)/g).map(token => {
+        if (!token) return '';
+        if (/^[A-Za-z]+(?:['’-][A-Za-z]+)*$/.test(token)) {
+          const lower = token.toLowerCase();
+          const isKeyVocab = vocabSet.has(lower);
+          const safeArg = token.replace(/'/g, "\\'");
+          if (isKeyVocab) {
+            return `<span role="button" tabindex="0" onclick="inspectArticleWord('${safeArg}')" class="inline font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50/90 dark:bg-indigo-950/80 border-b-2 border-indigo-300 px-1 rounded cursor-pointer">${token}</span>`;
+          }
+          return `<span role="button" tabindex="0" onclick="inspectArticleWord('${safeArg}')" class="inline hover:bg-amber-100/80 dark:hover:bg-slate-800 rounded px-0.5 cursor-pointer">${token}</span>`;
+        }
+        return token;
+      }).join('');
+    }
+
+    function renderDailyView() {
+      if (selectedNewsId) {
+        const article = DAILY_NEWS_ARTICLES.find(a => a.id === selectedNewsId);
+        if (article) return renderNewsReaderView(article);
+      }
+
+      const categories = ['All', 'Environment', 'Technology', 'Culture & Food', 'Global Business', 'Science & Space', 'Health & Wellness'];
+      const filteredArticles = newsCategoryFilter === 'All'
+        ? DAILY_NEWS_ARTICLES
+        : DAILY_NEWS_ARTICLES.filter(a => a.category === newsCategoryFilter);
+
+      return `
+        <div class="fade-in space-y-6">
+          <div class="bg-white dark:bg-slate-900 p-4 sm:p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-2 text-amber-600 dark:text-amber-400 text-xs font-bold uppercase tracking-wider mb-1">
+                  <i data-lucide="newspaper" class="w-4 h-4"></i>
+                  <span>Daily English News</span>
+                </div>
+                <h1 class="font-display font-bold text-xl sm:text-2xl text-slate-900 dark:text-white">Today's Levelled News Stories</h1>
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Loaded from <code class="text-xs">articles.json</code> across Beginner, Intermediate, and Advanced levels.</p>
+              </div>
+              <div class="bg-slate-100 dark:bg-slate-800 p-1 rounded-xl flex items-center gap-1 self-start">
+                ${[{ lvl: 1, name: 'Level 1 • A2' }, { lvl: 2, name: 'Level 2 • B1-B2' }, { lvl: 3, name: 'Level 3 • C1' }].map(item => `
+                  <button onclick="setArticleReadingLevel(${item.lvl})" class="px-3 py-2 rounded-lg text-xs font-semibold transition ${activeReadingLevel === item.lvl ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 dark:text-slate-300'}">${item.name}</button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 pt-3 border-t border-slate-100 dark:border-slate-800 overflow-x-auto no-scrollbar pb-1">
+              ${categories.map(cat => `
+                <button onclick="setNewsCategory('${cat}')" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold transition ${newsCategoryFilter === cat ? 'bg-slate-900 dark:bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">${cat}</button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            ${filteredArticles.map(article => {
+              const isRead = state.dailyCompleted.includes(article.id);
+              const levelInfo = article.levels[activeReadingLevel] || article.levels[1];
+              return `
+                <article onclick="openNewsArticle('${article.id}')" class="group cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border ${isRead ? 'border-emerald-300 dark:border-emerald-700' : 'border-slate-200/90 dark:border-slate-800'} p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                      <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-50 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300">${article.category}</span>
+                      <span class="text-xs text-slate-400">${article.date} • ${article.readTime}</span>
+                    </div>
+                    <h2 class="font-display font-bold text-xl text-slate-900 dark:text-white group-hover:text-indigo-600 mb-2.5">${article.headline}</h2>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">${article.summary}</p>
+                  </div>
+                  <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                    <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300">${levelInfo.label}</span>
+                    <span class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 flex items-center gap-1">Read Article <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderNewsReaderView(article) {
+      const isRead = state.dailyCompleted.includes(article.id);
+      const levelContent = article.levels[activeReadingLevel] || article.levels[1];
+
+      return `
+        <div class="fade-in max-w-4xl mx-auto space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm">
+            <button onclick="closeNewsArticle()" class="inline-flex items-center gap-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-indigo-600 px-3 py-2 rounded-xl">
+              <i data-lucide="arrow-left" class="w-4 h-4"></i>
+              <span>Back to All News</span>
+            </button>
+            <div class="flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
+              ${[{ lvl: 1, label: 'Level 1' }, { lvl: 2, label: 'Level 2' }, { lvl: 3, label: 'Level 3' }].map(item => `
+                <button onclick="setArticleReadingLevel(${item.lvl})" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition ${activeReadingLevel === item.lvl ? 'bg-indigo-600 text-white' : 'text-slate-600 dark:text-slate-300'}">${item.label}</button>
+              `).join('')}
+            </div>
+          </div>
+
+          <article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-6 sm:p-10 shadow-sm space-y-6">
+            <div class="space-y-4 border-b border-slate-100 dark:border-slate-800 pb-6">
+              <div class="flex flex-wrap items-center gap-2.5 text-xs">
+                <span class="font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-50 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300">${article.category}</span>
+                <span class="font-semibold px-2.5 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300">${levelContent.label}</span>
+                <span class="text-slate-400">${article.date} • ${article.readTime}</span>
+              </div>
+              <h1 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white leading-tight">${article.headline}</h1>
+              <div class="flex flex-wrap items-center gap-2.5 pt-2">
+                <button onclick="playArticleAudio('${article.id}')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold flex items-center gap-2">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i>
+                  <span>Listen to Article</span>
+                </button>
+                <button onclick="toggleAudioSpeed()" class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold">
+                  Speed: ${audioSpeed === 0.8 ? '0.8x' : '1.0x'}
+                </button>
+                <button onclick="stopSpeech()" class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold">
+                  Stop
+                </button>
+              </div>
+            </div>
+
+            ${activeTooltipWord ? `
+              <div class="p-4 rounded-2xl bg-indigo-50 dark:bg-slate-800 border border-indigo-200 dark:border-indigo-800 flex items-start justify-between gap-4">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-display font-bold text-lg text-indigo-950 dark:text-white capitalize">${activeTooltipWord.base}</span>
+                    <button onclick="speakText('${activeTooltipWord.base.replace(/'/g, "\\'")}', this)" class="p-1.5 rounded-lg bg-white dark:bg-slate-900 text-indigo-600">
+                      <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                    </button>
+                  </div>
+                  <p class="text-sm text-slate-800 dark:text-slate-200 mt-1">${activeTooltipWord.definition}</p>
+                </div>
+                <button onclick="activeTooltipWord = null; renderView();" class="text-slate-400 p-1"><i data-lucide="x" class="w-4 h-4"></i></button>
+              </div>
+            ` : ''}
+
+            <div class="space-y-4 text-slate-700 dark:text-slate-300 text-base sm:text-[17px] leading-relaxed">
+              ${levelContent.paragraphs.map(p => `<p>${renderInteractiveParagraph(p, article.vocabulary)}</p>`).join('')}
+            </div>
+
+            <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex justify-end">
+              <button onclick="toggleNewsRead('${article.id}')" class="py-3 px-5 rounded-xl text-xs font-semibold ${isRead ? 'bg-emerald-600 text-white' : 'bg-slate-900 dark:bg-indigo-600 text-white'}">
+                ${isRead ? 'Article Marked as Read' : 'Mark Article as Read'}
+              </button>
+            </div>
+          </article>
+        </div>
+      `;
+    }
+
+    // --- CONVERSATION, GRAMMAR, VOCABULARY, BUSINESS, IELTS VIEWS ---
+    let selectedConvIndex = 0;
+    function selectConversation(idx) { selectedConvIndex = idx; renderView(); }
+    function markConvDone(id) {
+      if (!state.convCompleted.includes(id)) {
+        state.convCompleted.push(id);
+        saveState();
+        showToast('Dialogue completed!');
+        renderView();
+      }
+    }
+    function renderConversationView() {
+      const conv = CONVERSATIONS[selectedConvIndex] || CONVERSATIONS[0];
+      return `
+        <div class="fade-in space-y-6">
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h1 class="font-display font-bold text-2xl text-slate-900 dark:text-white">Interactive Dialogue Practice</h1>
+              <p class="text-sm text-slate-500 dark:text-slate-400">${conv.setting}</p>
+            </div>
+            <div class="flex gap-2">
+              ${CONVERSATIONS.map((c, i) => `
+                <button onclick="selectConversation(${i})" class="px-3.5 py-2 rounded-xl text-xs font-semibold ${selectedConvIndex === i ? 'bg-emerald-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'}">${i + 1}. ${c.title.split(':')[0]}</button>
+              `).join('')}
+            </div>
+          </div>
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 space-y-4">
+            ${conv.lines.map(line => `
+              <div class="flex ${line.speaker === 'B' ? 'justify-end' : 'justify-start'}">
+                <div class="max-w-lg rounded-2xl p-4 ${line.speaker === 'B' ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-100'}">
+                  <div class="flex items-center justify-between gap-3 mb-1">
+                    <span class="text-[11px] font-bold uppercase">${line.role}</span>
+                    <button onclick="speakText('${line.text.replace(/'/g, "\\'")}', this)"><i data-lucide="volume-2" class="w-3.5 h-3.5"></i></button>
+                  </div>
+                  <p class="text-sm">${line.text}</p>
+                </div>
+              </div>
+            `).join('')}
+            <div class="pt-3 flex justify-end">
+              <button onclick="markConvDone('${conv.id}')" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold">Complete Dialogue</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    let selectedGrammarId = GRAMMAR_LESSONS[0].id;
+    let quizAnswers = {};
+    function selectGrammarLesson(id) { selectedGrammarId = id; renderView(); }
+    function answerGrammarQuiz(lessonId, qIdx, optIdx) {
+      quizAnswers[`${lessonId}_${qIdx}`] = optIdx;
+      state.grammarScores[lessonId] = 1;
+      saveState();
+      renderView();
+    }
+    function renderGrammarView() {
+      const lesson = GRAMMAR_LESSONS.find(l => l.id === selectedGrammarId) || GRAMMAR_LESSONS[0];
+      return `
+        <div class="fade-in space-y-6">
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 flex flex-wrap gap-2">
+            ${GRAMMAR_LESSONS.map(g => `
+              <button onclick="selectGrammarLesson('${g.id}')" class="px-3.5 py-2 rounded-xl text-xs font-semibold ${lesson.id === g.id ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'}">${g.title}</button>
+            `).join('')}
+          </div>
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 space-y-4">
+            <h2 class="font-display font-bold text-xl text-slate-900 dark:text-white">${lesson.title}</h2>
+            <p class="text-sm text-slate-600 dark:text-slate-300">${lesson.summary}</p>
+            ${lesson.quiz.map((q, qIdx) => {
+              const choice = quizAnswers[`${lesson.id}_${qIdx}`];
+              return `
+                <div class="space-y-2 pt-2">
+                  <p class="text-sm font-semibold text-slate-800 dark:text-slate-100">${qIdx + 1}. ${q.question}</p>
+                  <div class="flex flex-wrap gap-2">
+                    ${q.options.map((opt, optIdx) => `
+                      <button onclick="answerGrammarQuiz('${lesson.id}', ${qIdx}, ${optIdx})" class="px-4 py-2 rounded-xl border text-xs ${choice === optIdx ? (optIdx === q.answer ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white') : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200'}">${opt}</button>
+                    `).join('')}
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    let currentCardIdx = 0;
+    let isCardFlipped = false;
+    function flipVocabCard() { isCardFlipped = !isCardFlipped; renderView(); }
+    function nextVocabCard(dir) { currentCardIdx = (currentCardIdx + dir + VOCABULARY_CARDS.length) % VOCABULARY_CARDS.length; isCardFlipped = false; renderView(); }
+    function toggleVocabLearned(id) {
+      if (state.vocabLearned.includes(id)) state.vocabLearned = state.vocabLearned.filter(x => x !== id);
+      else state.vocabLearned.push(id);
+      saveState();
+      renderView();
+    }
+    function renderVocabularyView() {
+      const card = VOCABULARY_CARDS[currentCardIdx] || VOCABULARY_CARDS[0];
+      const isLearned = state.vocabLearned.includes(card.id);
+      return `
+        <div class="fade-in max-w-xl mx-auto space-y-5">
+          <div onclick="flipVocabCard()" class="cursor-pointer bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-8 text-center shadow-sm space-y-4">
+            <span class="text-xs font-bold uppercase text-violet-600">${card.level} • ${card.pos}</span>
+            <h2 class="font-display font-extrabold text-4xl text-slate-900 dark:text-white">${card.word}</h2>
+            <p class="text-sm font-mono text-slate-400">${card.phonetic}</p>
+            ${isCardFlipped ? `
+              <div class="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-2">
+                <p class="text-sm text-slate-700 dark:text-slate-200">${card.definition}</p>
+                <p class="text-xs text-slate-500 italic">“${card.example}”</p>
+              </div>
+            ` : `<p class="text-xs text-slate-400">Tap card to reveal definition</p>`}
+          </div>
+          <div class="flex items-center justify-between gap-3">
+            <button onclick="nextVocabCard(-1)" class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">Previous</button>
+            <button onclick="toggleVocabLearned('${card.id}')" class="px-4 py-2.5 rounded-xl ${isLearned ? 'bg-emerald-600 text-white' : 'bg-indigo-600 text-white'} text-xs font-semibold">${isLearned ? 'Learned!' : 'Mark Learned'}</button>
+            <button onclick="nextVocabCard(1)" class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs font-semibold">Next</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleBusinessCompleted(id) {
+      if (state.businessCompleted.includes(id)) state.businessCompleted = state.businessCompleted.filter(x => x !== id);
+      else state.businessCompleted.push(id);
+      saveState();
+      renderView();
+    }
+    function renderBusinessView() {
+      const sc = BUSINESS_ENGLISH_DATA.scenarios[0];
+      return `
+        <div class="fade-in space-y-6">
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 space-y-4">
+            <span class="text-xs font-bold uppercase text-cyan-700 dark:text-cyan-400">Business English • ${sc.category}</span>
+            <h1 class="font-display font-bold text-2xl text-slate-900 dark:text-white">${sc.title}</h1>
+            <p class="text-sm text-slate-600 dark:text-slate-300">${sc.context}</p>
+            <button onclick="toggleBusinessCompleted('${sc.id}')" class="px-4 py-2 rounded-xl bg-cyan-700 text-white text-xs font-semibold">
+              ${state.businessCompleted.includes(sc.id) ? 'Scenario Practiced' : 'Mark Scenario Practiced'}
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderIeltsView() {
+      return `
+        <div class="fade-in space-y-6">
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/90 dark:border-slate-800 space-y-4">
+            <span class="text-xs font-bold uppercase text-rose-600">IELTS Band 8.0+ Hub</span>
+            <h1 class="font-display font-bold text-2xl text-slate-900 dark:text-white">Exam Format & Speaking Cue Cards</h1>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              ${IELTS_DATA.examFormat.sections.map(sec => `
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700">
+                  <div class="font-bold text-slate-900 dark:text-white">${sec.name} (${sec.duration})</div>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">${sec.details}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -----------------------------------------------------------------------
+    // 5. INITIALIZATION
+    // -----------------------------------------------------------------------
+    async function initFluentPath() {
+      await loadExternalContent();
+      applyDarkModeUI();
+      renderNavigation();
+      renderView();
+    }
+
+    if (document.readyState === 'loading') {
+      window.addEventListener('DOMContentLoaded', initFluentPath);
+    } else {
+      initFluentPath();
+    }
+  </script>
+</body>
+</html>
