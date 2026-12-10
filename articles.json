@@ -1,5 +1,182 @@
 [
   {
+    "id": "news_2026_12_10",
+    "category": "Science & Space",
+    "date": "December 10, 2026",
+    "readTime": "5 min read",
+    "headline": "New Solar-Powered Satellites Successfully Clean Up Space Debris",
+    "summary": "Scientists celebrate a major milestone as innovative satellites use solar energy to safely capture and remove old space junk from Earth's orbit.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "There is a big problem around the Earth. Many old satellites and metal pieces float in space. People call this space debris. It can be dangerous for new rockets and working satellites.",
+          "Last week, scientists launched a special new satellite. This satellite is powered by the sun. It uses large solar sails to move quickly and catch old metal pieces.",
+          "When the satellite catches a piece of space junk, it holds it tight. Then, both objects fall down safely into the Earth's atmosphere. They burn up completely without causing any harm.",
+          "The mission was a great success. Space agencies hope to build more solar-powered satellites soon. This new method will keep the space around our planet clean and safe."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Orbiting our planet is a growing cloud of debris. Decades of space exploration have left behind thousands of defunct satellites, spent rocket stages, and tiny fragments. This orbital debris poses a serious threat to active spacecraft and future missions.",
+          "To tackle this issue, international engineers recently deployed an innovative robotic craft. Powered entirely by solar energy, the mission aims to locate and secure abandoned metal objects drifting in high-traffic orbital zones.",
+          "The craft approaches the target gently, deploys a robotic arm, and pushes the debris toward a lower altitude. As gravity pulls the combined payload downward, the friction of the atmosphere safely burns it away.",
+          "Astronomers and aerospace experts have praised the successful test. With fewer hazards in orbit, space exploration can continue more safely, ensuring that humanity keeps our technological skies clear."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "The escalating accumulation of orbital debris has long threatened the sustainability of space operations. Decades of unmitigated launches have populated low Earth orbit with an intricate web of defunct hardware and microscopic shrapnel, escalating collision risks exponentially.",
+          "In response to this looming crisis, an international consortium of aerospace engineers has successfully validated a groundbreaking remediation vehicle. Propelled by advanced solar technology, the craft identifies and captures derelict satellites with remarkable precision.",
+          "Employing lightweight magnetic tethers and targeted thrusters, the vehicle alters the trajectories of targeted debris, orchestrating a controlled descent into Earth's dense atmosphere where friction vaporizes the unwanted materials entirely.",
+          "This triumph marks a watershed moment in orbital management. By mitigating the hazards of space junk through sustainable propulsion, scientists have established a viable blueprint for preserving the orbital commons for future generations."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "debris",
+        "base": "debris",
+        "phonetic": "/dəˈbriː/",
+        "pos": "Noun",
+        "definition": "Scattered pieces, waste, or remains of something destroyed or broken down, such as space junk.",
+        "definitions": [
+          {
+            "sense": "Space junk or scattered fragments",
+            "pos": "Noun",
+            "definition": "Scattered pieces of waste or remnants, especially from destruction or space exploration.",
+            "example": "The explosion left behind thousands of metal debris floating in orbit."
+          },
+          {
+            "sense": "Construction or natural rubble",
+            "pos": "Noun",
+            "definition": "Broken fragments resulting from the demolition of a building or a natural disaster.",
+            "example": "Workers cleared the concrete debris from the street after the storm."
+          }
+        ],
+        "contextQuote": "Decades of space exploration have left behind thousands of defunct satellites, spent rocket stages, and tiny fragments. This orbital debris poses a serious threat...",
+        "example": "The storm scattered branches and other debris across the highway."
+      },
+      {
+        "word": "defunct",
+        "base": "defunct",
+        "phonetic": "/dɪˈfʌŋkt/",
+        "pos": "Adjective",
+        "definition": "No longer existing, operating, or functioning.",
+        "contextQuote": "Decades of space exploration have left behind thousands of defunct satellites...",
+        "example": "The company became defunct after losing all its investors."
+      },
+      {
+        "word": "deploy",
+        "base": "deploy",
+        "phonetic": "/dɪˈplɔɪ/",
+        "pos": "Verb",
+        "definition": "To bring into effective action or release equipment to be ready for use.",
+        "definitions": [
+          {
+            "sense": "To bring into action or position",
+            "pos": "Verb",
+            "definition": "To position resources or equipment strategically for a specific purpose.",
+            "example": "The agency will deploy the robotic craft to clean up the orbit."
+          },
+          {
+            "sense": "To send people into a situation",
+            "pos": "Verb",
+            "definition": "To send military personnel or experts on an operational mission.",
+            "example": "The government decided to deploy rescue teams to the flood zone."
+          }
+        ],
+        "contextQuote": "...international engineers recently deployed an innovative robotic craft.",
+        "example": "Engineers need to deploy the new software update by tonight."
+      },
+      {
+        "word": "innovative",
+        "base": "innovative",
+        "phonetic": "/ˈɪnəveɪtɪv/",
+        "pos": "Adjective",
+        "definition": "Featuring new methods; advanced and original.",
+        "contextQuote": "...international engineers recently deployed an innovative robotic craft.",
+        "example": "Her innovative design saved the company thousands of dollars in energy costs."
+      },
+      {
+        "word": "altitude",
+        "base": "altitude",
+        "phonetic": "/ˈæltɪtuːd/",
+        "pos": "Noun",
+        "definition": "The height of an object or point in relation to sea level or ground level.",
+        "contextQuote": "...and pushes the debris toward a lower altitude.",
+        "example": "The airplane maintained an altitude of thirty thousand feet."
+      },
+      {
+        "word": "friction",
+        "base": "friction",
+        "phonetic": "/ˈfrɪkʃən/",
+        "pos": "Noun",
+        "definition": "The resistance that one surface or object encounters when moving over another.",
+        "contextQuote": "As gravity pulls the combined payload downward, the friction of the atmosphere safely burns it away.",
+        "example": "Friction between the tires and the icy road caused the car to slip."
+      },
+      {
+        "word": "escalating",
+        "base": "escalate",
+        "phonetic": "/ˈɛskəleɪtɪŋ/",
+        "pos": "Adjective",
+        "definition": "Increasing rapidly in intensity, amount, or scale.",
+        "contextQuote": "The escalating accumulation of orbital debris has long threatened the sustainability of space operations.",
+        "example": "Dealing with escalating costs is the company's main priority this quarter."
+      },
+      {
+        "word": "descent",
+        "base": "descent",
+        "phonetic": "/dɪˈsɛnt/",
+        "pos": "Noun",
+        "definition": "An act of moving downward, dropping, or falling from a higher position.",
+        "contextQuote": "...orchestrating a controlled descent into Earth's dense atmosphere...",
+        "example": "The pilot began the final descent toward the airport runway."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary power source for the new cleaning spacecraft?",
+        "options": [
+          "Nuclear energy",
+          "Solar energy",
+          "Wind power"
+        ],
+        "answer": 1,
+        "explanation": "The text mentions that the craft is powered entirely by solar energy and solar sails."
+      },
+      {
+        "question": "What happens to the captured debris after it is pushed downward?",
+        "options": [
+          "It safely burns away in the atmosphere due to friction.",
+          "It crashes into the ocean causing environmental damage.",
+          "It bounces back up into a higher orbit."
+        ],
+        "answer": 0,
+        "explanation": "Gravity pulls the debris downward, and atmospheric friction vaporizes the unwanted materials entirely."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Have you ever heard about space junk before reading this article? What did you think about it?",
+        "Why do you think keeping Earth's orbit clean is important for everyday life on the ground?",
+        "How does solar power help make space missions more sustainable?",
+        "What is the most interesting piece of technology mentioned in the article?",
+        "Would you like to work in the aerospace industry? Why or why not?"
+      ],
+      "advanced": [
+        "In what ways might international cooperation be legally complicated when removing defunct satellites owned by different nations?",
+        "To what extent should private companies be held financially responsible for the debris they leave in space?",
+        "How might the commercialization of space tourism impact the density of orbital traffic in the coming decades?",
+        "What are the ethical implications of commercial entities altering or destroying derelict spacecraft without universal consensus?",
+        "How can governments balance the economic benefits of rapid satellite deployment with the long-term sustainability of low Earth orbit?"
+      ]
+    }
+  },
+  {
     "id": "news1",
     "category": "Environment",
     "date": "December 9, 2026",
