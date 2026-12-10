@@ -2,14 +2,14 @@ name: Generate Daily English Curriculum
 
 on:
 schedule:
-- cron: '15 6 * * *'
+- cron: '0 6 * * *'
 workflow_dispatch:
 
 permissions:
 contents: write
 
 jobs:
-generate-curriculum:
+generate:
 runs-on: ubuntu-latest
 steps:
 - name: Checkout repository
@@ -20,7 +20,7 @@ uses: actions/checkout@v4
     with:
       node-version: '20'
 
-  - name: Generate daily vocabulary, grammar, business & conversation items
+  - name: Generate daily curriculum items
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     run: node scripts/generate_daily_curriculum.mjs
@@ -30,5 +30,5 @@ uses: actions/checkout@v4
       git config user.name "fluentpath-bot"
       git config user.email "bot@users.noreply.github.com"
       git add curriculum.json
-      git diff --quiet && git diff --staged --quiet || git commit -m "Add daily vocabulary, grammar, business & conversation lessons"
+      git diff --quiet && git diff --staged --quiet || git commit -m "Add daily English curriculum items"
       git push
