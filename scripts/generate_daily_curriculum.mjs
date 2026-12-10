@@ -25,19 +25,39 @@ function safeLoadCurriculum(filePath) {
     return defaultData;
   }
 
+  try {
+    const raw = fs.readFileSync(filePath, 'utf8');
+    const parsed = JSON.parse(raw);
+    return {
+      ...defaultData,
+      ...(parsed && typeof parsed === 'object' ? parsed : {}),
+      conversations: Array.isArray(parsed?.conversations) ? parsed.conversations : [],
+      grammarLessons: Array.isArray(parsed?.grammarLessons) ? parsed.grammarLessons : [],
+      vocabularyCards: Array.isArray(parsed?.vocabularyCards) ? parsed.vocabularyCards : [],
+      dailyIdioms: Array.isArray(parsed?.dailyIdioms) ? parsed.dailyIdioms : [],
+      businessEnglish: {
+        scenarios: Array.isArray(parsed?.businessEnglish?.scenarios) ? parsed.businessEnglish.scenarios : [],
+        vocabulary: Array.isArray(parsed?.businessEnglish?.vocabulary) ? parsed.businessEnglish.vocabulary : []
+      },
+      ielts: parsed?.ielts && typeof parsed.ielts === 'object' ? parsed.ielts : {}
+    };
+  } catch (err) {
+    console.warn(`Could not parse ${filePath}, starting from default structure: ${err.message}`);
+    return defaultData;
+  }
+}
+
 function extractJsonObject(rawText) {
   if (typeof rawText !== 'string') {
     throw new Error('Gemini API response text was not a string.');
   }
 
-  // Remove optional ```json ... ``` fences if present
   const unfenced = rawText
     .replace(/^```json\s*/i, '')
     .replace(/^```\s*/i, '')
     .replace(/\s*```$/i, '')
     .trim();
 
-  // Extract outermost JSON object in case surrounding prose appeared
   const firstBrace = unfenced.indexOf('{');
   const lastBrace = unfenced.lastIndexOf('}');
   const candidate = firstBrace !== -1 && lastBrace !== -1 && lastBrace > firstBrace
@@ -55,6 +75,64 @@ function validateGeneratedBundle(bundle, dateTag) {
   if (!bundle || typeof bundle !== 'object') {
     throw new Error('Generated curriculum bundle is not a valid object.');
   }
+
+  const vocab = bundle.vocabularyCard;
+  const grammar = bundle.grammarLesson;
+  const biz = bundle.businessScenario;
+  const conv = bundle.conversation;
+
+  if (!vocab?.word || !vocab?.definition) {
+    throw new Error('Generated vocabularyCard is missing word or definition.');
+  }
+  if (!grammar?.title || !Array.isArray(grammar?.quiz) || grammar.quiz.length === 0) {
+    throw new Error('Generated grammarLesson is missing title or quiz.');
+  }
+  if (!biz?.title || !Array.isArray(biz?.dialogue) || biz.dialogue.length === 0) {
+    throw new Error('Generated businessScenario is missing title or dialogue.');
+  }
+  if (!conv?.title || !Array.isArray(conv?.lines) || conv.lines.length === 0) {
+    throw new Error('Generated conversation is missing title or lines.');
+  }
+
+  return {
+    vocabularyCard: {
+      id: vocab.id || `v_${dateTag}`,
+      word: String(vocab.word),
+      phonetic: String(vocab.phonetic || ''),
+      pos: String(vocab.pos || 'Noun'),
+      level: String(vocab.level || 'Intermediate'),
+      definition: String(vocab.definition),
+      synonyms: Array.isArray(vocab.synonyms) ? vocab.synonyms.slice(0, 4) : [],
+      example: String(vocab.example || '')
+    },
+    grammarLesson: {
+      id: grammar.id || `gram_${dateTag}`,
+      level: String(grammar.level || 'Intermediate'),
+      title: String(grammar.title),
+      badge: String(grammar.badge || 'Grammar'),
+      summary: String(grammar.summary || ''),
+      rules: Array.isArray(grammar.rules) ? grammar.rules : [],
+      quiz: grammar.quiz
+    },
+    businessScenario: {
+      id: biz.id || `biz_${dateTag}`,
+      title: String(biz.title),
+      category: String(biz.category || 'Meetings'),
+      level: String(biz.level || 'Intermediate'),
+      context: String(biz.context || ''),
+      phrases: Array.isArray(biz.phrases) ? biz.phrases : [],
+      dialogue: biz.dialogue
+    },
+    conversation: {
+      id: conv.id || `conv_${dateTag}`,
+      title: String(conv.title),
+      level: String(conv.level || 'Beginner – Intermediate'),
+      setting: String(conv.setting || ''),
+      keyPhrases: Array.isArray(conv.keyPhrases) ? conv.keyPhrases : [],
+      lines: conv.lines
+    }
+  };
+}
 
 async function callGeminiForBundle(modelName, prompt) {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
@@ -218,4 +296,4 @@ async function run() {
 run().catch(err => {
   console.error(err);
   process.exit(1);
-}
+});
