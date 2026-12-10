@@ -6,7 +6,7 @@ if (!GEMINI_API_KEY) {
 }
 
 const CURRICULUM_PATH = './curriculum.json';
-const MODEL = 'gemini-3.5-flash-lite';
+const MODELS = ['gemini-3.5-flash-lite', 'gemini-4-hydrogen', 'gemini-3.8-flash'];
 
 function safeLoadCurriculum(filePath) {
   const defaultData = {
@@ -25,27 +25,29 @@ function safeLoadCurriculum(filePath) {
     return defaultData;
   }
 
+function extractJsonObject(rawText) {
+  if (typeof rawText !== 'string') {
+    throw new Error('Gemini API response text was not a string.');
+  }
+
+  // Remove optional ```json ... ``` fences if present
+  const unfenced = rawText
+    .replace(/^```json\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
+
+  // Extract outermost JSON object in case surrounding prose appeared
+  const firstBrace = unfenced.indexOf('{');
+  const lastBrace = unfenced.lastIndexOf('}');
+  const candidate = firstBrace !== -1 && lastBrace !== -1 && lastBrace > firstBrace
+    ? unfenced.slice(firstBrace, lastBrace + 1)
+    : unfenced;
+
   try {
-    const raw = fs.readFileSync(filePath, 'utf8');
-    const parsed = JSON.parse(raw);
-    if (!parsed || typeof parsed !== 'object') {
-      return defaultData;
-    }
-    return {
-      ...defaultData,
-      ...parsed,
-      conversations: Array.isArray(parsed.conversations) ? parsed.conversations : [],
-      grammarLessons: Array.isArray(parsed.grammarLessons) ? parsed.grammarLessons : [],
-      vocabularyCards: Array.isArray(parsed.vocabularyCards) ? parsed.vocabularyCards : [],
-      dailyIdioms: Array.isArray(parsed.dailyIdioms) ? parsed.dailyIdioms : [],
-      businessEnglish: {
-        scenarios: Array.isArray(parsed.businessEnglish?.scenarios) ? parsed.businessEnglish.scenarios : [],
-        vocabulary: Array.isArray(parsed.businessEnglish?.vocabulary) ? parsed.businessEnglish.vocabulary : []
-      },
-      ielts: parsed.ielts && typeof parsed.ielts === 'object' ? parsed.ielts : {}
-    };
+    return JSON.parse(candidate);
   } catch (err) {
-    throw new Error(`Failed to parse ${filePath}: ${err.message}`);
+    throw new Error(`Invalid JSON from Gemini model: ${err.message}`);
   }
 }
 
@@ -54,68 +56,32 @@ function validateGeneratedBundle(bundle, dateTag) {
     throw new Error('Generated curriculum bundle is not a valid object.');
   }
 
-  const { vocabularyCard, grammarLesson, businessScenario, conversation } = bundle;
+async function callGeminiForBundle(modelName, prompt) {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: {
+        responseMimeType: 'application/json',
+        temperature: 0.75
+      }
+    })
+  });
 
-  if (!vocabularyCard || !vocabularyCard.word || !vocabularyCard.definition) {
-    throw new Error('Missing valid vocabularyCard fields.');
-  }
-  if (!grammarLesson || !grammarLesson.title || !Array.isArray(grammarLesson.quiz) || grammarLesson.quiz.length === 0) {
-    throw new Error('Missing valid grammarLesson fields or quiz.');
-  }
-  if (!businessScenario || !businessScenario.title || !businessScenario.context) {
-    throw new Error('Missing valid businessScenario fields.');
-  }
-  if (!conversation || !conversation.title || !Array.isArray(conversation.lines) || conversation.lines.length < 2) {
-    throw new Error('Missing valid conversation fields or lines.');
+  if (!response.ok) {
+    const errText = await response.text();
+    throw new Error(`Model ${modelName} failed (${response.status}): ${errText}`);
   }
 
-  return {
-    vocabularyCard: {
-      id: vocabularyCard.id || `v_${dateTag}`,
-      word: String(vocabularyCard.word).trim(),
-      phonetic: String(vocabularyCard.phonetic || '').trim(),
-      pos: String(vocabularyCard.pos || 'Vocabulary').trim(),
-      level: String(vocabularyCard.level || 'Intermediate').trim(),
-      definition: String(vocabularyCard.definition).trim(),
-      synonyms: Array.isArray(vocabularyCard.synonyms) ? vocabularyCard.synonyms : [],
-      example: String(vocabularyCard.example || '').trim()
-    },
-    grammarLesson: {
-      id: grammarLesson.id || `gram_${dateTag}`,
-      level: String(grammarLesson.level || 'Intermediate').trim(),
-      title: String(grammarLesson.title).trim(),
-      badge: String(grammarLesson.badge || 'Grammar').trim(),
-      summary: String(grammarLesson.summary || '').trim(),
-      rules: Array.isArray(grammarLesson.rules) ? grammarLesson.rules : [],
-      quiz: grammarLesson.quiz.map(q => ({
-        question: String(q.question || '').trim(),
-        options: Array.isArray(q.options) ? q.options : [],
-        answer: Number.isInteger(q.answer) ? q.answer : 0,
-        explanation: String(q.explanation || '').trim()
-      }))
-    },
-    businessScenario: {
-      id: businessScenario.id || `biz_${dateTag}`,
-      title: String(businessScenario.title).trim(),
-      category: String(businessScenario.category || 'Workplace').trim(),
-      level: String(businessScenario.level || 'Intermediate').trim(),
-      context: String(businessScenario.context).trim(),
-      phrases: Array.isArray(businessScenario.phrases) ? businessScenario.phrases : [],
-      dialogue: Array.isArray(businessScenario.dialogue) ? businessScenario.dialogue : []
-    },
-    conversation: {
-      id: conversation.id || `conv_${dateTag}`,
-      title: String(conversation.title).trim(),
-      level: String(conversation.level || 'Beginner – Intermediate').trim(),
-      setting: String(conversation.setting || '').trim(),
-      keyPhrases: Array.isArray(conversation.keyPhrases) ? conversation.keyPhrases : [],
-      lines: conversation.lines.map(line => ({
-        speaker: line.speaker === 'B' ? 'B' : 'A',
-        role: String(line.role || (line.speaker === 'B' ? 'You' : 'Partner')).trim(),
-        text: String(line.text || '').trim()
-      }))
-    }
-  };
+  const data = await response.json();
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!rawText) {
+    throw new Error(`Model ${modelName} returned empty curriculum content.`);
+  }
+
+  return extractJsonObject(rawText);
 }
 
 async function generateDailyCurriculumBundle(dateStr, dateTag, existingSummary) {
@@ -192,40 +158,18 @@ Return ONLY valid JSON (no markdown code fences) matching this exact structure:
 }
 `;
 
-  const response = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${GEMINI_API_KEY}`,
-    {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          temperature: 0.75
-        }
-      })
+  let lastError = null;
+  for (const modelName of MODELS) {
+    try {
+      const parsed = await callGeminiForBundle(modelName, prompt);
+      return validateGeneratedBundle(parsed, dateTag);
+    } catch (err) {
+      lastError = err;
+      console.warn(`Attempt with ${modelName} failed: ${err.message}`);
     }
-  );
-
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(`Gemini API request failed (${response.status}): ${errText}`);
   }
 
-  const data = await response.json();
-  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!rawText) {
-    throw new Error('Gemini API returned empty curriculum content.');
-  }
-
-  const cleaned = rawText
-    .replace(/^```json\s*/i, '')
-    .replace(/^```\s*/i, '')
-    .replace(/\s*```$/i, '')
-    .trim();
-
-  const parsed = JSON.parse(cleaned);
-  return validateGeneratedBundle(parsed, dateTag);
+  throw new Error(`All Gemini model attempts failed. Last error: ${lastError?.message || 'Unknown error'}`);
 }
 
 function upsertById(list, newItem) {
@@ -274,4 +218,4 @@ async function run() {
 run().catch(err => {
   console.error(err);
   process.exit(1);
-});
+}
