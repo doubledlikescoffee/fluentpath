@@ -1,5 +1,230 @@
 [
   {
+    "id": "news_2026_12_11",
+    "category": "Health & Wellness",
+    "date": "December 11, 2026",
+    "readTime": "5 min read",
+    "headline": "New Community Walking Programs Bring Neighbors Together for Better Health",
+    "summary": "Local neighborhoods are launching daily morning walking groups to boost physical fitness and strengthen social connections among residents.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Walking is a very good way to stay healthy. Many people walk alone every day. But now, new community programs want people to walk together.",
+          "In many towns, neighbors meet in the park every morning. They walk for thirty minutes before they go to work. It is easy, free, and fun for everyone.",
+          "Doctors say this program helps the body and the mind. Walking helps the heart stay strong. Also, talking with friends makes people feel happy.",
+          "More towns want to start this program next year. Everyone can join, no matter how old they are. Walking together makes the whole neighborhood feel like a family."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Physical health depends not only on diet and exercise, but also on connection. A growing number of cities are introducing daily walking clubs to help residents build active habits while getting to know their neighbors.",
+          "Participants gather in local parks at sunrise. Before heading to their jobs, they enjoy a brisk walk along safe paths. Organizers provide water, maps, and friendly encouragement for all fitness levels.",
+          "Medical experts support these community initiatives. Regular walking reduces stress and improves cardiovascular health. Furthermore, sharing a morning routine lowers feelings of isolation and builds a strong sense of community.",
+          "City leaders plan to expand the program to more districts next spring. With simple organization and enthusiastic volunteers, these neighborhood walks are proving that small lifestyle changes can create lasting community benefits."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "Modern urban planning increasingly emphasizes public health initiatives that seamlessly integrate physical activity with social cohesion. Across multiple metropolitan areas, coordinated neighborhood walking programs are transforming sedentary routines into vibrant communal rituals.",
+          "At dawn, diverse groups of residents congregate in municipal parks, engaging in brisk cardiovascular exercise prior to their daily commutes. These structured pathways are meticulously designed to ensure accessibility, encouraging participation across every demographic stratum.",
+          "Healthcare professionals champion these grassroots initiatives, citing profound physiological benefits alongside significant psychological amelioration. Regular group ambulation effectively mitigates chronic stress, bolsters cardiac function, and directly combats the rising epidemic of social isolation.",
+          "Buoyed by resounding success, municipal authorities are currently strategizing widespread expansion for the upcoming fiscal year. By fostering both physical vitality and interpersonal bonding, these initiatives demonstrate how low-barrier interventions can profoundly elevate collective wellbeing."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "community",
+        "base": "community",
+        "phonetic": "/kəˈmjuːnəti/",
+        "pos": "Noun",
+        "definition": "A group of people living in the same place or having a particular characteristic in common.",
+        "definitions": [
+          {
+            "sense": "A group of people living in the same area",
+            "pos": "Noun",
+            "definition": "A group of people living in the same place or sharing a common goal.",
+            "example": "Our community organized a successful park cleanup day."
+          },
+          {
+            "sense": "A feeling of fellowship with others",
+            "pos": "Noun",
+            "definition": "A feeling of sharing common attitudes and interests.",
+            "example": "She felt a deep sense of community among her fellow artists."
+          }
+        ],
+        "contextQuote": "Many people walk alone every day. But now, new community programs want people to walk together.",
+        "example": "The local community center offers free classes for all ages."
+      },
+      {
+        "word": "residents",
+        "base": "resident",
+        "phonetic": "/ˈrɛzɪdənts/",
+        "pos": "Noun",
+        "definition": "People who live somewhere permanently or on a long-term basis.",
+        "definitions": [
+          {
+            "sense": "A person living in a specific place",
+            "pos": "Noun",
+            "definition": "Someone who lives in a particular home, town, or country.",
+            "example": "Local residents protested against the new factory."
+          }
+        ],
+        "contextQuote": "A growing number of cities are introducing daily walking clubs to help residents build active habits.",
+        "example": "Most residents in this neighborhood prefer quiet evenings."
+      },
+      {
+        "word": "brisk",
+        "base": "brisk",
+        "phonetic": "/brɪsk/",
+        "pos": "Adjective",
+        "definition": "Active, fast, and energetic.",
+        "definitions": [
+          {
+            "sense": "Fast and energetic movement",
+            "pos": "Adjective",
+            "definition": "Quick and active.",
+            "example": "They took a brisk walk before breakfast."
+          },
+          {
+            "sense": "Cold and fresh weather",
+            "pos": "Adjective",
+            "definition": "Fresh, clear, and cool.",
+            "example": "The autumn air was remarkably brisk this morning."
+          }
+        ],
+        "contextQuote": "Before heading to their jobs, they enjoy a brisk walk along safe paths.",
+        "example": "A brisk pace helps increase your heart rate effectively."
+      },
+      {
+        "word": "experts",
+        "base": "expert",
+        "phonetic": "/ˈɛkspɜːrts/",
+        "pos": "Noun",
+        "definition": "People who have a comprehensive and authoritative knowledge of or skill in a particular area.",
+        "definitions": [
+          {
+            "sense": "A knowledgeable professional",
+            "pos": "Noun",
+            "definition": "A person with special skill or knowledge in a field.",
+            "example": "Financial experts recommend saving at least ten percent of your income."
+          }
+        ],
+        "contextQuote": "Medical experts support these community initiatives.",
+        "example": "Experts agree that regular sleep is vital for mental health."
+      },
+      {
+        "word": "cardiovascular",
+        "base": "cardiovascular",
+        "phonetic": "/ˌkɑːrdioʊˈvæskjələr/",
+        "pos": "Adjective",
+        "definition": "Relating to the heart and blood vessels.",
+        "definitions": [
+          {
+            "sense": "Relating to the heart and circulatory system",
+            "pos": "Adjective",
+            "definition": "Involving the heart and blood vessels.",
+            "example": "Running is an excellent cardiovascular exercise."
+          }
+        ],
+        "contextQuote": "Regular walking reduces stress and improves cardiovascular health.",
+        "example": "Doctors advise daily cardiovascular workouts to prevent heart disease."
+      },
+      {
+        "word": "isolation",
+        "base": "isolation",
+        "phonetic": "/ˌaɪsəˈleɪʃən/",
+        "pos": "Noun",
+        "definition": "The state of being separated from other people.",
+        "definitions": [
+          {
+            "sense": "State of being alone or detached",
+            "pos": "Noun",
+            "definition": "Complete separation from others.",
+            "example": "Long periods of isolation can negatively affect mental health."
+          }
+        ],
+        "contextQuote": "Furthermore, sharing a morning routine lowers feelings of isolation and builds a strong sense of community.",
+        "example": "Remote workers sometimes experience isolation during the winter months."
+      },
+      {
+        "word": "vitality",
+        "base": "vitality",
+        "phonetic": "/vaɪˈtæləti/",
+        "pos": "Noun",
+        "definition": "The state of being strong and active; energy.",
+        "definitions": [
+          {
+            "sense": "Energy and liveliness",
+            "pos": "Noun",
+            "definition": "Active strength of body or mind.",
+            "example": "She maintained her youthful vitality well into her eighties."
+          }
+        ],
+        "contextQuote": "By fostering both physical vitality and interpersonal bonding, these initiatives demonstrate how low-barrier interventions can profoundly elevate collective wellbeing.",
+        "example": "Eating fresh vegetables gives your body natural vitality."
+      },
+      {
+        "word": "interventions",
+        "base": "intervention",
+        "phonetic": "/ˌɪntərˈvɛnʃənz/",
+        "pos": "Noun",
+        "definition": "Actions taken to improve a situation or medical condition.",
+        "definitions": [
+          {
+            "sense": "Action taken to improve a situation",
+            "pos": "Noun",
+            "definition": "The act of interfering with the outcome or course, typically to help.",
+            "example": "Early educational interventions can help children succeed."
+          }
+        ],
+        "contextQuote": "These initiatives demonstrate how low-barrier interventions can profoundly elevate collective wellbeing.",
+        "example": "Community health interventions have successfully lowered local smoking rates."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main goal of the new community walking programs?",
+        "options": [
+          "To help people get fit and connect with neighbors",
+          "To train athletes for upcoming marathons",
+          "To raise money for city park maintenance"
+        ],
+        "answer": 0,
+        "explanation": "The text explains that the programs help residents build active habits while getting to know their neighbors."
+      },
+      {
+        "question": "When do participants typically gather for their walks?",
+        "options": [
+          "Late at night after work",
+          "At sunrise before heading to jobs",
+          "On weekend afternoons only"
+        ],
+        "answer": 1,
+        "explanation": "The article states that participants gather in local parks at sunrise before heading to their jobs."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Do you like walking in the morning or in the evening? Why?",
+        "How do you usually stay in touch with your neighbors?",
+        "What is your favorite way to exercise during the week?",
+        "Why do you think walking with friends is more fun than walking alone?",
+        "What are some nice parks or walking paths near your home?"
+      ],
+      "advanced": [
+        "How can urban city planners design neighborhoods to encourage more physical activity?",
+        "What role do community-based health programs play in reducing modern loneliness?",
+        "In what ways does regular physical exercise impact mental productivity at work?",
+        "How can local governments motivate citizens of all ages to join wellness initiatives?",
+        "What are the long-term economic benefits of a healthier, more active local population?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_10",
     "category": "Science & Space",
     "date": "December 10, 2026",
