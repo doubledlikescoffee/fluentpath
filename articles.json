@@ -1,5 +1,196 @@
 [
   {
+    "id": "news_2026_12_12",
+    "category": "Environment",
+    "date": "December 12, 2026",
+    "readTime": "5 min read",
+    "headline": "New Ocean Cleanup Project Reuses Recovered Plastics to Build Coastal Mangroves",
+    "summary": "An innovative environmental initiative is transforming ocean plastic waste into durable protective frames, helping coastal communities plant resilient mangrove forests.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Plastic pollution is a big problem for our oceans. Every year, millions of tons of plastic enter the sea. This hurts fish, birds, and sea turtles. Scientists and engineers are always looking for new ways to clean the water.",
+          "A new project has a clever idea. Instead of throwing the collected plastic away, workers melt it down. They shape the recycled material into strong frames. These frames help protect young baby trees near the shore.",
+          "The project focuses on mangroves. Mangroves are special trees that grow in shallow coastal water. Their thick roots slow down strong ocean waves. They protect towns from storms and give safe homes to small fish.",
+          "Local people help plant the trees using the plastic frames. The project is a big success. It cleans the ocean and protects the coastline at the same time. People hope to expand this idea to other beaches soon."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "The global crisis of ocean plastic waste has inspired many creative solutions. However, finding sustainable ways to process the recovered debris remains a major challenge. Recently, a collaborative initiative between environmental groups and material scientists has introduced a promising method that tackles pollution and coastal erosion simultaneously.",
+          "Rather than shipping collected plastics to overloaded landfills, the team processes the material into durable structural components. These sturdy frames act as artificial support systems for young mangrove saplings. Mangrove forests are crucial ecosystems, but they are frequently destroyed by rising sea levels and intense coastal storms.",
+          "The recycled plastic frames provide a stable foundation for the delicate roots while they establish themselves in difficult tidal zones. As the mangrove trees grow, the plastic framework gradually blends into the natural environment, hidden by the expanding root systems. This clever approach gives the trees a higher survival rate during their vulnerable early stages.",
+          "Communities living along vulnerable coastlines have embraced the project enthusiastically. Local volunteers work alongside scientists to deploy the frames and plant thousands of new trees. This circular economy model proves that discarded waste can be repurposed to heal vulnerable natural habitats."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "Addressing the multifaceted crisis of marine plastic pollution demands interventions that extend beyond mere cleanup efforts. A pioneering initiative has successfully integrated ocean remediation with coastal restoration, transforming recovered detritus into resilient infrastructure for mangrove afforestation.",
+          "By repurposing marine polymer waste into structural scaffolding, environmental engineers have created an innovative support system for fragile coastal flora. Mangrove ecosystems provide invaluable ecological services, acting as formidable carbon sinks and natural buffers against severe meteorological events, yet they face unprecedented threats from anthropogenic degradation and climatic shifts.",
+          "The deployed frames mitigate early-stage vulnerability by anchoring saplings against turbulent tidal currents, thereby optimizing survival rates during the critical establishment phase. Over time, the synthetic components integrate seamlessly with the proliferating root networks, exemplifying a sophisticated marriage of material science and ecological restoration.",
+          "This community-led endeavor not only revitalizes degraded littoral zones but also fosters a robust local economy centered on stewardship and sustainability. By closing the loop on plastic waste, the project offers a scalable blueprint for mitigating climate vulnerability across vulnerable shorelines worldwide."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "debris",
+        "base": "debris",
+        "phonetic": "/ˈdeɪ.briː/",
+        "pos": "Noun",
+        "definition": "Scattered pieces of waste or remains.",
+        "definitions": [
+          {
+            "sense": "Scattered pieces of waste or remains",
+            "pos": "Noun",
+            "definition": "Scattered pieces of waste or remains.",
+            "example": "The storm left behind a huge amount of debris on the beach."
+          },
+          {
+            "sense": "Building ruins",
+            "pos": "Noun",
+            "definition": "The remains of something broken down or destroyed.",
+            "example": "Rescue workers searched through the building debris for survivors."
+          }
+        ],
+        "contextQuote": "Recently, a collaborative initiative between environmental groups and material scientists has introduced a promising method that tackles pollution and coastal erosion simultaneously.",
+        "example": "Volunteers worked all weekend to clear the plastic debris from the shoreline."
+      },
+      {
+        "word": "simultaneously",
+        "base": "simultaneous",
+        "phonetic": "/ˌsɪm.əlˈtānēəsli/",
+        "pos": "Adverb",
+        "definition": "At the same time.",
+        "contextQuote": "Recently, a collaborative initiative between environmental groups and material scientists has introduced a promising method that tackles pollution and coastal erosion simultaneously.",
+        "example": "The two rockets launched simultaneously into the clear blue sky."
+      },
+      {
+        "word": "durable",
+        "base": "durable",
+        "phonetic": "/ˈdʊr.ə.bəl/",
+        "pos": "Adjective",
+        "definition": "Able to withstand wear, pressure, or damage; hard-wearing.",
+        "contextQuote": "The team processes the material into durable structural components.",
+        "example": "We need durable materials that can survive harsh winter weather."
+      },
+      {
+        "word": "saplings",
+        "base": "sapling",
+        "phonetic": "/ˈsæp.lɪŋz/",
+        "pos": "Noun",
+        "definition": "Young trees, especially ones with slender trunks.",
+        "contextQuote": "These sturdy frames act as artificial support systems for young mangrove saplings.",
+        "example": "The forestry department planted hundreds of oak saplings along the hill."
+      },
+      {
+        "word": "vulnerable",
+        "base": "vulnerable",
+        "phonetic": "/ˈvʌl.nər.ə.bəl/",
+        "pos": "Adjective",
+        "definition": "Exposed to the possibility of being attacked or harmed, either physically or emotionally.",
+        "contextQuote": "Mangrove forests are crucial ecosystems, but they are frequently destroyed by rising sea levels and intense coastal storms.",
+        "example": "Young children are especially vulnerable to seasonal flu outbreaks."
+      },
+      {
+        "word": "foundation",
+        "base": "foundation",
+        "phonetic": "/faʊnˈdeɪ.shən/",
+        "pos": "Noun",
+        "definition": "The lowest load-bearing part of a building, or an underlying basis or principle.",
+        "definitions": [
+          {
+            "sense": "Underlying structural base",
+            "pos": "Noun",
+            "definition": "The underlying base or support of a structure.",
+            "example": "The recycled plastic frames provide a stable foundation for the delicate roots."
+          },
+          {
+            "sense": "Organization or institution",
+            "pos": "Noun",
+            "definition": "An endowed institution or organization established for a specific purpose.",
+            "example": "She started a charitable foundation to support education."
+          }
+        ],
+        "contextQuote": "The recycled plastic frames provide a stable foundation for the delicate roots while they establish themselves in difficult tidal zones.",
+        "example": "A strong math education forms the foundation for advanced science study."
+      },
+      {
+        "word": "volunteer",
+        "base": "volunteer",
+        "phonetic": "/ˌvɒl.ənˈtɪər/",
+        "pos": "Noun",
+        "definition": "A person who freely offers to take part in an enterprise or undertake a task.",
+        "definitions": [
+          {
+            "sense": "Person offering unpaid help",
+            "pos": "Noun",
+            "definition": "Someone who does work without being paid.",
+            "example": "Local volunteers work alongside scientists to deploy the frames."
+          },
+          {
+            "sense": "Military enlistee",
+            "pos": "Noun",
+            "definition": "Someone who freely enlists in the armed forces.",
+            "example": "The regiment was composed entirely of enthusiastic volunteers."
+          }
+        ],
+        "contextQuote": "Local volunteers work alongside scientists to deploy the frames and plant thousands of new trees.",
+        "example": "The food bank relies heavily on weekly volunteers to pack boxes."
+      },
+      {
+        "word": "repurposed",
+        "base": "repurpose",
+        "phonetic": "/ˌriːˈpɜːr.pəst/",
+        "pos": "Verb",
+        "definition": "Adapted for use in a different purpose.",
+        "contextQuote": "This circular economy model proves that discarded waste can be repurposed to heal vulnerable natural habitats.",
+        "example": "Old shipping containers were repurposed into comfortable offices."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary material used to build the support frames for the mangroves?",
+        "options": [
+          "Recovered ocean plastic",
+          "Natural bamboo poles",
+          "Heavy concrete blocks"
+        ],
+        "answer": 0,
+        "explanation": "The article explains that workers collect ocean plastic, melt it down, and shape it into strong frames to protect young mangrove trees."
+      },
+      {
+        "question": "Why are mangrove forests important to coastal areas?",
+        "options": [
+          "They generate electricity from ocean tides",
+          "They slow down strong ocean waves and protect towns from storms",
+          "They provide sand for local beaches"
+        ],
+        "answer": 1,
+        "explanation": "Mangrove trees have thick roots that slow down ocean waves, protect coastal towns from storms, and create safe habitats for fish."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Why is plastic pollution such a big problem for the oceans?",
+        "Have you ever participated in a beach cleanup or recycling project?",
+        "What are some everyday ways people can reduce their plastic use?",
+        "Why do you think plants like mangroves are important for nature?",
+        "How can local communities help protect their nearby environments?"
+      ],
+      "advanced": [
+        "In what ways does a circular economy model change how we view waste?",
+        "What are the challenges of scaling up local environmental projects to a global level?",
+        "How can technology and material science better assist ecological restoration?",
+        "What role should governments play in funding community-led conservation efforts?",
+        "How do rising sea levels impact coastal ecosystems and human infrastructure?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_11",
     "category": "Health & Wellness",
     "date": "December 11, 2026",
