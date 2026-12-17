@@ -1,5 +1,182 @@
 [
   {
+    "id": "news_2026_12_17",
+    "category": "Health & Wellness",
+    "date": "December 17, 2026",
+    "readTime": "5 min read",
+    "headline": "Morning Sunlight Routines Help Office Workers Sleep Better and Boost Mood",
+    "summary": "Recent health studies reveal that spending just fifteen minutes in morning sunlight significantly improves sleep quality and daily energy levels for office workers.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Many people work inside offices all day. They sit at desks and look at computer screens. This lifestyle can make it hard to sleep at night and can lower their energy during the day.",
+          "A new health study shows a simple solution. Office workers should spend fifteen minutes outside in the morning. Natural sunlight helps the body know what time it is.",
+          "When you see the morning sun, your body stops making sleep hormones. It gives you more energy for the day. At night, it becomes easier to fall asleep.",
+          "Doctors say this small habit is free and easy. Anyone can do it before work. A short morning walk brings great benefits to your health."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Modern office routines often keep people indoors for hours, away from natural light. Spending too much time under artificial lights can disrupt the body's internal clock, leading to chronic fatigue and poor sleep quality.",
+          "However, a recent wellness initiative suggests a remarkably simple remedy. Researchers found that exposing oneself to morning sunlight for just fifteen minutes can reset the circadian rhythm effectively.",
+          "Sunlight signals the brain to reduce melatonin production, waking up the body naturally. Office workers who adopted this morning routine reported feeling more alert throughout the day and falling asleep much faster at night.",
+          "Health experts encourage workers to walk to work or sit by a sunny window during breakfast. This small adjustment requires no special equipment and offers profound benefits for overall wellness."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "The contemporary corporate landscape often imprisons individuals in sedentary, windowless environments. Prolonged exposure to indoor artificial illumination frequently desynchronizes human circadian biology, culminating in persistent sleep disturbances and diminished daytime vitality.",
+          "A compelling body of clinical research now champions an elegantly simple intervention. Integrating a modest fifteen-minute morning light exposure into daily routines profoundly realigns our biological clocks.",
+          "Photoreceptors in the retina absorb this early sunlight, halting melatonin synthesis and prompting a neurochemical cascade that enhances alertness. Participants adhering to this protocol experienced marked improvements in sleep architecture and subjective well-being.",
+          "Public health advocates emphasize that this accessible practice demands zero financial investment. By simply bridging the gap between indoor lifestyles and natural photons, individuals can cultivate enduring physiological resilience."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "routine",
+        "base": "Routine",
+        "phonetic": "/ruːˈtiːn/",
+        "pos": "Noun",
+        "definition": "A sequence of actions regularly followed",
+        "definitions": [
+          {
+            "sense": "A sequence of actions regularly followed",
+            "pos": "Noun",
+            "definition": "A sequence of actions regularly followed",
+            "example": "Her morning routine includes yoga and coffee."
+          },
+          {
+            "sense": "A fixed, unvarying program",
+            "pos": "Noun",
+            "definition": "A fixed program of daily activities",
+            "example": "He follows the same daily routine every single workday."
+          }
+        ],
+        "contextQuote": "Modern office routines often keep people indoors for hours, away from natural light.",
+        "example": "Establishing a healthy sleep routine is important for recovery."
+      },
+      {
+        "word": "disrupt",
+        "base": "Disrupt",
+        "phonetic": "/dɪsˈrʌpt/",
+        "pos": "Verb",
+        "definition": "To interrupt an event, activity, or process by causing a disturbance",
+        "contextQuote": "Spending too much time under artificial lights can disrupt the body's internal clock...",
+        "example": "Loud noises can disrupt your concentration while studying."
+      },
+      {
+        "word": "remedy",
+        "base": "Remedy",
+        "phonetic": "/ˈrem.ə.di/",
+        "pos": "Noun",
+        "definition": "A medicine or treatment for a disease or injury, or a solution to a problem",
+        "definitions": [
+          {
+            "sense": "A solution or cure to a problem",
+            "pos": "Noun",
+            "definition": "A solution or cure to a problem",
+            "example": "Finding a remedy for chronic stress is essential."
+          },
+          {
+            "sense": "A medicine or medical treatment",
+            "pos": "Noun",
+            "definition": "A medicine or treatment for a disease",
+            "example": "Honey and lemon is a popular remedy for a sore throat."
+          }
+        ],
+        "contextQuote": "...a recent wellness initiative suggests a remarkably simple remedy.",
+        "example": "This simple lifestyle change is an effective remedy for poor sleep."
+      },
+      {
+        "word": "circadian",
+        "base": "Circadian",
+        "phonetic": "/sɜːˈkeɪ.di.ən/",
+        "pos": "Adjective",
+        "definition": "Relating to biological processes that happen on a cycle of approximately 24 hours",
+        "contextQuote": "...can reset the circadian rhythm effectively.",
+        "example": "Shift work can seriously impact a person's natural circadian rhythm."
+      },
+      {
+        "word": "alert",
+        "base": "Alert",
+        "phonetic": "/əˈlɜːt/",
+        "pos": "Adjective",
+        "definition": "Quick to notice any unusual and potentially dangerous or difficult circumstances; mentally responsive",
+        "contextQuote": "Office workers who adopted this morning routine reported feeling more alert throughout the day...",
+        "example": "Drinking green tea helps me stay alert during long meetings."
+      },
+      {
+        "word": "adjustment",
+        "base": "Adjustment",
+        "phonetic": "/əˈdʒʌst.mənt/",
+        "pos": "Noun",
+        "definition": "A small change made to something in order to achieve a desired fit, appearance, or result",
+        "contextQuote": "This small adjustment requires no special equipment...",
+        "example": "Making a small adjustment to your desk chair can prevent back pain."
+      },
+      {
+        "word": "vitality",
+        "base": "Vitality",
+        "phonetic": "/vaɪˈtæl.ə.ti/",
+        "pos": "Noun",
+        "definition": "The state of being strong and active; energy",
+        "contextQuote": "...culminating in persistent sleep disturbances and diminished daytime vitality.",
+        "example": "Eating fresh fruits and vegetables helps restore your daily vitality."
+      },
+      {
+        "word": "resilience",
+        "base": "Resilience",
+        "phonetic": "/rɪˈzɪl.i.əns/",
+        "pos": "Noun",
+        "definition": "The capacity to recover quickly from difficulties; toughness",
+        "contextQuote": "...individuals can cultivate enduring physiological resilience.",
+        "example": "Mental resilience is key to overcoming professional challenges."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "How long should office workers spend in morning sunlight according to the study?",
+        "options": [
+          "Five minutes",
+          "Fifteen minutes",
+          "One hour"
+        ],
+        "answer": 1,
+        "explanation": "The article states that spending just fifteen minutes in morning sunlight significantly improves sleep quality and energy."
+      },
+      {
+        "question": "What effect does morning sunlight have on the brain?",
+        "options": [
+          "It increases melatonin production",
+          "It reduces melatonin production",
+          "It stops brain activity entirely"
+        ],
+        "answer": 1,
+        "explanation": "Sunlight signals the brain to reduce melatonin production, helping the body wake up naturally."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "How much time do you usually spend outdoors during daylight hours?",
+        "Do you find it difficult to wake up in the morning? Why or why not?",
+        "What are some simple habits that help you feel more energetic during the day?",
+        "Do you prefer working indoors or outdoors?",
+        "How does poor sleep affect your mood and work?"
+      ],
+      "advanced": [
+        "In what ways does modern architecture isolate people from natural light cycles?",
+        "How can companies redesign workspaces to better support employee health and wellness?",
+        "To what extent are lifestyle remedies overlooked in favor of medical solutions?",
+        "What are the societal consequences of chronic fatigue in the workplace?",
+        "How might urban planning evolve to incorporate more natural lighting for indoor workers?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_15",
     "category": "Global Business",
     "date": "December 15, 2026",
