@@ -1,5 +1,230 @@
 [
   {
+    "id": "news_2026_12_18",
+    "category": "Environment",
+    "date": "December 18, 2026",
+    "readTime": "5 min read",
+    "headline": "New Neighborhood Corridors Connect Urban Parks to Protect Local Butterflies",
+    "summary": "Cities around the world are planting native flowers along city streets to create green corridors, helping endangered butterflies travel safely between urban parks.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Many cities have large parks with green trees and flowers. However, these parks are often far apart. City streets and tall buildings are in the middle. This makes it hard for small insects like butterflies to move from one park to another.",
+          "To solve this problem, city planners are starting a new project. They are planting native flowers and small plants along sidewalks and bus stops. These bright flowers give butterflies food and a safe place to rest.",
+          "People who live in the city are also helping. Many families put small plant pots on their balconies. Other neighbors work together to clean up dirty areas and plant seeds in the soil. These small gardens form a green path across the city.",
+          "The results are already wonderful. Scientists see more colorful butterflies in local parks than before. Neighbors are happy to see nature return to their streets, making the city a better place for everyone."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Urban environments often fragment natural habitats, leaving wildlife populations isolated within city parks. For flying insects such as butterflies, crossing busy roads and concrete structures presents a major challenge to survival and reproduction.",
+          "To combat this issue, urban ecologists have introduced a network of green corridors. By planting indigenous vegetation along sidewalks, medians, and fence lines, cities are transforming ordinary streets into thriving ecological pathways.",
+          "Community participation is a vital element of this initiative. Local residents are encouraged to cultivate flowering plants on their balconies and rooftops, effectively expanding the green network into private residential spaces. Schools also participate by planting butterfly gardens on campus.",
+          "This collaborative effort has yielded remarkable outcomes. Biodiversity in urban centers is increasing steadily as migrating species safely navigate the city landscape. Ultimately, these green corridors prove that urban development and conservation can successfully coexist."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "Rapid urbanization frequently engenders ecological fragmentation, segregating indigenous species within confined urban enclaves. For delicate lepidopteran populations, traversing dense concrete matrices remains an arduous endeavor fraught with peril.",
+          "In response to this ecological dilemma, municipal authorities are pioneering interconnected green corridors. By strategically integrating indigenous flora into municipal infrastructure, urban planners are bridging the chasms between isolated parks and fostering ecological continuity.",
+          "Grassroots mobilization underpins the success of this endeavor. Empowered citizens are transforming sterile balconies and neglected alleyways into micro-habitats, thereby augmenting the municipal conservation framework. This decentralized approach engenders a shared sense of environmental stewardship among urban residents.",
+          "Empirical monitoring indicates a significant resurgence in local biodiversity, validating the efficacy of urban habitat connectivity. Such initiatives underscore a paradigm shift in urban design, demonstrating that metropolises can evolve into dynamic ecosystems that sustain both human civilization and fragile wildlife."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "fragment",
+        "base": "Fragment",
+        "phonetic": "/ˈfræɡ.mənt/",
+        "pos": "Verb",
+        "definition": "To break or cause to break into small parts or pieces.",
+        "definitions": [
+          {
+            "sense": "To break into pieces",
+            "pos": "Verb",
+            "definition": "To break or cause to break into smaller pieces",
+            "example": "The old glass bottle began to fragment under heavy pressure."
+          },
+          {
+            "sense": "To divide into isolated parts",
+            "pos": "Verb",
+            "definition": "To split a unified system or habitat into disconnected segments",
+            "example": "Urban expansion can fragment natural animal habitats."
+          }
+        ],
+        "contextQuote": "Urban environments often fragment natural habitats, leaving wildlife populations isolated within city parks.",
+        "example": "Road construction can fragment the forest and separate animal families."
+      },
+      {
+        "word": "habitat",
+        "base": "Habitat",
+        "phonetic": "/ˈhæb.ɪ.tæt/",
+        "pos": "Noun",
+        "definition": "The natural home or environment of an animal, plant, or other organism.",
+        "definitions": [
+          {
+            "sense": "Natural home",
+            "pos": "Noun",
+            "definition": "The natural environment where a specific organism lives",
+            "example": "Protecting the natural habitat of pandas is crucial for their survival."
+          }
+        ],
+        "contextQuote": "Urban environments often fragment natural habitats, leaving wildlife populations isolated within city parks.",
+        "example": "Deforestation destroys the native habitat of many forest creatures."
+      },
+      {
+        "word": "indigenous",
+        "base": "Indigenous",
+        "phonetic": "/ɪnˈdɪdʒ.ə.nəs/",
+        "pos": "Adjective",
+        "definition": "Originating or occurring naturally in a particular place; native.",
+        "definitions": [
+          {
+            "sense": "Native to a region",
+            "pos": "Adjective",
+            "definition": "Belonging naturally to a specific environment or country",
+            "example": "The kangaroo is indigenous to Australia."
+          }
+        ],
+        "contextQuote": "By planting indigenous vegetation along sidewalks, medians, and fence lines, cities are transforming ordinary streets into thriving ecological pathways.",
+        "example": "Parks should focus on planting indigenous trees that require less water."
+      },
+      {
+        "word": "cultivate",
+        "base": "Cultivate",
+        "phonetic": "/ˈkʌl.tɪ.veɪt/",
+        "pos": "Verb",
+        "definition": "To prepare and use land for crops or gardening, or to grow and care for plants.",
+        "definitions": [
+          {
+            "sense": "To grow plants",
+            "pos": "Verb",
+            "definition": "To plant, tend, and grow crops or flowers",
+            "example": "Farmers cultivate wheat and corn in the fertile valley."
+          },
+          {
+            "sense": "To develop a quality",
+            "pos": "Verb",
+            "definition": "To try to acquire or develop a skill, habit, or quality",
+            "example": "Reading daily helps students cultivate a better vocabulary."
+          }
+        ],
+        "contextQuote": "Local residents are encouraged to cultivate flowering plants on their balconies and rooftops, effectively expanding the green network into private residential spaces.",
+        "example": "She likes to cultivate organic vegetables in her backyard."
+      },
+      {
+        "word": "biodiversity",
+        "base": "Biodiversity",
+        "phonetic": "/ˌbaɪ.oʊ.daɪˈvɝː.sə.t̬i/",
+        "pos": "Noun",
+        "definition": "The variety of plant and animal life in a particular habitat or in the world as a whole.",
+        "definitions": [
+          {
+            "sense": "Variety of life",
+            "pos": "Noun",
+            "definition": "The biological richness and variety of species within an ecosystem",
+            "example": "Rainforests are known for their incredible biodiversity."
+          }
+        ],
+        "contextQuote": "Biodiversity in urban centers is increasing steadily as migrating species safely navigate the city landscape.",
+        "example": "Conservation projects aim to protect biodiversity across marine and terrestrial ecosystems."
+      },
+      {
+        "word": "resurgence",
+        "base": "Resurgence",
+        "phonetic": "/rɪˈsɝː.dʒəns/",
+        "pos": "Noun",
+        "definition": "An increase or revival of something after a period of little activity, popularity, or occurrence.",
+        "definitions": [
+          {
+            "sense": "Return or revival",
+            "pos": "Noun",
+            "definition": "A sudden growth or increase in activity or popularity",
+            "example": "There has been a resurgence of interest in vinyl records."
+          }
+        ],
+        "contextQuote": "Empirical monitoring indicates a significant resurgence in local biodiversity, validating the efficacy of urban habitat connectivity.",
+        "example": "The city experienced a resurgence in tourism after the new museum opened."
+      },
+      {
+        "word": "efficacy",
+        "base": "Efficacy",
+        "phonetic": "/ˈef.ə.kə.si/",
+        "pos": "Noun",
+        "definition": "The ability to produce a desired or intended result.",
+        "definitions": [
+          {
+            "sense": "Effectiveness",
+            "pos": "Noun",
+            "definition": "The capacity to achieve the desired outcome or success",
+            "example": "Scientists tested the medical efficacy of the new treatment."
+          }
+        ],
+        "contextQuote": "Empirical monitoring indicates a significant resurgence in local biodiversity, validating the efficacy of urban habitat connectivity.",
+        "example": "The new teaching method proved its efficacy through higher test scores."
+      },
+      {
+        "word": "metropolis",
+        "base": "Metropolis",
+        "phonetic": "/məˈtrɑː.pəl.ɪs/",
+        "pos": "Noun",
+        "definition": "A very large and busy city, often the capital or center of economic activity.",
+        "definitions": [
+          {
+            "sense": "Large city",
+            "pos": "Noun",
+            "definition": "A major urban center and regional capital",
+            "example": "Millions of commuters travel into the metropolis every weekday."
+          }
+        ],
+        "contextQuote": "Such initiatives underscore a paradigm shift in urban design, demonstrating that metropolises can evolve into dynamic ecosystems that sustain both human civilization and fragile wildlife.",
+        "example": "Tokyo is a bustling metropolis known for its advanced transit system."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Why do butterflies struggle to move between traditional city parks?",
+        "options": [
+          "Busy roads and tall buildings separate the green spaces",
+          "There are too many native flowers in the parks",
+          "Parks are closed during the migration season"
+        ],
+        "answer": 0,
+        "explanation": "Urban environments feature concrete structures and busy roads that fragment natural habitats, making it difficult for small insects to cross."
+      },
+      {
+        "question": "How are local residents helping with this environmental initiative?",
+        "options": [
+          "By building larger skyscrapers",
+          "By planting flowers on balconies and rooftops",
+          "By catching butterflies for research"
+        ],
+        "answer": 1,
+        "explanation": "Residents are planting flowering plants on balconies and rooftops, extending the green network into private spaces."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Have you noticed any butterflies or bees in your neighborhood recently?",
+        "What are some ways people can add more plants to small apartments or homes?",
+        "Why do you think trees and flowers are important in busy cities?",
+        "Would you like to participate in a community garden project? Why or why not?",
+        "What is your favorite park or green space in your city?"
+      ],
+      "advanced": [
+        "How can city planners balance urban development with wildlife conservation?",
+        "In what ways does habitat fragmentation impact broader ecosystems?",
+        "What role should local schools and businesses play in urban greening projects?",
+        "How can civic engagement transform sterile urban spaces into thriving natural habitats?",
+        "Do you think modern architecture should legally require rooftop gardens? Discuss why."
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_17",
     "category": "Health & Wellness",
     "date": "December 17, 2026",
