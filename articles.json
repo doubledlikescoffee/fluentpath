@@ -1,5 +1,196 @@
 [
   {
+    "id": "news_2026_12_19",
+    "category": "Technology",
+    "date": "December 19, 2026",
+    "readTime": "5 min read",
+    "headline": "Smart Glasses Help Museum Visitors Experience Exhibits Through Sound",
+    "summary": "A new wearable audio technology lets blind and visually impaired visitors experience museum galleries through rich, spatial soundscapes.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Museums are wonderful places to visit. But for blind people, it can be hard to enjoy paintings and sculptures. A new technology is changing this problem. Smart audio glasses are now helping visitors experience art in a totally new way.",
+          "These lightweight glasses have tiny speakers. They do not go inside the ears. Instead, they play soft sounds near the ears. When a person walks close to a painting, the glasses tell a story about it.",
+          "The sound feels like it comes from the artwork itself. If a painting shows a busy market, the visitor hears talking and footsteps from that exact direction. This makes the art feel alive and very real.",
+          "Visitors say the experience is wonderful. People can move around the museum freely without needing a guide. This technology gives everyone an equal chance to enjoy human history and creativity."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Visiting a museum is usually a visual experience. However, cultural institutions are beginning to adopt innovative assistive technology to make galleries accessible to everyone. Lightweight smart glasses are transforming how visually impaired individuals explore historical artifacts and fine art.",
+          "Equipped with directional audio sensors, these glasses track a visitor's movement across a room. As the wearer approaches a specific exhibit, the device delivers a rich, spatial soundscape directly to their ears without blocking outside noises.",
+          "The audio design is remarkably clever. If an artwork depicts a natural landscape, the sound appears to shift dynamically depending on where the listener turns their head. This creates an immersive environment that brings static exhibitions to life.",
+          "Museum directors report that visitor engagement has increased significantly. By combining wearable tech with thoughtful storytelling, these cultural spaces ensure that art can be truly appreciated by all members of the community."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "Cultural institutions worldwide continually strive to democratize access to their collections. Historically, blind and visually impaired patrons faced considerable barriers within traditional gallery settings. Today, cutting-edge acoustic engineering is bridging that gap, offering a paradigm shift in how exhibitions are perceived.",
+          "Advanced wearable smart glasses utilize spatial audio algorithms and precise indoor positioning systems. Rather than relying on cumbersome handheld devices, users wear unobtrusive frames that project directional soundscapes, mapping a sonic architecture over the physical room.",
+          "This technology fosters a deeply immersive experience. As individuals navigate the exhibition space, auditory cues shift fluidly in response to head movements and proximity, rendering visual masterpieces through a sophisticated tapestry of sound and narrative.",
+          "Ultimately, this integration of assistive technology exemplifies a broader commitment to universal design. By transforming static visual art into dynamic multisensory encounters, museums are redefining inclusivity and enriching the cultural journey for every visitor."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "assistive",
+        "base": "assistive",
+        "phonetic": "/əˈsɪstɪv/",
+        "pos": "Adjective",
+        "definition": "Designed to help people with physical or mental disabilities.",
+        "definitions": [
+          {
+            "sense": "Designed for disabilities",
+            "pos": "Adjective",
+            "definition": "Designed to help people with physical or mental disabilities.",
+            "example": "The school purchased new assistive software for students with reading difficulties."
+          },
+          {
+            "sense": "Serving to assist",
+            "pos": "Adjective",
+            "definition": "Providing aid or support in a general capacity.",
+            "example": "She took on an assistive role during the busy project phase."
+          }
+        ],
+        "contextQuote": "cultural institutions are beginning to adopt innovative assistive technology to make galleries accessible to everyone.",
+        "example": "Assistive devices have given millions of people greater independence."
+      },
+      {
+        "word": "artifacts",
+        "base": "artifact",
+        "phonetic": "/ˈɑːrtɪfækts/",
+        "pos": "Noun",
+        "definition": "Objects made by humans, typically of cultural or historical interest.",
+        "contextQuote": "exploring historical artifacts and fine art.",
+        "example": "Ancient pottery and stone tools are among the most common artifacts found at the site."
+      },
+      {
+        "word": "spatial",
+        "base": "spatial",
+        "phonetic": "/ˈspeɪʃl/",
+        "pos": "Adjective",
+        "definition": "Relating to or occupying space.",
+        "contextQuote": "the device delivers a rich, spatial soundscape directly to their ears",
+        "example": "Virtual reality headsets rely heavily on spatial audio to create realistic environments."
+      },
+      {
+        "word": "depicts",
+        "base": "depict",
+        "phonetic": "/dɪˈpɪkts/",
+        "pos": "Verb",
+        "definition": "To represent or show something in a picture, story, or sculpture.",
+        "definitions": [
+          {
+            "sense": "To represent in art or words",
+            "pos": "Verb",
+            "definition": "To portray or describe in a work of art or literature.",
+            "example": "The mural depicts historical scenes from the town's founding."
+          },
+          {
+            "sense": "To portray accurately",
+            "pos": "Verb",
+            "definition": "To give a faithful characterization of someone or something.",
+            "example": "The movie accurately depicts the challenges of early space exploration."
+          }
+        ],
+        "contextQuote": "If an artwork depicts a natural landscape, the sound appears to shift dynamically",
+        "example": "The painting depicts a quiet village scene at sunset."
+      },
+      {
+        "word": "immersive",
+        "base": "immersive",
+        "phonetic": "/ɪˈmɜːrsɪv/",
+        "pos": "Adjective",
+        "definition": "Generating a feeling of being completely surrounded by a physical or virtual environment.",
+        "contextQuote": "This creates an immersive environment that brings static exhibitions to life.",
+        "example": "The new exhibition offers an immersive journey through ancient history."
+      },
+      {
+        "word": "democratize",
+        "base": "democratize",
+        "phonetic": "/dɪˈmɑːkrətaɪz/",
+        "pos": "Verb",
+        "definition": "To make something accessible to everyone.",
+        "contextQuote": "Cultural institutions worldwide continually strive to democratize access to their collections.",
+        "example": "Online education platforms help democratize learning by making courses available worldwide."
+      },
+      {
+        "word": "unobtrusive",
+        "base": "unobtrusive",
+        "phonetic": "/ˌʌnəbˈtruːsɪv/",
+        "pos": "Adjective",
+        "definition": "Not attracting attention; inconspicuous and modest.",
+        "contextQuote": "users wear unobtrusive frames that project directional soundscapes",
+        "example": "The security cameras were small and unobtrusive."
+      },
+      {
+        "word": "inclusivity",
+        "base": "inclusivity",
+        "phonetic": "/ˌɪnkluːˈsɪvəti/",
+        "pos": "Noun",
+        "definition": "The practice or policy of providing equal access to opportunities and resources for all people.",
+        "definitions": [
+          {
+            "sense": "Practice of inclusion",
+            "pos": "Noun",
+            "definition": "The quality of including all types of people and groups fairly.",
+            "example": "The company's new policies promote greater inclusivity in hiring."
+          },
+          {
+            "sense": "Comprehensiveness",
+            "pos": "Noun",
+            "definition": "The inclusion of all necessary elements or details.",
+            "example": "The inclusivity of the database ensures no records are missing."
+          }
+        ],
+        "contextQuote": "museums are redefining inclusivity and enriching the cultural journey for every visitor.",
+        "example": "Greater inclusivity in public spaces benefits the entire community."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main function of the smart glasses described in the story?",
+        "options": [
+          "To project 3D visual images onto paintings",
+          "To provide spatial audio descriptions for museum visitors",
+          "To guide visitors out of the building during emergencies"
+        ],
+        "answer": 1,
+        "explanation": "The glasses use directional audio sensors to deliver spatial soundscapes and stories as visitors explore exhibits."
+      },
+      {
+        "question": "How do the audio features respond to the listener?",
+        "options": [
+          "The sound shifts dynamically based on head movement and proximity to exhibits.",
+          "The sound plays the same recorded message on a loop.",
+          "The listener must press a button to change audio tracks."
+        ],
+        "answer": 0,
+        "explanation": "The audio cues shift fluidly in response to the user's movements and location in the room."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Have you ever visited a museum? What was your experience like?",
+        "How can technology make everyday places more helpful for everyone?",
+        "Would you prefer listening to an audio guide or reading museum plaques?",
+        "What sounds do you think would help bring a famous painting to life?",
+        "Why is it important for cultural sites to be accessible to all people?"
+      ],
+      "advanced": [
+        "In what ways does spatial audio change how we interact with physical art?",
+        "How does assistive technology shift the definition of public accessibility?",
+        "What challenges might museums face when upgrading exhibits with new tech?",
+        "Can digital enhancements sometimes distract from authentic cultural experiences?",
+        "How might wearable technology evolve in public spaces over the next decade?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_18",
     "category": "Environment",
     "date": "December 18, 2026",
