@@ -1,5 +1,182 @@
 [
   {
+    "id": "news_2026_12_20",
+    "category": "Culture & Food",
+    "date": "December 20, 2026",
+    "readTime": "5 min read",
+    "headline": "Community Baking Circles Bring Neighbors Together Over Shared Heritage Recipes",
+    "summary": "Neighborhood baking clubs around the world are helping people connect across generations by sharing traditional family bread and pastry recipes.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Food has a special way of bringing people together. In many cities, new baking circles are starting up. Neighbors meet once a week to bake bread and sweets from their home countries.",
+          "Older residents share old family recipes with younger people. They teach them how to mix flour, water, and yeast. They also share stories about their childhoods and traditions.",
+          "These baking groups help build strong community bonds. People who did not know each other before now talk and laugh together in cozy kitchens. They feel a sense of belonging.",
+          "At the end of each meeting, everyone shares the food they made. They taste delicious pastries and breads from different cultures. It is a warm and happy way to learn about the world."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Across the globe, a heartwarming trend is taking root in local neighborhoods. Community baking circles are bringing residents together to celebrate cultural diversity through traditional recipes. These gatherings transform local kitchens into lively hubs of shared heritage.",
+          "Senior participants often take on the role of mentors, passing down cherished family techniques that might otherwise be forgotten. They guide younger bakers through the delicate process of kneading dough, shaping loaves, and achieving the perfect bake.",
+          "Beyond learning culinary skills, these sessions foster deep human connections. Neighbors from various backgrounds converse freely, breaking down social barriers over warm flour-dusted tables and the comforting aroma of fresh baking.",
+          "Ultimately, these baking clubs prove that food is a universal language. By preserving ancestral recipes and sharing them with new friends, communities are cultivating richer cultural understanding and lasting neighborhood friendships."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "In an era marked by digital isolation, grassroots culinary initiatives are staging a remarkable resurgence. Neighborhood baking collectives have emerged as vibrant epicenters of cultural exchange, utilizing age-old culinary traditions to mend the fraying fabric of modern urban community life.",
+          "Elderly culinary custodians serve as invaluable repositories of intangible heritage, meticulously instructing younger generations in the nuanced art of artisan baking. Through these hands-on workshops, participants decode the complex chemistry of fermentation while absorbing the rich historical narratives embedded in each unique regional loaf.",
+          "These inclusive gatherings transcend mere gastronomy, serving instead as catalysts for profound social cohesion. By dismantling generational and cultural divides over communal worktables, participants cultivate an empathetic appreciation for diverse life experiences and diasporic histories.",
+          "Ultimately, these grassroots initiatives underscore the enduring power of shared nourishment. As participants distribute their freshly baked creations, they affirm that culinary preservation is not merely about replicating recipes, but about forging enduring bonds of solidarity and mutual respect."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "heritage",
+        "base": "heritage",
+        "phonetic": "/ˈherɪtɪdʒ/",
+        "pos": "Noun",
+        "definition": "The traditions, achievements, and beliefs that are part of the history of a group or nation",
+        "definitions": [
+          {
+            "sense": "Cultural or familial traditions",
+            "pos": "Noun",
+            "definition": "The traditions and history passed down through generations",
+            "example": "She is very proud of her Italian heritage."
+          },
+          {
+            "sense": "Property or inheritance",
+            "pos": "Noun",
+            "definition": "Property that descends to an heir",
+            "example": "The historic home was part of his family heritage."
+          }
+        ],
+        "contextQuote": "Community baking circles are bringing residents together to celebrate cultural diversity through traditional recipes.",
+        "example": "Learning traditional recipes helps keep family heritage alive."
+      },
+      {
+        "word": "mentors",
+        "base": "mentor",
+        "phonetic": "/ˈmentɔːrz/",
+        "pos": "Noun",
+        "definition": "Experienced people who guide and support younger or less experienced individuals",
+        "contextQuote": "Senior participants often take on the role of mentors, passing down cherished family techniques that might otherwise be forgotten.",
+        "example": "Experienced chefs act as mentors to culinary students."
+      },
+      {
+        "word": "culinary",
+        "base": "culinary",
+        "phonetic": "/ˈkʌlɪneri/",
+        "pos": "Adjective",
+        "definition": "Related to cooking or the kitchen",
+        "contextQuote": "Beyond learning culinary skills, these sessions foster deep human connections.",
+        "example": "She enrolled in a professional culinary arts program."
+      },
+      {
+        "word": "foster",
+        "base": "foster",
+        "phonetic": "/ˈfɔːstər/",
+        "pos": "Verb",
+        "definition": "To encourage or promote the development of something positive",
+        "definitions": [
+          {
+            "sense": "To encourage development",
+            "pos": "Verb",
+            "definition": "To promote the growth or development of ideas, feelings, or relationships",
+            "example": "The teacher tried to foster a love of reading in her students."
+          },
+          {
+            "sense": "To care for temporarily",
+            "pos": "Verb",
+            "definition": "To provide parental care for a child who is not one's own by birth",
+            "example": "They decided to foster stray animals until permanent homes could be found."
+          }
+        ],
+        "contextQuote": "Beyond learning culinary skills, these sessions foster deep human connections.",
+        "example": "Group projects help foster teamwork among coworkers."
+      },
+      {
+        "word": "cohesion",
+        "base": "cohesion",
+        "phonetic": "/kəʊˈhiːʒn/",
+        "pos": "Noun",
+        "definition": "The act or state of sticking together to form a united whole",
+        "contextQuote": "Serving instead as catalysts for profound social cohesion.",
+        "example": "Community events build strong social cohesion."
+      },
+      {
+        "word": "gastronomy",
+        "base": "gastronomy",
+        "phonetic": "/ɡæˈstrɒnəmi/",
+        "pos": "Noun",
+        "definition": "The art or practice of choosing, cooking, and eating good food",
+        "contextQuote": "These inclusive gatherings transcend mere gastronomy, serving instead as catalysts for profound social cohesion.",
+        "example": "French gastronomy is famous around the world."
+      },
+      {
+        "word": "nourishment",
+        "base": "nourishment",
+        "phonetic": "/ˈnʌrɪʃmənt/",
+        "pos": "Noun",
+        "definition": "Food or other substances necessary for growth, health, and good condition",
+        "contextQuote": "Ultimately, these grassroots initiatives underscore the enduring power of shared nourishment.",
+        "example": "Fresh vegetables provide essential nourishment for the body."
+      },
+      {
+        "word": "solidarity",
+        "base": "solidarity",
+        "phonetic": "/ˌsɒlɪˈdærəti/",
+        "pos": "Noun",
+        "definition": "Unity or agreement of feeling or action, especially among individuals with a common interest",
+        "contextQuote": "About forging enduring bonds of solidarity and mutual respect.",
+        "example": "Workers went on strike in solidarity with their colleagues."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main purpose of the community baking circles described in the story?",
+        "options": [
+          "To sell traditional bread to local restaurants",
+          "To connect neighbors and share heritage recipes across generations",
+          "To teach professional baking certification courses online"
+        ],
+        "answer": 1,
+        "explanation": "The article states that baking circles bring residents together to celebrate cultural diversity, share heritage recipes, and build community bonds."
+      },
+      {
+        "question": "What role do senior participants often play in these baking groups?",
+        "options": [
+          "They act as mentors, passing down traditional techniques and family recipes.",
+          "They manage the financial budget for the baking club.",
+          "They supervise the oven safety and cleaning tasks only."
+        ],
+        "answer": 0,
+        "explanation": "Senior participants take on the role of mentors, guiding younger bakers through traditional techniques that might otherwise be forgotten."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "What is your favorite dish or recipe from your family's culture?",
+        "Do you enjoy baking or cooking with other people? Why or why not?",
+        "How does sharing food help people from different backgrounds become friends?",
+        "What traditional food is your city or region famous for?",
+        "If you could teach someone how to make one dish, what would it be?"
+      ],
+      "advanced": [
+        "In what ways can culinary traditions help preserve cultural identity in modern multicultural cities?",
+        "Why might younger generations lose touch with traditional cooking methods, and how can communities address this?",
+        "How do food-sharing initiatives act as a bridge across generational divides?",
+        "Can the globalization of food dilute local culinary heritage, or does it help preserve it?",
+        "What role can neighborhood food projects play in reducing urban loneliness and isolation?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_19",
     "category": "Technology",
     "date": "December 19, 2026",
