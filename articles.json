@@ -1,5 +1,230 @@
 [
   {
+    "id": "news_2026_12_21",
+    "category": "Global Business",
+    "date": "December 21, 2026",
+    "readTime": "5 min read",
+    "headline": "Cross-Border Mentorship Programs Help Women Entrepreneurs Scale Global Businesses",
+    "summary": "A new international initiative connects experienced executives with women-led startups, driving innovation and sustainable growth across global markets.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Starting a new business is hard. It is even harder for women in different parts of the world. Many women have great ideas, but they need help to grow.",
+          "A new global program wants to change this. It connects women business owners with experienced mentors. These mentors help them learn new skills and find money.",
+          "Mentors and business owners meet online every week. They talk about marketing, finance, and leadership. This advice helps the businesses grow much faster.",
+          "Many companies in the program are now selling their products worldwide. The project shows that sharing knowledge helps everyone succeed in the global market."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Across the globe, women entrepreneurs often face unique barriers when trying to scale their ventures. Limited access to funding and international networks can slow down even the most promising ideas.",
+          "To address this challenge, a pioneering cross-border mentorship initiative has been launched. The program pairs female founders with seasoned corporate leaders who provide strategic guidance and industry insights.",
+          "Participants engage in weekly virtual sessions focusing on financial planning, digital marketing, and supply chain management. This targeted support helps startups navigate complex international regulations and expand their customer base.",
+          "Early results indicate remarkable success, with many participating firms securing new investments and hiring additional staff. By bridging the knowledge gap, this initiative is reshaping the landscape of international commerce."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "The contemporary global economy thrives on diversity and innovation, yet systemic hurdles continue to impede women-led enterprises seeking international expansion. Securing venture capital and establishing robust overseas networks remain formidable obstacles for many visionary founders.",
+          "In response to these persistent disparities, a visionary cross-border mentorship network has emerged as a catalyst for transformation. By forging strategic alliances between veteran executives and female entrepreneurs, the initiative facilitates targeted knowledge transfer and operational scaling.",
+          "Through structured virtual workshops and bespoke advisory sessions, participants acquire critical competencies in macroeconomic forecasting, risk mitigation, and digital infrastructure optimization. This immersive mentorship demystifies foreign regulatory frameworks and accelerates market entry.",
+          "Preliminary impact reports reveal exponential revenue growth and heightened employment generation across participating ventures. Ultimately, this collaborative model demonstrates that inclusive economic policies are indispensable drivers of sustainable global commerce."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "entrepreneurs",
+        "base": "entrepreneur",
+        "phonetic": "/ˌɒntrəprəˈnɜːz/",
+        "pos": "Noun",
+        "definition": "People who set up businesses, taking on financial risks in the hope of profit.",
+        "definitions": [
+          {
+            "sense": "Business founder",
+            "pos": "Noun",
+            "definition": "People who set up businesses and take financial risks.",
+            "example": "Young entrepreneurs pitched their tech startups to investors."
+          }
+        ],
+        "contextQuote": "Across the globe, women entrepreneurs often face unique barriers when trying to scale their ventures.",
+        "example": "Successful entrepreneurs must be willing to adapt to changing market conditions."
+      },
+      {
+        "word": "ventures",
+        "base": "venture",
+        "phonetic": "/ˈventʃəz/",
+        "pos": "Noun",
+        "definition": "Business enterprises or projects, typically involving risk.",
+        "definitions": [
+          {
+            "sense": "Business project",
+            "pos": "Noun",
+            "definition": "A commercial enterprise involving risk.",
+            "example": "Their new retail ventures expanded into three foreign countries."
+          },
+          {
+            "sense": "Risky journey",
+            "pos": "Noun",
+            "definition": "A risky or daring journey or undertaking.",
+            "example": "They embarked on a dangerous venture across the uncharted mountains."
+          }
+        ],
+        "contextQuote": "Across the globe, women entrepreneurs often face unique barriers when trying to scale their ventures.",
+        "example": "Investors are eager to fund sustainable green energy ventures."
+      },
+      {
+        "word": "initiative",
+        "base": "initiative",
+        "phonetic": "/ɪˈnɪʃətɪv/",
+        "pos": "Noun",
+        "definition": "A new plan or process designed to solve a problem or improve a situation.",
+        "definitions": [
+          {
+            "sense": "New plan",
+            "pos": "Noun",
+            "definition": "A newly introduced plan or action to achieve a goal.",
+            "example": "The city launched a green energy initiative to reduce carbon emissions."
+          },
+          {
+            "sense": "Personal drive",
+            "pos": "Noun",
+            "definition": "The ability to assess and initiate things independently.",
+            "example": "She showed great initiative by solving the client's problem before being asked."
+          }
+        ],
+        "contextQuote": "To address this challenge, a pioneering cross-border mentorship initiative has been launched.",
+        "example": "The new workplace wellness initiative improved employee morale."
+      },
+      {
+        "word": "mentors",
+        "base": "mentor",
+        "phonetic": "/ˈmentɔːz/",
+        "pos": "Noun",
+        "definition": "Experienced persons who advise and guide less experienced workers.",
+        "definitions": [
+          {
+            "sense": "Advisor",
+            "pos": "Noun",
+            "definition": "An experienced advisor who guides a junior person.",
+            "example": "Senior managers act as mentors for newly hired graduates."
+          }
+        ],
+        "contextQuote": "The program pairs female founders with seasoned corporate leaders who provide strategic guidance and industry insights.",
+        "example": "Good mentors listen carefully and offer constructive feedback."
+      },
+      {
+        "word": "guidance",
+        "base": "guidance",
+        "phonetic": "/ˈɡaɪdns/",
+        "pos": "Noun",
+        "definition": "Advice or information aimed at resolving a problem or difficulty.",
+        "definitions": [
+          {
+            "sense": "Advice and direction",
+            "pos": "Noun",
+            "definition": "Help or advice given to someone about their future or a problem.",
+            "example": "The team needed professional guidance on international tax laws."
+          }
+        ],
+        "contextQuote": "The program pairs female founders with seasoned corporate leaders who provide strategic guidance and industry insights.",
+        "example": "With proper guidance, trainees can master complex software in weeks."
+      },
+      {
+        "word": "participants",
+        "base": "participant",
+        "phonetic": "/pɑːˈtɪsɪpənts/",
+        "pos": "Noun",
+        "definition": "People who take part in something.",
+        "definitions": [
+          {
+            "sense": "Active member",
+            "pos": "Noun",
+            "definition": "A person who takes part in an activity or event.",
+            "example": "All workshop participants received a certificate of completion."
+          }
+        ],
+        "contextQuote": "Participants engage in weekly virtual sessions focusing on financial planning, digital marketing, and supply chain management.",
+        "example": "The survey gathered responses from over five hundred conference participants."
+      },
+      {
+        "word": "regulations",
+        "base": "regulation",
+        "phonetic": "/ˌreɡjuˈleɪʃnz/",
+        "pos": "Noun",
+        "definition": "Official rules or directives maintained by an authority.",
+        "definitions": [
+          {
+            "sense": "Official rule",
+            "pos": "Noun",
+            "definition": "A rule or directive made and maintained by an authority.",
+            "example": "Companies must comply with strict environmental regulations."
+          }
+        ],
+        "contextQuote": "This targeted support helps startups navigate complex international regulations and expand their customer base.",
+        "example": "New trade regulations affected the import of electronic goods."
+      },
+      {
+        "word": "commerce",
+        "base": "commerce",
+        "phonetic": "/ˈkɒmɜːs/",
+        "pos": "Noun",
+        "definition": "The activity of buying and selling, especially on a large scale.",
+        "definitions": [
+          {
+            "sense": "Trade and business",
+            "pos": "Noun",
+            "definition": "Economic activity involving the exchange of goods and services.",
+            "example": "Digital technology has transformed global commerce."
+          }
+        ],
+        "contextQuote": "By bridging the knowledge gap, this initiative is reshaping the landscape of international commerce.",
+        "example": "The chamber of commerce supports local small businesses."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main goal of the cross-border mentorship program?",
+        "options": [
+          "To connect experienced executives with women-led startups to help them scale globally",
+          "To replace traditional business schools with online video lectures",
+          "To provide direct government grants to technology companies"
+        ],
+        "answer": 0,
+        "explanation": "The program pairs female founders with seasoned leaders to provide guidance and insights for international growth."
+      },
+      {
+        "question": "What kind of topics do mentors and business owners focus on during weekly sessions?",
+        "options": [
+          "Foreign language learning and travel planning",
+          "Financial planning, digital marketing, and supply chain management",
+          "Historical business trends and academic research"
+        ],
+        "answer": 1,
+        "explanation": "The article states that participants engage in sessions focusing on financial planning, digital marketing, and supply chain management."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Have you ever had a mentor or helped someone else learn a new skill?",
+        "Why is it sometimes difficult for new businesses to expand into other countries?",
+        "What qualities make someone a good business leader or mentor?",
+        "How can online meetings make learning easier for busy professionals?",
+        "What is one product or service from your country that you think could succeed worldwide?"
+      ],
+      "advanced": [
+        "In what ways does diversity in leadership drive innovation within global corporations?",
+        "How do regulatory differences across countries impact small businesses trying to scale?",
+        "What role should governments play in supporting women-led enterprises in international markets?",
+        "Can digital mentorship networks completely replace traditional face-to-face networking?",
+        "How might global supply chain complexities shape the future of international entrepreneurship?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_20",
     "category": "Culture & Food",
     "date": "December 20, 2026",
