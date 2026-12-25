@@ -1,5 +1,196 @@
 [
   {
+    "id": "news_2026_12_25",
+    "category": "Technology",
+    "date": "December 25, 2026",
+    "readTime": "5 min read",
+    "headline": "New AI Translation Tools Help Endangered Language Speakers Preserve Native Culture",
+    "summary": "Innovative speech-to-text technologies are helping Indigenous communities document rare dialects, record oral histories, and teach younger generations.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Many languages in the world are disappearing today. Older speakers pass away, and young people often speak global languages instead. This means ancient stories and traditions can be lost forever.",
+          "Now, a new technology is helping to save these rare languages. Engineers have built smart speech tools that listen to native speakers. The system turns spoken words into written text very quickly.",
+          "Local communities use these tools to record songs and stories from elders. Then, they create digital lessons for children. This makes learning the native language fun and easy for everyone.",
+          "Technology brings hope for the future. By using modern apps, ancient words will live on for many more generations to come."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Language revitalization has entered a new era thanks to recent breakthroughs in artificial intelligence. Around the globe, thousands of Indigenous languages face the risk of extinction as older generations pass on. Without written records, unique cultural perspectives disappear along with the vocabulary.",
+          "To combat this trend, software developers and linguists have collaborated to create specialized translation models. Unlike traditional software trained on massive datasets of dominant global languages, these custom tools are designed to recognize rare phonemes and complex grammar structures from just a few hours of recorded speech.",
+          "Communities are already using these applications to archive oral histories and build interactive dictionaries. Elders share traditional folklore, and the software instantly transcribes and translates the audio. Teachers then transform these archives into engaging mobile games for students.",
+          "This fusion of cutting-edge technology and cultural preservation is powerful. It ensures that indigenous heritage is not locked away in museums, but remains a vibrant, spoken part of daily life."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "The preservation of linguistic diversity has long posed a formidable challenge for anthropologists and native communities alike. As globalization accelerates, countless minority dialects stand on the brink of erasure, taking with them centuries of ecological knowledge and philosophical heritage.",
+          "In response to this cultural crisis, advanced machine learning architectures are being repurposed for low-resource language documentation. By leveraging neural networks capable of semi-supervised learning, researchers can now transcribe audio corpora with minimal training data, bypassing the historical bottleneck of manual phonetic transcription.",
+          "Indigenous groups are spearheading these initiatives, utilizing voice-recognition software to chronicle oral histories, map traditional ecological territories, and construct robust digital repositories. These tools empower communities to retain sovereign control over their cultural data while facilitating intergenerational knowledge transfer through gamified educational platforms.",
+          "Ultimately, this technological paradigm shift transcends mere documentation. It establishes a digital bridge that connects ancestral wisdom with contemporary innovation, ensuring that linguistic heritage continues to evolve in an increasingly interconnected world."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "extinction",
+        "base": "extinction",
+        "phonetic": "/ɪkˈstɪŋkʃən/",
+        "pos": "Noun",
+        "definition": "The state or process of a species, family, or larger group being completely wiped out or no longer existing.",
+        "definitions": [
+          {
+            "sense": "Biological or cultural disappearance",
+            "pos": "Noun",
+            "definition": "The complete dying out of a species, language, or tradition.",
+            "example": "Scientists are working hard to prevent the extinction of the local dialect."
+          },
+          {
+            "sense": "Cancellation or termination",
+            "pos": "Noun",
+            "definition": "The ending or extinguishing of a legal right, debt, or obligation.",
+            "example": "The contract specified the conditions for the extinction of liability."
+          }
+        ],
+        "contextQuote": "Around the globe, thousands of Indigenous languages face the risk of extinction as older generations pass on.",
+        "example": "Efforts to protect endangered habitats help prevent the extinction of rare wildlife."
+      },
+      {
+        "word": "linguists",
+        "base": "linguist",
+        "phonetic": "/ˈlɪŋɡwɪsts/",
+        "pos": "Noun",
+        "definition": "Scientists who study language structure, grammar, and the history of human speech.",
+        "contextQuote": "To combat this trend, software developers and linguists have collaborated to create specialized translation models.",
+        "example": "Linguists analyze how different dialects evolve over hundreds of years."
+      },
+      {
+        "word": "archive",
+        "base": "archive",
+        "phonetic": "/ˈɑːrkaɪv/",
+        "pos": "Verb",
+        "definition": "To collect and store historical documents, records, or digital files for long-term preservation.",
+        "definitions": [
+          {
+            "sense": "To store digital or physical records",
+            "pos": "Verb",
+            "definition": "To place items in a secure collection for future reference.",
+            "example": "The museum plans to archive all the old audio recordings."
+          },
+          {
+            "sense": "Computing storage",
+            "pos": "Verb",
+            "definition": "To move data to less active storage to free up primary system space.",
+            "example": "The system will automatically archive files older than five years."
+          }
+        ],
+        "contextQuote": "Communities are already using these applications to archive oral histories and build interactive dictionaries.",
+        "example": "It is important to archive family photographs properly so they do not fade."
+      },
+      {
+        "word": "heritage",
+        "base": "heritage",
+        "phonetic": "/ˈhɛrɪtɪdʒ/",
+        "pos": "Noun",
+        "definition": "The traditions, achievements, beliefs, and culture that are passed down from preceding generations.",
+        "contextQuote": "It ensures that indigenous heritage is not locked away in museums, but remains a vibrant, spoken part of daily life.",
+        "example": "The annual festival celebrates the diverse cultural heritage of the city."
+      },
+      {
+        "word": "erasure",
+        "base": "erasure",
+        "phonetic": "/ɪˈreɪʒər/",
+        "pos": "Noun",
+        "definition": "The process of removing, wiping out, or destroying something completely so it is forgotten.",
+        "contextQuote": "As globalization accelerates, countless minority dialects stand on the brink of erasure, taking with them centuries of ecological knowledge.",
+        "example": "Historians fought against the intentional erasure of local history from the textbooks."
+      },
+      {
+        "word": "corpora",
+        "base": "corpus",
+        "phonetic": "/ˈkɔːrpərə/",
+        "pos": "Noun",
+        "definition": "Large collections of written or spoken texts used for linguistic study and software training.",
+        "contextQuote": "By leveraging neural networks capable of semi-supervised learning, researchers can now transcribe audio corpora with minimal training data.",
+        "example": "Researchers compiled a massive text corpora to train the new language model."
+      },
+      {
+        "word": "spearheading",
+        "base": "spearhead",
+        "phonetic": "/ˈspɪrˌhɛdɪŋ/",
+        "pos": "Verb",
+        "definition": "Leading or organizing an attack, movement, or important project from the front.",
+        "contextQuote": "Indigenous groups are spearheading these initiatives, utilizing voice-recognition software to chronicle oral histories.",
+        "example": "She is spearheading the new renewable energy campaign for the company."
+      },
+      {
+        "word": "paradigm",
+        "base": "paradigm",
+        "phonetic": "/ˈpærəˌdaɪm/",
+        "pos": "Noun",
+        "definition": "A typical example, pattern, or fundamental change in approach or methodology.",
+        "definitions": [
+          {
+            "sense": "A fundamental model or framework",
+            "pos": "Noun",
+            "definition": "A standard perspective or set of ideas that shapes how people view a field.",
+            "example": "This discovery represents a major paradigm shift in modern physics."
+          },
+          {
+            "sense": "Grammatical pattern",
+            "pos": "Noun",
+            "definition": "A complete set of all the inflected forms of a word.",
+            "example": "Students memorized the verb paradigm for their language exam."
+          }
+        ],
+        "contextQuote": "Ultimately, this technological paradigm shift transcends mere documentation.",
+        "example": "Remote work has created a new paradigm for office management."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary purpose of the new AI translation tools described in the article?",
+        "options": [
+          "To replace all major global languages with a single new dialect",
+          "To help Indigenous communities document, record, and preserve endangered languages",
+          "To help tourists translate commercial signs while traveling abroad"
+        ],
+        "answer": 1,
+        "explanation": "The article focuses on how artificial intelligence is being used by Indigenous communities to save rare languages from extinction and record oral histories."
+      },
+      {
+        "question": "How do these new software models differ from traditional translation tools?",
+        "options": [
+          "They are designed to recognize rare phonemes and complex grammar using smaller amounts of recorded speech.",
+          "They only work for popular languages with billions of existing users.",
+          "They require years of manual phonetic transcription before they can function."
+        ],
+        "answer": 0,
+        "explanation": "Unlike traditional software trained on massive datasets, these custom tools can recognize rare language structures from just a few hours of recorded audio."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Why do you think it is important to save languages that are at risk of disappearing?",
+        "Have you ever tried to learn a new language using a mobile app? What was your experience like?",
+        "How can modern technology help protect old traditions and cultural stories?",
+        "What role do grandparents and elders play in keeping family history alive?",
+        "Would you like to use an app that teaches local dialects in your region? Why or why not?"
+      ],
+      "advanced": [
+        "In what ways might the digitization of oral traditions change how a culture perceives its own heritage?",
+        "What are the ethical responsibilities of tech companies when collecting data from minority language communities?",
+        "Can artificial intelligence truly capture the nuance and emotional depth of ancient folklore?",
+        "How does the loss of linguistic diversity impact our understanding of human history and ecology?",
+        "To what extent should governments invest in technological solutions for language revitalization compared to community-led schools?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_24",
     "category": "Environment",
     "date": "December 24, 2026",
