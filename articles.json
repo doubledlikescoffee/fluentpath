@@ -1,5 +1,196 @@
 [
   {
+    "id": "news_2026_12_26",
+    "category": "Culture & Food",
+    "date": "December 26, 2026",
+    "readTime": "5 min read",
+    "headline": "Community Kitchens Turn Historic Tea Traditions into Modern Cultural Hubs",
+    "summary": "Neighborhood volunteers are revitalizing century-old tea houses to host cooking workshops, language exchanges, and intergenerational gatherings.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "In many towns, old tea houses are getting a new life. Local people are fixing up these historic buildings to create special spaces for everyone.",
+          "These new community tea hubs offer fun cooking classes. People of all ages can learn how to make traditional snacks and brew rare teas.",
+          "Volunteers spend their weekends sharing family recipes. They want to make sure young people do not forget their local food history.",
+          "Visitors say these warm spaces make their neighborhoods feel closer. Drinking tea together is a simple way to make new friends."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Across the region, historic tea rooms are transforming into vibrant cultural hubs. Instead of sitting empty, these restored buildings now host daily events that bring diverse neighbors together.",
+          "The project began when local residents noticed that traditional gathering spots were disappearing. They organized a volunteer group to clean and repair an abandoned tea house from the early 1900s.",
+          "Today, the space offers much more than just a warm drink. Visitors can join cooking workshops led by elderly community members who share cherished recipes and culinary secrets passed down through generations.",
+          "Organizers report that these interactive sessions build strong bridges between generations. Young adults and seniors connect over shared meals, creating a lasting sense of belonging and local pride."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "A burgeoning grassroots movement is breathing new life into neglected urban architecture by repurposing historic tea houses as dynamic cultural epicenters. Far from serving merely as commercial venues, these rehabilitated landmarks now function as inclusive incubators for communal heritage and culinary arts.",
+          "The initiative materialized when civic leaders recognized a critical deficit in intergenerational social infrastructure. Mobilizing local volunteers, advocates successfully restored a dilapidated nineteenth-century pavilion, transforming a derelict structure into a bustling nexus of community engagement.",
+          "The venue's programming is meticulously curated to foster cultural transmission. Veteran artisans lead immersive masterclasses, imparting ancestral culinary techniques and esoteric brewing methods to an eager cohort of younger residents.",
+          "Ultimately, this revitalization transcends mere nostalgia. By anchoring social interactions in shared gastronomic traditions, these modernized tea houses cultivate profound social cohesion and fortify the cultural fabric of contemporary neighborhoods."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "historic",
+        "base": "historic",
+        "phonetic": "/hɪˈstɔːrɪk/",
+        "pos": "Adjective",
+        "definition": "Important in history; likely to be thought of as important at a future time.",
+        "definitions": [
+          {
+            "sense": "Important in history",
+            "pos": "Adjective",
+            "definition": "Famous or important in history",
+            "example": "The city is filled with historic buildings and monuments."
+          },
+          {
+            "sense": "Grammatical past",
+            "pos": "Adjective",
+            "definition": "Relating to past events rather than fictional ones",
+            "example": "This book is based on historic facts."
+          }
+        ],
+        "contextQuote": "Local people are fixing up these historic buildings to create special spaces for everyone.",
+        "example": "The museum preserves historic documents from the founding of the town."
+      },
+      {
+        "word": "volunteers",
+        "base": "volunteer",
+        "phonetic": "/ˌvɒlənˈtɪəz/",
+        "pos": "Noun",
+        "definition": "People who freely offer to do something without getting paid.",
+        "contextQuote": "Volunteers spend their weekends sharing family recipes.",
+        "example": "Many volunteers helped clean up the park after the storm."
+      },
+      {
+        "word": "vibrant",
+        "base": "vibrant",
+        "phonetic": "/ˈvaɪbrənt/",
+        "pos": "Adjective",
+        "definition": "Full of energy, enthusiasm, and life.",
+        "definitions": [
+          {
+            "sense": "Full of energy",
+            "pos": "Adjective",
+            "definition": "Exciting, lively, and energetic",
+            "example": "The neighborhood has a vibrant arts and music scene."
+          },
+          {
+            "sense": "Bright color",
+            "pos": "Adjective",
+            "definition": "Bright and striking in color",
+            "example": "She wore a vibrant red dress to the party."
+          }
+        ],
+        "contextQuote": "Across the region, historic tea rooms are transforming into vibrant cultural hubs.",
+        "example": "The festival was a vibrant celebration of local food and music."
+      },
+      {
+        "word": "cherished",
+        "base": "cherish",
+        "phonetic": "/ˈtʃɛrɪʃt/",
+        "pos": "Adjective",
+        "definition": "Beloved and protected with great care and affection.",
+        "contextQuote": "Visitors can join cooking workshops led by elderly community members who share cherished recipes...",
+        "example": "She kept a box of cherished letters from her grandmother."
+      },
+      {
+        "word": "generations",
+        "base": "generation",
+        "phonetic": "/ˌdʒɛnəˈreɪʃənz/",
+        "pos": "Noun",
+        "definition": "All of the people born and living at about the same time, regarded collectively.",
+        "contextQuote": "Young adults and seniors connect over shared meals, creating a lasting sense of belonging and local pride.",
+        "example": "This traditional song has been passed down through generations."
+      },
+      {
+        "word": "grassroots",
+        "base": "grassroots",
+        "phonetic": "/ˈɡrɑːsˌruːts/",
+        "pos": "Adjective",
+        "definition": "Involving ordinary people in a local community rather than political or organizational leaders.",
+        "definitions": [
+          {
+            "sense": "Ordinary people level",
+            "pos": "Adjective",
+            "definition": "Originating among or carried on by common people",
+            "example": "The campaign relied on grassroots support from local citizens."
+          },
+          {
+            "sense": "Fundamental origin",
+            "pos": "Noun",
+            "definition": "The most basic level of an activity or organization",
+            "example": "We need to listen to the grassroots of our political party."
+          }
+        ],
+        "contextQuote": "A burgeoning grassroots movement is breathing new life into neglected urban architecture...",
+        "example": "The environmental cleanup started as a small grassroots initiative."
+      },
+      {
+        "word": "dilapidated",
+        "base": "dilapidated",
+        "phonetic": "/dɪˈlæpɪdeɪtɪd/",
+        "pos": "Adjective",
+        "definition": "In a state of disrepair or ruin as a result of age or neglect.",
+        "contextQuote": "Mobilizing local volunteers, advocates successfully restored a dilapidated nineteenth-century pavilion...",
+        "example": "The old factory stood dilapidated and empty for decades."
+      },
+      {
+        "word": "cohesion",
+        "base": "cohesion",
+        "phonetic": "/kəʊˈhiːʒən/",
+        "pos": "Noun",
+        "definition": "The action or fact of forming a united whole; close union.",
+        "contextQuote": "By anchoring social interactions in shared gastronomic traditions, these modernized tea houses cultivate profound social cohesion...",
+        "example": "Community events help build social cohesion among new residents."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main goal of restoring the historic tea houses?",
+        "options": [
+          "To turn them into expensive commercial restaurants",
+          "To create community hubs for cooking classes and intergenerational connection",
+          "To close them down and build modern parking lots"
+        ],
+        "answer": 1,
+        "explanation": "The article explains that the restored buildings host cooking workshops and gatherings to bring diverse neighbors together."
+      },
+      {
+        "question": "Who leads the cooking workshops at the community tea houses?",
+        "options": [
+          "Elderly community members sharing traditional recipes",
+          "Famous television chefs from other countries",
+          "Young children who have never cooked before"
+        ],
+        "answer": 0,
+        "explanation": "The text notes that workshops are led by elderly community members who share cherished recipes passed down through generations."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "What is your favorite traditional food or drink from your culture?",
+        "Do you like spending time in old historic buildings? Why or why not?",
+        "How do you usually meet new people in your neighborhood?",
+        "What is a popular gathering place in your town or city?",
+        "Why is it important to learn cooking skills from older family members?"
+      ],
+      "advanced": [
+        "In what ways can urban revitalization projects preserve cultural identity?",
+        "How do shared culinary traditions bridge generational divides in modern society?",
+        "What are the challenges of maintaining historic architecture in growing cities?",
+        "How can grassroots community initiatives create lasting social change?",
+        "In an increasingly digital world, why do physical community spaces remain vital?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_25",
     "category": "Technology",
     "date": "December 25, 2026",
