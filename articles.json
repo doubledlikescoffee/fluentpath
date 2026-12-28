@@ -1,5 +1,224 @@
 [
   {
+    "id": "news_2026_12_28",
+    "category": "Science & Space",
+    "date": "December 28, 2026",
+    "readTime": "5 min read",
+    "headline": "New Bio-Luminescent Trees Illuminate City Parks and Reduce Urban Energy Use",
+    "summary": "Scientists and city planners have successfully introduced bio-luminescent trees into public parks, providing natural lighting and lowering electricity consumption.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Walking through the city park at night is now very bright and green. Scientists created special trees that make their own light. These trees use natural plant energy to glow in the dark.",
+          "The project started to help cities save money on electricity. Traditional streetlights use a lot of power. Bio-luminescent trees give a soft, gentle light without using any wires or bulbs.",
+          "People love walking under the glowing branches. Families visit the park in the evening to see the magic leaves. The light is calm and does not hurt the eyes.",
+          "City leaders want to plant more glowing trees next year. This bright idea helps the environment and makes nighttime walks much safer for everyone in the neighborhood."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "A groundbreaking urban forestry project has begun to transform city nights. Researchers have successfully introduced bio-luminescent trees into public parks. These living organisms produce a soft, natural glow after dark.",
+          "The primary goal of this initiative is to reduce urban energy consumption. Standard municipal streetlights account for a significant portion of a city's electricity use. By replacing or supplementing traditional lamps with glowing trees, municipalities can cut energy costs while lowering their carbon footprint.",
+          "Citizens have responded with great enthusiasm. Evening foot traffic in the parks has increased as residents gather to enjoy the ethereal illumination. Unlike harsh artificial lighting, the gentle green glow creates a welcoming atmosphere without causing light pollution.",
+          "Botanists and urban planners are already collaborating on future phases of the project. They plan to introduce these resilient trees to residential neighborhoods and pedestrian pathways across the country, proving that nature can provide practical solutions for modern infrastructure."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "In a remarkable convergence of biotechnology and urban design, municipalities are redefining nocturnal landscapes through the integration of bio-luminescent flora. By harnessing metabolic processes derived from marine organisms, scientists have cultivated tree species capable of sustained autonomous illumination.",
+          "This visionary initiative addresses the escalating fiscal and ecological tolls of traditional municipal lighting. Conventional street grids demand massive energy expenditure and contribute heavily to light pollution, disrupting both nocturnal ecosystems and human circadian rhythms. Bio-luminescent canopy alternatives offer a sustainable paradigm shift, replacing fossil-fuel-dependent infrastructure with living, carbon-sequestering light sources.",
+          "Public reception has been overwhelmingly positive, signaling a cultural shift in how urban populations interact with municipal green spaces. The soft, ambient luminescence fosters a sense of tranquility while maintaining public safety, all without the glare and heavy maintenance overhead of traditional fixtures.",
+          "As horticulturalists refine genetic stability and luminosity yields, the horizon of ecological urban planning expands. This initiative not only illuminates pathways but also illuminates a path toward harmonious coexistence between advanced technological innovation and the natural world."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "bio-luminescent",
+        "base": "bio-luminescent",
+        "phonetic": "/ˌbaɪ.oʊˌluː.mɪˈnes.ənt/",
+        "pos": "Adjective",
+        "definition": "Producing and emitting light through a living organism's chemical reaction.",
+        "definitions": [
+          {
+            "sense": "Biological light emission",
+            "pos": "Adjective",
+            "definition": "Producing and emitting light through a living organism's chemical reaction.",
+            "example": "Certain deep-sea fish are bio-luminescent to attract prey in the dark."
+          }
+        ],
+        "contextQuote": "Researchers have successfully introduced bio-luminescent trees into public parks.",
+        "example": "The ocean waves shimmered with bio-luminescent algae during the night boat tour."
+      },
+      {
+        "word": "initiative",
+        "base": "initiative",
+        "phonetic": "/ɪˈnɪʃ.ə.tɪv/",
+        "pos": "Noun",
+        "definition": "A new plan or process designed to solve a particular problem or improve a situation.",
+        "definitions": [
+          {
+            "sense": "New plan or program",
+            "pos": "Noun",
+            "definition": "A new plan or process designed to solve a particular problem or improve a situation.",
+            "example": "The mayor launched a new green energy initiative for downtown businesses."
+          },
+          {
+            "sense": "Ability to act independently",
+            "pos": "Noun",
+            "definition": "The power or opportunity to act or take charge before others do.",
+            "example": "She showed great initiative by proposing the project herself."
+          }
+        ],
+        "contextQuote": "The primary goal of this initiative is to reduce urban energy consumption.",
+        "example": "The school board introduced a reading initiative to help young students."
+      },
+      {
+        "word": "consumption",
+        "base": "consumption",
+        "phonetic": "/kənˈsʌmp.ʃən/",
+        "pos": "Noun",
+        "definition": "The action of using up a resource, such as energy or food.",
+        "definitions": [
+          {
+            "sense": "Use of resources",
+            "pos": "Noun",
+            "definition": "The action of using up a resource, such as energy or food.",
+            "example": "Reducing water consumption during the summer months is crucial."
+          }
+        ],
+        "contextQuote": "The primary goal of this initiative is to reduce urban energy consumption.",
+        "example": "Factory leaders are looking for ways to lower electricity consumption."
+      },
+      {
+        "word": "municipal",
+        "base": "municipal",
+        "phonetic": "/mjuːˈnɪs.ɪ.pəl/",
+        "pos": "Adjective",
+        "definition": "Relating to a town, city, or its local government.",
+        "definitions": [
+          {
+            "sense": "Relating to city government",
+            "pos": "Adjective",
+            "definition": "Relating to a town, city, or its local government.",
+            "example": "The municipal library is located in the center of the downtown district."
+          }
+        ],
+        "contextQuote": "Standard municipal streetlights account for a significant portion of a city's electricity use.",
+        "example": "Municipal workers spent the morning repairing the broken water pipe."
+      },
+      {
+        "word": "ethereal",
+        "base": "ethereal",
+        "phonetic": "/ɪˈθɪr.i.əl/",
+        "pos": "Adjective",
+        "definition": "Extremely delicate and light in a way that seems not to be of this world.",
+        "definitions": [
+          {
+            "sense": "Delicate and heavenly",
+            "pos": "Adjective",
+            "definition": "Extremely delicate and light in a way that seems not to be of this world.",
+            "example": "The morning fog gave the mountains an ethereal beauty."
+          }
+        ],
+        "contextQuote": "Evening foot traffic in the parks has increased as residents gather to enjoy the ethereal illumination.",
+        "example": "Her voice had an ethereal quality that filled the quiet concert hall."
+      },
+      {
+        "word": "botanists",
+        "base": "botanist",
+        "phonetic": "/ˈbɒt.ən.ɪsts/",
+        "pos": "Noun",
+        "definition": "Scientists who study plants.",
+        "definitions": [
+          {
+            "sense": "Plant scientist",
+            "pos": "Noun",
+            "definition": "Scientists who study plants.",
+            "example": "Botanists traveled deep into the rainforest to catalog new flower species."
+          }
+        ],
+        "contextQuote": "Botanists and urban planners are already collaborating on future phases of the project.",
+        "example": "Botanists discovered a rare orchid growing in the botanical garden."
+      },
+      {
+        "word": "paradigm",
+        "base": "paradigm",
+        "phonetic": "/ˈpær.ə.daɪm/",
+        "pos": "Noun",
+        "definition": "A typical example or pattern of something; a model or framework.",
+        "definitions": [
+          {
+            "sense": "Model or pattern",
+            "pos": "Noun",
+            "definition": "A typical example or pattern of something; a model or framework.",
+            "example": "The new discovery represented a paradigm shift in medical science."
+          }
+        ],
+        "contextQuote": "Bio-luminescent canopy alternatives offer a sustainable paradigm shift...",
+        "example": "Remote work has created a new paradigm for modern office employees."
+      },
+      {
+        "word": "luminescence",
+        "base": "luminescence",
+        "phonetic": "/ˌluː.mɪˈnes.əns/",
+        "pos": "Noun",
+        "definition": "The emission of light by a substance that has not been heated, as in fluorescence and phosphorescence.",
+        "definitions": [
+          {
+            "sense": "Emission of light",
+            "pos": "Noun",
+            "definition": "The emission of light by a substance that has not been heated.",
+            "example": "The soft luminescence of the clock face helped me read the time in the dark."
+          }
+        ],
+        "contextQuote": "As horticulturalists refine genetic stability and luminosity yields...",
+        "example": "Deep-sea creatures use luminescence to communicate in the pitch-black water."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary purpose of introducing bio-luminescent trees into city parks?",
+        "options": [
+          "To replace all trees with plastic ones",
+          "To reduce urban energy consumption from traditional streetlights",
+          "To generate electricity to power homes"
+        ],
+        "answer": 1,
+        "explanation": "The article states that the primary goal is to reduce urban energy consumption by replacing traditional lamps with glowing trees."
+      },
+      {
+        "question": "How have citizens responded to the glowing trees in public parks?",
+        "options": [
+          "They avoid the parks at night",
+          "They have responded with great enthusiasm, increasing evening foot traffic",
+          "They complained about the bright glare"
+        ],
+        "answer": 1,
+        "explanation": "The text notes that citizens responded with great enthusiasm and evening foot traffic increased as residents gathered to enjoy the lighting."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Have you ever seen any plants or animals that glow in the dark?",
+        "How do you usually feel about walking in city parks at night?",
+        "Would you like to see glowing trees in your neighborhood? Why or why not?",
+        "What are some other ways cities can save electricity?",
+        "Do you prefer natural lighting or bright artificial lights outdoors?"
+      ],
+      "advanced": [
+        "In what ways can biotechnology reshape modern urban infrastructure and architecture?",
+        "What are the ecological and psychological benefits of reducing light pollution in metropolitan areas?",
+        "How might the widespread adoption of bio-luminescent flora alter municipal budgets and energy policies?",
+        "What potential challenges or risks could arise from introducing genetically modified organisms into public ecosystems?",
+        "How can city planners balance technological innovation with the preservation of natural habitats?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_27",
     "category": "Global Business",
     "date": "December 27, 2026",
