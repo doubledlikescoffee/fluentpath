@@ -1,5 +1,182 @@
 [
   {
+    "id": "news_2026_12_29",
+    "category": "Health & Wellness",
+    "date": "December 29, 2026",
+    "readTime": "5 min read",
+    "headline": "New Community Cooking Classes Teach Plant-Based Nutrition for Lifelong Vitality",
+    "summary": "Neighborhood centers across the city are launching interactive culinary workshops that make whole-food, plant-based cooking accessible and joyful for participants of all ages.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Good food helps people live healthy lives. Many cities now want to help citizens learn how to cook fresh meals at home. A new program starts local cooking classes in community centers.",
+          "In these classes, people learn to cook with fresh vegetables, beans, and grains. Expert chefs show easy ways to make tasty dishes. Participants can smell the herbs and taste the warm soups together.",
+          "Eating well gives the body energy and strength. These lessons show that healthy food can taste delicious. People also make new friends while sharing meals around a big table.",
+          "The local government hopes these classes will improve public health. When families learn simple cooking habits, they feel better every day. Joyful cooking brings happiness and wellness to every neighborhood."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Maintaining a balanced diet is essential for physical and mental well-being. Across urban neighborhoods, a new wellness initiative is transforming how people approach daily nutrition. Community centers are hosting hands-on workshops focused on vibrant, plant-based culinary traditions.",
+          "During these interactive sessions, professional instructors guide participants through simple techniques for preparing whole foods. Attendees discover how to combine legumes, seasonal vegetables, and whole grains into flavorful meals. The atmosphere is warm, encouraging, and collaborative.",
+          "Public health experts emphasize that practical cooking skills are crucial for long-term health. Instead of relying on processed foods, residents learn to create nourishing dishes from scratch. This shift not only boosts vitality but also lowers the risk of chronic illness.",
+          "Beyond individual health benefits, these culinary gatherings foster a strong sense of belonging. Neighbors connect over shared recipes and cultural traditions. Ultimately, this grassroots movement proves that accessible nutrition education can uplift entire communities."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "Cultivating holistic wellness requires proactive engagement with dietary habits that sustain both individual physiology and community cohesion. Addressing contemporary nutritional challenges, an innovative municipal initiative is democratizing culinary education through immersive workshops centered on plant-forward gastronomy.",
+          "Led by seasoned nutritionists and culinary artisans, these sessions transcend traditional cooking demonstrations by actively involving participants in the preparation of nutrient-dense meals. Attendees acquire pragmatic competencies in transforming staple ingredients like legumes, root vegetables, and ancient grains into exquisite culinary creations.",
+          "Public health researchers underscore the profound correlation between domestic culinary literacy and attenuated rates of lifestyle-related morbidity. By equipping citizens with the autonomy to craft wholesome meals independently, these programs disrupt reliance on ultra-processed alternatives and foster enduring vitality.",
+          "Furthermore, these communal kitchens function as vital social infrastructure. By bridging generational and cultural divides over shared tables, the initiative engenders social capital. This multifaceted approach illustrates how targeted nutritional interventions can simultaneously enrich public health and communal solidarity."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "vitality",
+        "base": "vitality",
+        "phonetic": "/vaɪˈtæləti/",
+        "pos": "Noun",
+        "definition": "The state of being strong and active; energy.",
+        "definitions": [
+          {
+            "sense": "Physical energy and good health",
+            "pos": "Noun",
+            "definition": "The state of being strong and active; energy.",
+            "example": "Regular exercise and good nutrition restore daily vitality."
+          },
+          {
+            "sense": "The power of surviving or continuing",
+            "pos": "Noun",
+            "definition": "Liveness or enduring strength.",
+            "example": "The cultural vitality of the neighborhood remained strong."
+          }
+        ],
+        "contextQuote": "New Community Cooking Classes Teach Plant-Based Nutrition for Lifelong Vitality",
+        "example": "Eating fresh vegetables every day supports long-term vitality."
+      },
+      {
+        "word": "initiative",
+        "base": "initiative",
+        "phonetic": "/ɪˈnɪʃətɪv/",
+        "pos": "Noun",
+        "definition": "A new plan or process to achieve a goal or solve a problem.",
+        "definitions": [
+          {
+            "sense": "A new plan or project",
+            "pos": "Noun",
+            "definition": "An act or strategy intended to resolve a difficulty or improve a situation.",
+            "example": "The city launched a new green energy initiative."
+          },
+          {
+            "sense": "Ability to assess and initiate things independently",
+            "pos": "Noun",
+            "definition": "The power or opportunity to act independently before others do.",
+            "example": "She showed great initiative by organizing the event herself."
+          }
+        ],
+        "contextQuote": "Across urban neighborhoods, a new wellness initiative is transforming how people approach daily nutrition.",
+        "example": "The school wellness initiative helped students eat more fruit."
+      },
+      {
+        "word": "participants",
+        "base": "participant",
+        "phonetic": "/pɑːrˈtɪsɪpənts/",
+        "pos": "Noun",
+        "definition": "People who take part in an activity or event.",
+        "contextQuote": "During these interactive sessions, professional instructors guide participants through simple techniques for preparing whole foods.",
+        "example": "All workshop participants received a free recipe book."
+      },
+      {
+        "word": "legumes",
+        "base": "legume",
+        "phonetic": "/ˈleɡjuːmz/",
+        "pos": "Noun",
+        "definition": "Plants of the pea and bean family, used as food.",
+        "contextQuote": "Attendees discover how to combine legumes, seasonal vegetables, and whole grains into flavorful meals.",
+        "example": "Beans, lentils, and chickpeas are nutritious legumes."
+      },
+      {
+        "word": "nourishing",
+        "base": "nourish",
+        "phonetic": "/ˈnɜːrɪʃɪŋ/",
+        "pos": "Adjective",
+        "definition": "Containing substances that promote growth, health, and good condition.",
+        "contextQuote": "Instead of relying on processed foods, residents learn to create nourishing dishes from scratch.",
+        "example": "A hot bowl of vegetable soup is very nourishing on a cold day."
+      },
+      {
+        "word": "autonomy",
+        "base": "autonomy",
+        "phonetic": "/ɔːˈtɑːnəmi/",
+        "pos": "Noun",
+        "definition": "The right or condition of self-government or personal independence.",
+        "contextQuote": "By equipping citizens with the autonomy to craft wholesome meals independently, these programs disrupt reliance on ultra-processed alternatives.",
+        "example": "Learning practical skills gives young adults greater autonomy."
+      },
+      {
+        "word": "engenders",
+        "base": "engender",
+        "phonetic": "/ɪnˈdʒendərz/",
+        "pos": "Verb",
+        "definition": "To cause or give rise to a feeling, situation, or condition.",
+        "contextQuote": "By bridging generational and cultural divides over shared tables, the initiative engenders social capital.",
+        "example": "Open communication engenders trust within a team."
+      },
+      {
+        "word": "solidarity",
+        "base": "solidarity",
+        "phonetic": "/ˌsɑːlɪˈdærəti/",
+        "pos": "Noun",
+        "definition": "Unity or agreement of feeling or action, especially among individuals with a common interest.",
+        "contextQuote": "This multifaceted approach illustrates how targeted nutritional interventions can simultaneously enrich public health and communal solidarity.",
+        "example": "The community showed great solidarity in supporting local farmers."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main goal of the new community cooking classes?",
+        "options": [
+          "To teach people how to cook fast food",
+          "To make plant-based, whole-food nutrition accessible and joyful",
+          "To train professional chefs for local restaurants"
+        ],
+        "answer": 1,
+        "explanation": "The article states that neighborhood centers are hosting workshops focused on accessible, plant-based culinary traditions to improve public health."
+      },
+      {
+        "question": "According to the article, what do participants learn to use in their meals instead of processed foods?",
+        "options": [
+          "Legumes, seasonal vegetables, and whole grains",
+          "Imported canned meats and artificial flavors",
+          "Sugary snacks and refined white flour"
+        ],
+        "answer": 0,
+        "explanation": "The text explains that attendees discover how to combine legumes, seasonal vegetables, and whole grains into flavorful meals."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "What is your favorite healthy meal to cook at home?",
+        "Do you think cooking with others makes food taste better? Why?",
+        "How often do you eat fresh vegetables and whole grains?",
+        "What did you learn about cooking from your family when you were younger?",
+        "How do community events help neighbors become better friends?"
+      ],
+      "advanced": [
+        "In what ways does domestic culinary literacy impact long-term public health systems?",
+        "How can grassroots community initiatives bridge cultural and generational divides?",
+        "What role do municipal programs play in reducing reliance on ultra-processed foods?",
+        "How might shifting toward plant-forward diets influence environmental sustainability?",
+        "In modern urban environments, how can we foster stronger social infrastructure around food?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_28",
     "category": "Science & Space",
     "date": "December 28, 2026",
