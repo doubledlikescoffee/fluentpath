@@ -1,5 +1,212 @@
 [
   {
+    "id": "news_2026_12_30",
+    "category": "Environment",
+    "date": "December 30, 2026",
+    "readTime": "5 min read",
+    "headline": "New Solar Roof Tiles Bring Clean Energy and Historic Charm to Ancient City",
+    "summary": "Historic European towns are adopting innovative solar roof tiles that match traditional clay designs, successfully blending renewable energy generation with architectural preservation.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Old cities have many beautiful roofs. People want to use clean solar energy, but modern solar panels look strange on old houses. A new kind of solar tile solves this problem.",
+          "These tiles look just like old clay tiles. They have the same red and brown colors. From the street, you cannot see any difference. But each tile catches the sunlight to make electricity.",
+          "A historic town in Europe recently installed these tiles on public buildings. The city gets clean power without losing its special look. Tourists are still happy to see the ancient streets.",
+          "Homeowners are very excited about this new technology. They can save money on electricity bills and protect the environment. It is a great way to respect the past while building a green future."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "Balancing renewable energy generation with historic preservation has long been a major challenge for ancient cities. Modern photovoltaic panels often disrupt the traditional aesthetic of historic districts, leading to strict local building regulations that ban standard installations.",
+          "To overcome this barrier, engineers have developed innovative solar roof tiles that mimic traditional clay materials. These discreet tiles blend seamlessly into historic rooftops, maintaining the architectural heritage of ancient neighborhoods while capturing abundant solar power.",
+          "Recently, a prominent medieval town completed a pilot project using these specialized tiles across its central district. The local municipality reported a significant increase in clean energy production without compromising the visual appeal of the historic skyline.",
+          "This successful initiative demonstrates that sustainable technology can adapt to cultural heritage. As production costs decrease, more communities plan to adopt these tiles, proving that modern environmental goals and historical conservation can work hand in hand."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "The reconciliation of renewable energy infrastructure with architectural conservation has historically presented a formidable urban planning paradox. While municipalities increasingly mandate carbon reduction targets, stringent heritage protection frameworks frequently prohibit the installation of conventional photovoltaic arrays on historic edifices.",
+          "A paradigm shift is underway, however, catalyzed by the advent of aesthetically integrated solar tiles. Designed to replicate the texture, hue, and profile of traditional terracotta, these discreet energy generators camouflage modern technology beneath the guise of antiquity.",
+          "A recent municipal rollout in a UNESCO heritage zone underscores the viability of this approach. By retrofitting municipal structures with these deceptive tiles, the city achieved substantial decarbonization metrics while preserving the visual integrity of its centuries-old streetscapes.",
+          "This harmonious intersection of technological innovation and historic preservation heralds a new era for urban sustainability. By decoupling green energy transition from architectural disruption, cities can aggressively pursue climate action without erasing their cultural identity."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "heritage",
+        "base": "heritage",
+        "phonetic": "/ˈherɪtɪdʒ/",
+        "pos": "Noun",
+        "definition": "The traditions, achievements, and beliefs that are part of the history of a group or nation.",
+        "definitions": [
+          {
+            "sense": "Cultural or architectural tradition",
+            "pos": "Noun",
+            "definition": "Valuable traditions, buildings, and cultural aspects that are passed down from previous generations.",
+            "example": "The city is proud to protect its architectural heritage."
+          },
+          {
+            "sense": "Family background",
+            "pos": "Noun",
+            "definition": "Possessions, property, or characteristics passed down through generations of a family.",
+            "example": "She takes great pride in her musical heritage."
+          }
+        ],
+        "contextQuote": "maintaining the architectural heritage of ancient neighborhoods",
+        "example": "Protecting cultural heritage is important for future generations."
+      },
+      {
+        "word": "discreet",
+        "base": "discreet",
+        "phonetic": "/dɪˈskriːt/",
+        "pos": "Adjective",
+        "definition": "Unobtrusive or carefully designed not to attract too much attention.",
+        "definitions": [
+          {
+            "sense": "Unobtrusive in appearance",
+            "pos": "Adjective",
+            "definition": "Designed to blend in and not be easily noticed.",
+            "example": "The security cameras were small and discreet."
+          },
+          {
+            "sense": "Prudent in speech or action",
+            "pos": "Adjective",
+            "definition": "Careful in what you say or do, keeping secrets when necessary.",
+            "example": "You must be discreet when discussing sensitive company matters."
+          }
+        ],
+        "contextQuote": "These discreet tiles blend seamlessly into historic rooftops",
+        "example": "The restaurant featured discreet lighting that created a cozy atmosphere."
+      },
+      {
+        "word": "municipality",
+        "base": "municipality",
+        "phonetic": "/mjuːˌnɪsɪˈpæləti/",
+        "pos": "Noun",
+        "definition": "A city, town, or district with its own local government.",
+        "definitions": [
+          {
+            "sense": "Local governing body",
+            "pos": "Noun",
+            "definition": "A local government authority responsible for administering a town or city.",
+            "example": "The municipality approved funding for the new community park."
+          }
+        ],
+        "contextQuote": "The local municipality reported a significant increase in clean energy production",
+        "example": "Residents can contact the municipality to report street light failures."
+      },
+      {
+        "word": "compromise",
+        "base": "compromise",
+        "phonetic": "/ˈkɒmprəmaɪz/",
+        "pos": "Verb",
+        "definition": "To cause damage, reduction, or impairment to the quality or appearance of something.",
+        "definitions": [
+          {
+            "sense": "Impair or weaken",
+            "pos": "Verb",
+            "definition": "To harm or reduce the standards or integrity of something.",
+            "example": "Poor materials will compromise the safety of the bridge."
+          },
+          {
+            "sense": "Reach a mutual agreement",
+            "pos": "Verb",
+            "definition": "To settle a dispute by mutual concession.",
+            "example": "Both sides had to compromise to reach a fair deal."
+          }
+        ],
+        "contextQuote": "without compromising the visual appeal of the historic skyline",
+        "example": "Do not let fatigue compromise your concentration at work."
+      },
+      {
+        "word": "initiative",
+        "base": "initiative",
+        "phonetic": "/ɪˈnɪʃətɪv/",
+        "pos": "Noun",
+        "definition": "A new plan or process designed to solve a particular problem or improve a situation.",
+        "definitions": [
+          {
+            "sense": "New plan or project",
+            "pos": "Noun",
+            "definition": "An organized action or strategy undertaken to achieve a specific goal.",
+            "example": "The green energy initiative aims to reduce carbon emissions citywide."
+          }
+        ],
+        "contextQuote": "This successful initiative demonstrates that sustainable technology can adapt to cultural heritage.",
+        "example": "The school launched a new reading initiative for young children."
+      },
+      {
+        "word": "paradox",
+        "base": "paradox",
+        "phonetic": "/ˈpærədɒks/",
+        "pos": "Noun",
+        "definition": "A seemingly absurd or self-contradictory statement or situation that turns out to be true or reveals a deeper truth.",
+        "contextQuote": "has historically presented a formidable urban planning paradox",
+        "example": "It is a paradox that working less can sometimes make you more productive."
+      },
+      {
+        "word": "edifice",
+        "base": "edifice",
+        "phonetic": "/ˈedɪfɪs/",
+        "pos": "Noun",
+        "definition": "A large, imposing building or structure.",
+        "contextQuote": "prohibit the installation of conventional photovoltaic arrays on historic edifices",
+        "example": "The grand municipal edifice stood proudly at the center of the town square."
+      },
+      {
+        "word": "decarbonization",
+        "base": "decarbonization",
+        "phonetic": "/diːˌkɑːbənaɪˈzeɪʃən/",
+        "pos": "Noun",
+        "definition": "The reduction or elimination of carbon dioxide emissions from energy consumption or industrial processes.",
+        "contextQuote": "the city achieved substantial decarbonization metrics while preserving the visual integrity",
+        "example": "Rapid decarbonization is essential to combat global climate change."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main advantage of the new solar roof tiles mentioned in the article?",
+        "options": [
+          "They are much cheaper than traditional clay tiles.",
+          "They generate clean energy while preserving the traditional look of historic buildings.",
+          "They can store electricity without needing a battery."
+        ],
+        "answer": 1,
+        "explanation": "The article highlights that these tiles blend into historic rooftops to capture solar power without disrupting the traditional architectural aesthetic."
+      },
+      {
+        "question": "How did the historic European town react during the pilot project?",
+        "options": [
+          "The municipality reported an increase in clean energy production without harming the skyline.",
+          "Tourists complained about the new shiny roofs.",
+          "The city government banned them due to strict regulations."
+        ],
+        "answer": 0,
+        "explanation": "The text states that the municipality successfully increased clean energy production while maintaining the visual appeal of the historic skyline."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Why do you think old cities have strict rules about how buildings look?",
+        "Have you ever seen modern technology blended with ancient architecture? What did you think of it?",
+        "Would you be willing to pay more for solar tiles that match your home's roof style?",
+        "How important is it for modern cities to invest in renewable energy?",
+        "What are some ways your neighborhood tries to protect the environment?"
+      ],
+      "advanced": [
+        "To what extent should historical conservation laws override modern environmental goals?",
+        "How can urban planners better resolve the paradox between heritage preservation and decarbonization?",
+        "In what ways can aesthetic integration drive broader public adoption of green technologies?",
+        "Discuss the economic and cultural impact of retrofitting UNESCO heritage zones with sustainable infrastructure.",
+        "What role should local municipalities play in accelerating the transition to clean energy?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_29",
     "category": "Health & Wellness",
     "date": "December 29, 2026",
