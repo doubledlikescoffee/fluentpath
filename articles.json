@@ -1,5 +1,236 @@
 [
   {
+    "id": "news_2026_12_31",
+    "category": "Technology",
+    "date": "December 31, 2026",
+    "readTime": "5 min read",
+    "headline": "Smart Water Sensors Help Coastal Cities Protect Marine Life and Improve Water Quality",
+    "summary": "New underwater sensor technology allows coastal cities to monitor ocean health in real time, protecting local ecosystems and supporting sustainable fisheries.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "Coastal cities are using new technology to keep the ocean clean. They are putting smart sensors under the water. These sensors check the water every day.",
+          "The smart devices measure temperature and pollution levels. When the water gets too warm or dirty, the sensors send an alert to city workers.",
+          "This quick warning helps protect fish and other marine life. People can fix problems before the ocean gets sick. Local fishermen are very happy about this change.",
+          "Clean water is important for everyone. With these new tools, cities can take care of the sea and build a better future."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "A new generation of underwater sensors is transforming how coastal cities manage marine environments. By tracking water quality in real time, these devices provide vital data that helps protect fragile coastal ecosystems.",
+          "The compact sensors monitor key indicators such as temperature, oxygen levels, and chemical pollutants. If a sudden drop in water quality occurs, the system immediately notifies environmental agencies.",
+          "This proactive approach allows local communities to respond quickly to potential hazards like algal blooms or industrial runoff. As a result, native fish populations and coral reefs face fewer threats.",
+          "Local leaders and scientists believe this technology will bridge the gap between urban development and ocean conservation. Clean water ensures sustainable livelihoods for coastal populations worldwide."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "Deploying sophisticated aquatic monitoring infrastructure has become a cornerstone of modern urban marine conservation. Advanced underwater sensors now offer unprecedented visibility into coastal ecosystems, transforming reactive management into proactive stewardship.",
+          "These resilient devices meticulously record multivariate environmental parameters, including salinity gradients, dissolved oxygen, and anthropogenic contaminants. Instantaneous telemetry relays anomalies directly to municipal authorities, facilitating immediate intervention.",
+          "Mitigating ecological threats before they cascade into irreversible damage represents a paradigm shift for coastal municipalities. Furthermore, the integration of open-source environmental data empowers researchers and policymakers to draft more effective protective legislation.",
+          "Ultimately, harmonizing technological innovation with marine preservation ensures that urban expansion and ocean health are mutually reinforcing objectives for future generations."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "sensors",
+        "base": "sensor",
+        "phonetic": "/ˈsensərz/",
+        "pos": "Noun",
+        "definition": "Devices that detect or measure a physical property and record, indicate, or otherwise respond to it",
+        "definitions": [
+          {
+            "sense": "Device detecting physical stimuli",
+            "pos": "Noun",
+            "definition": "A device that detects or measures a physical property and responds to it",
+            "example": "The smoke sensors in the hallway triggered the alarm."
+          },
+          {
+            "sense": "Biological receptor",
+            "pos": "Noun",
+            "definition": "A biological organ or cell that reacts to light, heat, or other external stimuli",
+            "example": "Animals have natural sensors to detect changes in barometric pressure."
+          }
+        ],
+        "contextQuote": "They are putting smart sensors under the water.",
+        "example": "Modern smartphones are packed with motion and light sensors."
+      },
+      {
+        "word": "pollution",
+        "base": "pollution",
+        "phonetic": "/pəˈluːʃn/",
+        "pos": "Noun",
+        "definition": "The presence in or introduction into the environment of a substance or thing that has harmful or poisonous effects",
+        "definitions": [
+          {
+            "sense": "Environmental contamination",
+            "pos": "Noun",
+            "definition": "Harmful substances introduced into the environment",
+            "example": "Factory emissions are a major source of air pollution."
+          }
+        ],
+        "contextQuote": "These devices measure temperature and pollution levels.",
+        "example": "The city implemented stricter laws to reduce plastic pollution in the river."
+      },
+      {
+        "word": "ecosystems",
+        "base": "ecosystem",
+        "phonetic": "/ˈiːkoʊsɪstəmz/",
+        "pos": "Noun",
+        "definition": "A biological community of interacting organisms and their physical environment",
+        "definitions": [
+          {
+            "sense": "Biological community",
+            "pos": "Noun",
+            "definition": "A community of living organisms interacting with each other and their environment",
+            "example": "Coral reefs support some of the most diverse ecosystems on Earth."
+          }
+        ],
+        "contextQuote": "By tracking water quality in real time, these devices provide vital data that helps protect fragile coastal ecosystems.",
+        "example": "Deforestation can destroy entire forest ecosystems."
+      },
+      {
+        "word": "notifies",
+        "base": "notify",
+        "phonetic": "/ˈnoʊtɪfaɪz/",
+        "pos": "Verb",
+        "definition": "Inform someone of something officially or warmly",
+        "definitions": [
+          {
+            "sense": "To give official information",
+            "pos": "Verb",
+            "definition": "To inform someone formally or officially about something",
+            "example": "The school notifies parents of any schedule changes."
+          }
+        ],
+        "contextQuote": "If a sudden drop in water quality occurs, the system immediately notifies environmental agencies.",
+        "example": "Please notify the manager if you need to change your shift."
+      },
+      {
+        "word": "hazards",
+        "base": "hazard",
+        "phonetic": "/ˈhæzərdz/",
+        "pos": "Noun",
+        "definition": "A danger or risk",
+        "definitions": [
+          {
+            "sense": "Source of danger",
+            "pos": "Noun",
+            "definition": "A danger or potential source of harm",
+            "example": "Ice on the sidewalk is a major hazard for pedestrians."
+          },
+          {
+            "sense": "Obstacle in sports",
+            "pos": "Noun",
+            "definition": "An obstacle on a golf course such as a bunker or water hazard",
+            "example": "His golf ball landed right in the water hazard."
+          }
+        ],
+        "contextQuote": "This proactive approach allows local communities to respond quickly to potential hazards like algal blooms or industrial runoff.",
+        "example": "Workers must wear helmets to protect against falling hazards."
+      },
+      {
+        "word": "infrastructure",
+        "base": "infrastructure",
+        "phonetic": "/ˈɪnfrəstrʌktʃər/",
+        "pos": "Noun",
+        "definition": "The basic physical and organizational structures and facilities needed for the operation of a society or enterprise",
+        "definitions": [
+          {
+            "sense": "Physical and organizational structures",
+            "pos": "Noun",
+            "definition": "The basic systems and services needed for a country or organization to function",
+            "example": "The government is investing heavily in public transportation infrastructure."
+          }
+        ],
+        "contextQuote": "Deploying sophisticated aquatic monitoring infrastructure has become a cornerstone of modern urban marine conservation.",
+        "example": "Reliable digital infrastructure is essential for modern businesses."
+      },
+      {
+        "word": "contaminants",
+        "base": "contaminant",
+        "phonetic": "/kənˈtæmɪnənts/",
+        "pos": "Noun",
+        "definition": "Substances that make something impure, polluted, or poisonous",
+        "definitions": [
+          {
+            "sense": "Impurity or pollutant",
+            "pos": "Noun",
+            "definition": "A polluting or poisonous substance that makes something impure",
+            "example": "Water filters are designed to remove harmful contaminants."
+          }
+        ],
+        "contextQuote": "Advanced underwater sensors now offer unprecedented visibility into coastal ecosystems, recording dissolved oxygen and anthropogenic contaminants.",
+        "example": "Scientists tested the soil for heavy metal contaminants."
+      },
+      {
+        "word": "harmonizing",
+        "base": "harmonize",
+        "phonetic": "/ˈhɑːrmənaɪzɪŋ/",
+        "pos": "Verb",
+        "definition": "To make consistent or compatible; to bring into harmony",
+        "definitions": [
+          {
+            "sense": "To make compatible",
+            "pos": "Verb",
+            "definition": "To bring things into agreement or make them compatible with each other",
+            "example": "The committee worked on harmonizing tax laws across the region."
+          },
+          {
+            "sense": "Musical harmony",
+            "pos": "Verb",
+            "definition": "To sing or play musical notes that blend pleasantly together",
+            "example": "The choir practiced harmonizing their voices for the concert."
+          }
+        ],
+        "contextQuote": "Ultimately, harmonizing technological innovation with marine preservation ensures that urban expansion and ocean health are mutually reinforcing objectives.",
+        "example": "The architect focused on harmonizing the new building with the historic landscape."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary function of the underwater sensors mentioned in the article?",
+        "options": [
+          "To generate electricity for coastal homes",
+          "To monitor water quality and detect pollution in real time",
+          "To catch fish for commercial markets"
+        ],
+        "answer": 1,
+        "explanation": "The article states that smart sensors track water quality, temperature, and pollution levels to protect marine environments."
+      },
+      {
+        "question": "How do city workers and environmental agencies react when water quality drops?",
+        "options": [
+          "The system immediately notifies them so they can respond quickly",
+          "They wait until the end of the year to review reports",
+          "They close all coastal areas to the public permanently"
+        ],
+        "answer": 0,
+        "explanation": "The text explains that the system immediately notifies agencies, allowing communities to respond quickly to potential hazards."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "Why is clean water important for coastal cities?",
+        "Have you ever seen technology used to protect nature in your city?",
+        "How can ordinary people help keep local rivers and oceans clean?",
+        "What are some common causes of water pollution today?",
+        "Do you think smart devices make people feel safer about the environment?"
+      ],
+      "advanced": [
+        "In what ways can real-time data collection bridge the gap between urban development and environmental conservation?",
+        "How does proactive monitoring shift the paradigm of municipal environmental management?",
+        "What are the economic and ecological benefits of investing in aquatic monitoring infrastructure?",
+        "How can policymakers balance industrial growth with strict marine preservation standards?",
+        "What role should open-source environmental data play in shaping global climate legislation?"
+      ]
+    }
+  },
+  {
     "id": "news_2026_12_30",
     "category": "Environment",
     "date": "December 30, 2026",
