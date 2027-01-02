@@ -1,5 +1,236 @@
 [
   {
+    "id": "news_2027_01_02",
+    "category": "Culture & Food",
+    "date": "January 2, 2027",
+    "readTime": "5 min read",
+    "headline": "New Public Heritage Kitchens Revive Ancient Grain Recipes for the Modern Table",
+    "summary": "Cities around the world are opening public kitchens where master bakers teach residents how to bake traditional breads using long-forgotten heritage grains.",
+    "levels": {
+      "1": {
+        "label": "Level 1 • Beginner (A2)",
+        "paragraphs": [
+          "A new public program is helping people learn about ancient foods. Cities are opening special kitchens in local neighborhoods. These kitchens are warm and welcoming places for everyone.",
+          "In these kitchens, expert bakers share old family recipes. They teach people how to use heritage grains. These are special kinds of wheat and rice that farmers grew many years ago.",
+          "Participants mix flour, water, and yeast with their own hands. They learn how to bake healthy bread. The smell of fresh bread fills the room every single afternoon.",
+          "This project brings neighbors together. People share stories while they wait for their bread to bake. Everyone enjoys eating warm food and learning about different cultures."
+        ]
+      },
+      "2": {
+        "label": "Level 2 • Intermediate (B1–B2)",
+        "paragraphs": [
+          "A global cultural initiative is successfully reconnecting urban communities with their agricultural roots. By establishing public heritage kitchens, cities are creating vibrant spaces where traditional baking techniques are preserved and shared.",
+          "Professional bakers and local elders lead daily workshops, guiding participants through the art of working with ancient grains. These nutrient-rich ingredients, once staples of ancient diets, offer unique flavors and textures that modern supermarket flour often lacks.",
+          "Attendees of all ages gather around large wooden tables to knead dough and share family stories. The atmosphere is collaborative, fostering deep connections among diverse neighbors who might otherwise never cross paths.",
+          "Beyond simply teaching culinary skills, the program emphasizes sustainable eating habits and cultural appreciation. Participants leave not only with a warm loaf of bread but with a renewed sense of community identity and historical awareness."
+        ]
+      },
+      "3": {
+        "label": "Level 3 • Advanced (C1)",
+        "paragraphs": [
+          "An innovative cultural preservation initiative is revitalizing urban centers by reintroducing ancient grain varieties to the contemporary palate. Through the establishment of municipal heritage kitchens, communities are actively countering the homogenization of modern global food systems.",
+          "Master artisans and agricultural historians collaborate to lead immersive workshops, instructing participants in the meticulous craft of baking with indigenous, nutrient-dense grains. These ancestral crops, marginalized by industrial agriculture, boast extraordinary flavor profiles and robust ecological resilience.",
+          "Within these communal spaces, generational knowledge is transmitted seamlessly across diverse demographics. As participants knead dough together, the kitchen transforms into a dynamic nexus of intercultural dialogue, bridging social divides through shared sensory experiences.",
+          "Ultimately, this burgeoning movement transcends mere gastronomy, championing sustainable nutrition and cultural continuity. By embedding traditional foodways into the fabric of daily urban life, the initiative fosters enduring social cohesion and a profound appreciation for agricultural heritage."
+        ]
+      }
+    },
+    "vocabulary": [
+      {
+        "word": "heritage",
+        "base": "heritage",
+        "phonetic": "/ˈherɪtɪdʒ/",
+        "pos": "Noun",
+        "definition": "Features belonging to the culture of a particular society, such as traditions, languages, or buildings, that have come down from the past.",
+        "definitions": [
+          {
+            "sense": "Cultural or historical traditions passed down through generations",
+            "pos": "Noun",
+            "definition": "Features belonging to the culture of a particular society, passed down from the past.",
+            "example": "The museum celebrates the rich cultural heritage of the region."
+          },
+          {
+            "sense": "Property that is or may be inherited",
+            "pos": "Noun",
+            "definition": "Valuable property or possessions that are passed down by family members.",
+            "example": "The old farmhouse was part of his family heritage."
+          }
+        ],
+        "contextQuote": "By establishing public heritage kitchens, cities are creating vibrant spaces where traditional baking techniques are preserved and shared.",
+        "example": "Learning traditional folk dances helps children connect with their cultural heritage."
+      },
+      {
+        "word": "vibrant",
+        "base": "vibrant",
+        "phonetic": "/ˈvaɪbrənt/",
+        "pos": "Adjective",
+        "definition": "Full of energy and enthusiasm; bright and striking.",
+        "definitions": [
+          {
+            "sense": "Full of energy and life",
+            "pos": "Adjective",
+            "definition": "Full of energy and enthusiasm.",
+            "example": "The city has a vibrant nightlife scene."
+          },
+          {
+            "sense": "Bright and striking color",
+            "pos": "Adjective",
+            "definition": "Having bright, striking, or rich colors.",
+            "example": "She wore a vibrant red dress to the party."
+          }
+        ],
+        "contextQuote": "By establishing public heritage kitchens, cities are creating vibrant spaces where traditional baking techniques are preserved and shared.",
+        "example": "The marketplace was vibrant with colorful fruits and loud music."
+      },
+      {
+        "word": "workshops",
+        "base": "workshop",
+        "phonetic": "/ˈwɜːrkʃɑːps/",
+        "pos": "Noun",
+        "definition": "Meetings at which a group of people engage in intensive discussion and activity on a particular subject or project.",
+        "definitions": [
+          {
+            "sense": "Educational or collaborative meeting",
+            "pos": "Noun",
+            "definition": "A meeting for discussion and practical work on a particular subject.",
+            "example": "She signed up for a writing workshop to improve her skills."
+          }
+        ],
+        "contextQuote": "Professional bakers and local elders lead daily workshops, guiding participants through the art of working with ancient grains.",
+        "example": "The pottery workshop gave everyone a chance to make their own mug."
+      },
+      {
+        "word": "staples",
+        "base": "staple",
+        "phonetic": "/ˈsteɪpəlz/",
+        "pos": "Noun",
+        "definition": "Main or important items of food, trade, or production.",
+        "definitions": [
+          {
+            "sense": "Principal food item",
+            "pos": "Noun",
+            "definition": "A main or important food that is eaten regularly.",
+            "example": "Rice and beans are staples in many tropical countries."
+          },
+          {
+            "sense": "Wire fastener",
+            "pos": "Noun",
+            "definition": "A small piece of bent wire used to hold sheets of paper together.",
+            "example": "He used a staple to secure the report pages."
+          }
+        ],
+        "contextQuote": "These nutrient-rich ingredients, once staples of ancient diets, offer unique flavors and textures that modern supermarket flour often lacks.",
+        "example": "Wheat is one of the world's most important agricultural staples."
+      },
+      {
+        "word": "knead",
+        "base": "knead",
+        "phonetic": "/niːd/",
+        "pos": "Verb",
+        "definition": "Work (moist flour or clay) into dough or paste with the hands.",
+        "definitions": [
+          {
+            "sense": "To work dough with hands",
+            "pos": "Verb",
+            "definition": "To press and stretch dough repeatedly with the hands.",
+            "example": "You need to knead the bread dough for ten minutes."
+          }
+        ],
+        "contextQuote": "Attendees of all ages gather around large wooden tables to knead dough and share family stories.",
+        "example": "Chef Maria taught the cooking students how to knead the pizza dough properly."
+      },
+      {
+        "word": "collaborative",
+        "base": "collaborative",
+        "phonetic": "/kəˈlæbərətɪv/",
+        "pos": "Adjective",
+        "definition": "Produced by two or more parties working together, especially in joint intellectual effort.",
+        "definitions": [
+          {
+            "sense": "Working together cooperatively",
+            "pos": "Noun",
+            "definition": "Involving two or more people working together to achieve a goal.",
+            "example": "The science project was a collaborative effort by the whole class."
+          }
+        ],
+        "contextQuote": "The atmosphere is collaborative, fostering deep connections among diverse neighbors who might otherwise never cross paths.",
+        "example": "A collaborative workspace helps employees share innovative ideas quickly."
+      },
+      {
+        "word": "culinary",
+        "base": "culinary",
+        "phonetic": "/ˈkʌlɪneri/",
+        "pos": "Adjective",
+        "definition": "Of or for cooking.",
+        "definitions": [
+          {
+            "sense": "Related to cooking or food preparation",
+            "pos": "Adjective",
+            "definition": "Connected with cooking or the kitchen.",
+            "example": "She enrolled in a culinary school to become a professional chef."
+          }
+        ],
+        "contextQuote": "Beyond simply teaching culinary skills, the program emphasizes sustainable eating habits and cultural appreciation.",
+        "example": "Local restaurants showcased their culinary masterpieces at the annual food festival."
+      },
+      {
+        "word": "cohesion",
+        "base": "cohesion",
+        "phonetic": "/koʊˈhiːʒn/",
+        "pos": "Noun",
+        "definition": "The action or fact of forming a united whole.",
+        "definitions": [
+          {
+            "sense": "Unity and togetherness",
+            "pos": "Noun",
+            "definition": "The state of sticking together or uniting effectively.",
+            "example": "Community events promote social cohesion among residents."
+          }
+        ],
+        "contextQuote": "By embedding traditional foodways into the fabric of daily urban life, the initiative fosters enduring social cohesion and a profound appreciation for agricultural heritage.",
+        "example": "Strong community leadership is essential for maintaining neighborhood cohesion."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "What is the main purpose of the public heritage kitchens?",
+        "options": [
+          "To sell expensive commercial baking equipment",
+          "To preserve traditional baking techniques using ancient grains",
+          "To train professional bakers for luxury restaurants"
+        ],
+        "answer": 1,
+        "explanation": "The article states that public heritage kitchens create spaces where traditional baking techniques with ancient grains are preserved and shared."
+      },
+      {
+        "question": "How do participants interact during the baking sessions?",
+        "options": [
+          "They work together at large tables, knead dough, and share family stories.",
+          "They work in complete silence to focus on professional recipes.",
+          "They compete against each other to bake the fastest loaf of bread."
+        ],
+        "answer": 0,
+        "explanation": "Attendees gather around large wooden tables to knead dough and share stories in a collaborative atmosphere."
+      }
+    ],
+    "discussion": {
+      "normal": [
+        "What is your favorite kind of bread or baked good from your culture?",
+        "Have you ever tried baking bread from scratch? How was the experience?",
+        "Why do you think sharing food brings people together?",
+        "What traditional recipes do older generations in your family make?",
+        "How do local community centers help neighborhoods stay connected?"
+      ],
+      "advanced": [
+        "How does the homogenization of modern food systems impact cultural identity?",
+        "In what ways can reviving ancient agricultural practices support environmental sustainability?",
+        "Discuss the role of communal spaces in bridging social divides in modern cities.",
+        "How can local traditions be successfully preserved in an increasingly digital world?",
+        "What are the economic and social benefits of promoting local artisanal crafts and foodways?"
+      ]
+    }
+  },
+  {
     "id": "news_2027_01_01",
     "category": "Technology",
     "date": "January 1, 2027",
